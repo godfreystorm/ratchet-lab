@@ -275,6 +275,14 @@ function saveSpend(dataDir, engine, model) {
   const priceIn = parseFloat(process.env.GROQ_PRICE_IN || "");
   const priceOut = parseFloat(process.env.GROQ_PRICE_OUT || "");
   const haveRates = Number.isFinite(priceIn) && Number.isFinite(priceOut);
+  // Groq discounts CACHED input tokens by 50% and does not report the cached
+  // fraction in the API response (no prompt_tokens_details) - it exists only in
+  // the console dashboard. So a single cost number here would be a guess wearing
+  // a decimal point. What is actually knowable is a bound: the upper figure
+  // prices every input token as uncached, the lower prices every input token as
+  // a cache hit. The truth is inside, and the run cannot say where.
+  const outCost = (SPEND.completionTokens / 1e6) * priceOut;
+  const inCostUncached = (SPEND.promptTokens / 1e6) * priceIn;
   const out = {
     engine,
     model,
@@ -283,12 +291,11 @@ function saveSpend(dataDir, engine, model) {
     completionTokens: SPEND.completionTokens,
     totalTokens: SPEND.promptTokens + SPEND.completionTokens,
     byKind: SPEND.byKind,
-    rates: haveRates ? { inPerMTok: priceIn, outPerMTok: priceOut } : null,
-    estimatedCostUSD: haveRates
-      ? Number(((SPEND.promptTokens / 1e6) * priceIn + (SPEND.completionTokens / 1e6) * priceOut).toFixed(4))
-      : null,
+    rates: haveRates ? { inPerMTok: priceIn, outPerMTok: priceOut, cachedInputDiscount: 0.5 } : null,
+    costUpperBoundUSD: haveRates ? Number((inCostUncached + outCost).toFixed(4)) : null,
+    costLowerBoundUSD: haveRates ? Number((inCostUncached * 0.5 + outCost).toFixed(4)) : null,
     note: haveRates
-      ? "Cost computed from the rates supplied in GROQ_PRICE_IN / GROQ_PRICE_OUT."
+      ? "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
       : "Tokens are measured; cost is null because no rates were supplied. Set GROQ_PRICE_IN and GROQ_PRICE_OUT (USD per million tokens, from your provider's current pricing page) to fill this in.",
   };
   fs.writeFileSync(path.join(dataDir, "spend.json"), JSON.stringify(out, null, 2));
