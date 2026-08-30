@@ -1,0 +1,70 @@
+#!/usr/bin/env bash
+# Ratchet Lab Run 9 — all 14 colonies, then the registered pooled analysis.
+# Pre-registration: Obsidian Vault/Projects/Ratchet Lab/Ratchet Lab Run 9 - Pre-Registration.md
+# Safe to re-run: completed colonies are skipped, partial ones resume where they stopped.
+
+set -u
+cd "$(dirname "$0")/.." || exit 1
+source ~/.config/secrets/claude.env 2>/dev/null
+
+COLONIES=14
+GENS=300
+LOGDIR="run9-logs"
+mkdir -p "$LOGDIR"
+say() { echo "[$(date '+%H:%M:%S')] $*" | tee -a "$LOGDIR/run9.log"; }
+
+# ---- preflight -------------------------------------------------------------
+[ -n "${GROQ_API_KEY:-}" ] || { echo "GROQ_API_KEY not set — source ~/.config/secrets/claude.env"; exit 1; }
+FREE_GB=$(df -g . | awk 'NR==2{print $4}')
+say "preflight: key present, ${FREE_GB}GB free (need ~1GB for 14 colonies)"
+[ "$FREE_GB" -lt 2 ] && { say "ABORT: under 2GB free"; exit 1; }
+say "starting $COLONIES colonies x $GENS gens, concurrency 4"
+
+# ---- the colonies ----------------------------------------------------------
+for i in $(seq 1 $COLONIES); do
+  DIR="data-run9-pool$i"
+  NEXT=$(python3 -c "import json;print(json.load(open('$DIR/run_state.json'))['nextGeneration'])" 2>/dev/null || echo 1)
+  if [ "$NEXT" -gt "$GENS" ]; then say "colony $i/$COLONIES already complete — skipping"; continue; fi
+  [ "$NEXT" -gt 1 ] && say "colony $i/$COLONIES resuming from gen $NEXT"
+
+  for attempt in 1 2 3; do
+    say "colony $i/$COLONIES attempt $attempt"
+    GROQ_PRICE_IN=0.15 GROQ_PRICE_OUT=0.60 \
+      node run.js evolve --run-dir "$DIR" --seed "ratchet-pool$i" \
+      --engine groq --gens $GENS --concurrency 4 >> "$LOGDIR/pool$i.log" 2>&1 && break
+    say "colony $i attempt $attempt FAILED (see $LOGDIR/pool$i.log) — waiting 3m then resuming"
+    sleep 180
+  done
+
+  DONE=$(python3 -c "import json;print(json.load(open('$DIR/run_state.json'))['nextGeneration'])" 2>/dev/null || echo 0)
+  COST=$(python3 -c "import json;d=json.load(open('$DIR/spend.json'));print('%.2f-%.2f USD'%(d['costLowerBoundUSD'],d['costUpperBoundUSD']))" 2>/dev/null || echo "?")
+  TRIALS=$(python3 -c "import json;print(len(json.load(open('$DIR/lessons.json')).get('trials',[])))" 2>/dev/null || echo 0)
+  say "colony $i/$COLONIES done — reached gen $((DONE-1)), $TRIALS trials, $COST"
+done
+
+# ---- registered primary analysis ------------------------------------------
+say "all colonies finished — running the REGISTERED PRIMARY analysis (run 8b excluded)"
+{
+  echo "=============================================================="
+  echo " RUN 9 — REGISTERED PRIMARY ANALYSIS"
+  echo " one-sided Fisher exact, alpha 0.05, run 8b EXCLUDED"
+  echo " pre-registered 2026-08-30 before any Run 9 data existed"
+  echo "=============================================================="
+  node scripts/pool-trials.mjs data-run9-pool{1..14}
+  echo
+  echo "=============================================================="
+  echo " SECONDARY (includes run 8b, the estimate-generating run)"
+  echo "=============================================================="
+  node scripts/pool-trials.mjs data-run8b-science300 data-run9-pool{1..14}
+} 2>&1 | tee "$LOGDIR/RUN9-RESULT.txt"
+
+TOT=$(python3 -c "
+import json,glob
+lo=hi=0.0;c=0
+for f in glob.glob('data-run9-pool*/spend.json'):
+    d=json.load(open(f)); lo+=d['costLowerBoundUSD']; hi+=d['costUpperBoundUSD']; c+=d['calls']
+print('%s calls, %.2f-%.2f USD'%(format(c,','),lo,hi))
+" 2>/dev/null || echo "?")
+say "TOTAL SPEND: $TOT"
+say "result saved to $LOGDIR/RUN9-RESULT.txt"
+say "DONE. Read $LOGDIR/RUN9-RESULT.txt first - the PRIMARY block is the registered result."
