@@ -1,0 +1,125 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Only access `lib` inside the `act(state, lib){…}` function; never reference `lib` in top‑level code or helper functions defined outside `act`.",
+      "born_gen": 78,
+      "status": "active",
+      "postCrashes": 3,
+      "trial": "2/20 with vs 9/20 without, p=0.0155",
+      "p": 0.015475152571926717
+    },
+    {
+      "signature": "Cannot read properties of undefined (reading 'directionTowards')",
+      "text": "Never reference `lib` (or any act parameters) outside the `act` function body; keep all helper functions defined *inside* `act` or pass `lib` explicitly.",
+      "born_gen": 129,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "10/20 with vs 18/20 without, p=0.0069",
+      "p": 0.006907073925983772,
+      "retired_gen": 223
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 14,
+    "directionTowards is not defined": 1,
+    "isWallBehind is not defined": 1,
+    "bestState is not defined": 1,
+    "state is not defined": 1,
+    "canMove is not a function": 39,
+    "Cannot read properties of null (reading 'x')": 3,
+    "unknown runtime error": 1,
+    "Cannot read properties of undefined (reading 'directionTowards')": 34,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "lib.oppositeDirection is not a function": 1,
+    "towward is not defined": 1,
+    "lib.lineOfDistance is not a function": 1,
+    "lib.lineOfSeek is not a function": 1
+  },
+  "rejected": {
+    "canMove is not a function": 39,
+    "Cannot read properties of undefined (reading 'directionTowards')": 34
+  },
+  "trials": [
+    {
+      "gen": 78,
+      "signature": "lib is not defined",
+      "text": "Only access `lib` inside the `act(state, lib){…}` function; never reference `lib` in top‑level code or helper functions defined outside `act`.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 9,
+      "p": 0.015475,
+      "canonized": true
+    },
+    {
+      "gen": 104,
+      "signature": "canMove is not a function",
+      "text": "Declare and use `canMove` only inside `act`, calling `lib.canMove` directly; never reference or export `canMove` outside the function.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 8,
+      "p": 0.250302,
+      "canonized": false
+    },
+    {
+      "gen": 129,
+      "signature": "Cannot read properties of undefined (reading 'directionTowards')",
+      "text": "Never reference `lib` (or any act parameters) outside the `act` function body; keep all helper functions defined *inside* `act` or pass `lib` explicitly.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 18,
+      "p": 0.006907,
+      "canonized": true
+    },
+    {
+      "gen": 154,
+      "signature": "canMove is not a function",
+      "text": "Never define or call helper functions that reference `state` or `lib` outside `act`; keep all `state`/`lib` usage inside `act`’s body only.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 5,
+      "p": 0.849578,
+      "canonized": false
+    },
+    {
+      "gen": 154,
+      "signature": "canMove is not a function",
+      "text": "Never call `canMove` (or any `lib.*` function) outside `act`; keep all library calls inside `act`’s body or pass `lib` explicitly to helper functions.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 6,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 227,
+      "signature": "Cannot read properties of undefined (reading 'directionTowards')",
+      "text": "Never reference `lib` (e.g., `lib.directionTowards`) outside the `act` function; only invoke lib methods inside `act`’s own body.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 9,
+      "p": 0.160133,
+      "canonized": false
+    },
+    {
+      "gen": 293,
+      "signature": "Cannot read properties of undefined (reading 'directionTowards')",
+      "text": "Never reference `lib` (e.g., `lib.directionTowards`) outside `act`; call it only inside `act`’s body or pass it explicitly to any helper functions.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 9,
+      "p": 0.736373,
+      "canonized": false
+    },
+    {
+      "gen": 299,
+      "signature": "canMove is not a function",
+      "text": "Never declare a `canMove` wrapper inside `act`; call `lib.canMove` directly (or define the helper outside `act`) so the function isn’t shadowed or undefined.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 3,
+      "p": 0.936307,
+      "canonized": false
+    }
+  ]
+}

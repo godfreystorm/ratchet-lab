@@ -1,0 +1,3902 @@
+[
+  {
+    "file": "gen3-s5luw4-vs-baseline-random-walker-seed837615980.json",
+    "gen": 3,
+    "childId": "gen3-s5luw4",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen2-ootsk5-vs-baseline-random-walker-seed1632154210.json",
+    "gen": 2,
+    "childId": "gen2-ootsk5",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 216
+  },
+  {
+    "file": "gen1-gn3873-vs-baseline-camper-seed2211735788.json",
+    "gen": 1,
+    "childId": "gen1-gn3873",
+    "opponentId": "baseline-camper",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 35
+  },
+  {
+    "file": "gen5-1dkwqb0-vs-baseline-random-walker-seed2436643904.json",
+    "gen": 5,
+    "childId": "gen5-1dkwqb0",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 228
+  },
+  {
+    "file": "gen6-1ac1w0d-vs-baseline-random-walker-seed714095030.json",
+    "gen": 6,
+    "childId": "gen6-1ac1w0d",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 226
+  },
+  {
+    "file": "gen7-nruwh8-vs-baseline-rusher-seed1144921888.json",
+    "gen": 7,
+    "childId": "gen7-nruwh8",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen4-er7n2t-vs-gen6-1ac1w0d-seed874739341.json",
+    "gen": 4,
+    "childId": "gen4-er7n2t",
+    "opponentId": "gen6-1ac1w0d",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 33
+  },
+  {
+    "file": "gen8-110ipe1-vs-baseline-random-walker-seed887661140.json",
+    "gen": 8,
+    "childId": "gen8-110ipe1",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 196
+  },
+  {
+    "file": "gen9-17m030a-vs-gen1-gn3873-seed4256598371.json",
+    "gen": 9,
+    "childId": "gen9-17m030a",
+    "opponentId": "gen1-gn3873",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen11-1q68cf9-vs-baseline-camper-seed3911724493.json",
+    "gen": 11,
+    "childId": "gen11-1q68cf9",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen10-1v74ozq-vs-baseline-random-walker-seed3579416372.json",
+    "gen": 10,
+    "childId": "gen10-1v74ozq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 201
+  },
+  {
+    "file": "gen13-3ay684-vs-baseline-random-walker-seed2431497538.json",
+    "gen": 13,
+    "childId": "gen13-3ay684",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 247
+  },
+  {
+    "file": "gen14-fqg4os-vs-baseline-camper-seed2684071756.json",
+    "gen": 14,
+    "childId": "gen14-fqg4os",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen12-82qe8d-vs-baseline-camper-seed3637468558.json",
+    "gen": 12,
+    "childId": "gen12-82qe8d",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 23
+  },
+  {
+    "file": "gen15-woo1uk-vs-baseline-random-walker-seed1219443979.json",
+    "gen": 15,
+    "childId": "gen15-woo1uk",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen16-1nk52j2-vs-baseline-random-walker-seed2367889311.json",
+    "gen": 16,
+    "childId": "gen16-1nk52j2",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 170
+  },
+  {
+    "file": "gen17-wkt14i-vs-baseline-random-walker-seed1046019125.json",
+    "gen": 17,
+    "childId": "gen17-wkt14i",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 247
+  },
+  {
+    "file": "gen18-104do9t-vs-baseline-rusher-seed285748019.json",
+    "gen": 18,
+    "childId": "gen18-104do9t",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 32
+  },
+  {
+    "file": "gen19-7nj84h-vs-baseline-rusher-seed4286710044.json",
+    "gen": 19,
+    "childId": "gen19-7nj84h",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 50
+  },
+  {
+    "file": "gen21-vp94jr-vs-gen19-7nj84h-seed3614291862.json",
+    "gen": 21,
+    "childId": "gen21-vp94jr",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 37
+  },
+  {
+    "file": "gen22-1v30wck-vs-baseline-random-walker-seed753925470.json",
+    "gen": 22,
+    "childId": "gen22-1v30wck",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 188
+  },
+  {
+    "file": "gen20-qcdc01-vs-baseline-random-walker-seed2685448123.json",
+    "gen": 20,
+    "childId": "gen20-qcdc01",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen23-18ogqos-vs-gen11-1q68cf9-seed3662994224.json",
+    "gen": 23,
+    "childId": "gen23-18ogqos",
+    "opponentId": "gen11-1q68cf9",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 75
+  },
+  {
+    "file": "gen25-svoot7-vs-gen19-7nj84h-seed1361295297.json",
+    "gen": 25,
+    "childId": "gen25-svoot7",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 70
+  },
+  {
+    "file": "gen24-1adyi1w-vs-baseline-random-walker-seed2728802353.json",
+    "gen": 24,
+    "childId": "gen24-1adyi1w",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 277
+  },
+  {
+    "file": "gen26-1j8tq2a-vs-baseline-random-walker-seed3898723406.json",
+    "gen": 26,
+    "childId": "gen26-1j8tq2a",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 199
+  },
+  {
+    "file": "gen28-6z9fzn-vs-baseline-random-walker-seed116835288.json",
+    "gen": 28,
+    "childId": "gen28-6z9fzn",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 8,
+    "winner": null,
+    "finalHp": {
+      "b1": 1,
+      "b2": 1
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen27-abvlqb-vs-gen19-7nj84h-seed1684000575.json",
+    "gen": 27,
+    "childId": "gen27-abvlqb",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 82
+  },
+  {
+    "file": "gen29-1byfdjp-vs-baseline-random-walker-seed2267469526.json",
+    "gen": 29,
+    "childId": "gen29-1byfdjp",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 277
+  },
+  {
+    "file": "gen31-1lkmjr9-vs-baseline-random-walker-seed1379778507.json",
+    "gen": 31,
+    "childId": "gen31-1lkmjr9",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 209
+  },
+  {
+    "file": "gen30-k88gqz-vs-gen17-wkt14i-seed2057200540.json",
+    "gen": 30,
+    "childId": "gen30-k88gqz",
+    "opponentId": "gen17-wkt14i",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 165
+  },
+  {
+    "file": "gen33-1i51fb-vs-baseline-random-walker-seed105885393.json",
+    "gen": 33,
+    "childId": "gen33-1i51fb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen34-18bjgk0-vs-baseline-random-walker-seed2128614317.json",
+    "gen": 34,
+    "childId": "gen34-18bjgk0",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 188
+  },
+  {
+    "file": "gen32-1f8lp9b-vs-baseline-rusher-seed1264221098.json",
+    "gen": 32,
+    "childId": "gen32-1f8lp9b",
+    "opponentId": "baseline-rusher",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 38
+  },
+  {
+    "file": "gen35-1m7w95e-vs-baseline-random-walker-seed3350304851.json",
+    "gen": 35,
+    "childId": "gen35-1m7w95e",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 178
+  },
+  {
+    "file": "gen36-1fyhvjr-vs-baseline-camper-seed2114547594.json",
+    "gen": 36,
+    "childId": "gen36-1fyhvjr",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 23
+  },
+  {
+    "file": "gen38-8ywe7l-vs-baseline-random-walker-seed1054555244.json",
+    "gen": 38,
+    "childId": "gen38-8ywe7l",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 185
+  },
+  {
+    "file": "gen37-18jvzj3-vs-baseline-random-walker-seed3245172211.json",
+    "gen": 37,
+    "childId": "gen37-18jvzj3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 191
+  },
+  {
+    "file": "gen39-m0vdnf-vs-gen30-k88gqz-seed3423905603.json",
+    "gen": 39,
+    "childId": "gen39-m0vdnf",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen42-1xcts8-vs-baseline-random-walker-seed3585524726.json",
+    "gen": 42,
+    "childId": "gen42-1xcts8",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 192
+  },
+  {
+    "file": "gen40-fnmbhi-vs-baseline-camper-seed3566889631.json",
+    "gen": 40,
+    "childId": "gen40-fnmbhi",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen43-abi6bd-vs-baseline-random-walker-seed2199270764.json",
+    "gen": 43,
+    "childId": "gen43-abi6bd",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 254
+  },
+  {
+    "file": "gen41-1lxx6kv-vs-baseline-random-walker-seed3231064130.json",
+    "gen": 41,
+    "childId": "gen41-1lxx6kv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 211
+  },
+  {
+    "file": "gen44-16uhu9i-vs-baseline-camper-seed698915500.json",
+    "gen": 44,
+    "childId": "gen44-16uhu9i",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen45-rfwftp-vs-baseline-random-walker-seed656309208.json",
+    "gen": 45,
+    "childId": "gen45-rfwftp",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 212
+  },
+  {
+    "file": "gen47-1oow585-vs-baseline-rusher-seed287528365.json",
+    "gen": 47,
+    "childId": "gen47-1oow585",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 161
+  },
+  {
+    "file": "gen46-7afsl1-vs-gen30-k88gqz-seed1382863836.json",
+    "gen": 46,
+    "childId": "gen46-7afsl1",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 25
+  },
+  {
+    "file": "gen48-oj07op-vs-baseline-camper-seed1658605632.json",
+    "gen": 48,
+    "childId": "gen48-oj07op",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen49-57mv23-vs-gen23-18ogqos-seed1423742882.json",
+    "gen": 49,
+    "childId": "gen49-57mv23",
+    "opponentId": "gen23-18ogqos",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 139
+  },
+  {
+    "file": "gen52-u4udlw-vs-gen37-18jvzj3-seed815807393.json",
+    "gen": 52,
+    "childId": "gen52-u4udlw",
+    "opponentId": "gen37-18jvzj3",
+    "interestScore": 8,
+    "winner": null,
+    "finalHp": {
+      "b1": 1,
+      "b2": 1
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen53-1drrfey-vs-baseline-random-walker-seed4179553394.json",
+    "gen": 53,
+    "childId": "gen53-1drrfey",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen54-rorukv-vs-gen30-k88gqz-seed1456980672.json",
+    "gen": 54,
+    "childId": "gen54-rorukv",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 59
+  },
+  {
+    "file": "gen55-1tp7n9u-vs-baseline-random-walker-seed2962399909.json",
+    "gen": 55,
+    "childId": "gen55-1tp7n9u",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 5,
+    "winner": 2,
+    "finalHp": {
+      "b1": 1,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen50-1r3ycux-vs-gen19-7nj84h-seed2408723425.json",
+    "gen": 50,
+    "childId": "gen50-1r3ycux",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 85
+  },
+  {
+    "file": "gen51-3qxs1l-vs-gen23-18ogqos-seed1541139937.json",
+    "gen": 51,
+    "childId": "gen51-3qxs1l",
+    "opponentId": "gen23-18ogqos",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 24
+  },
+  {
+    "file": "gen56-164svh2-vs-baseline-camper-seed1513733646.json",
+    "gen": 56,
+    "childId": "gen56-164svh2",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen58-cth7y3-vs-baseline-camper-seed1400071106.json",
+    "gen": 58,
+    "childId": "gen58-cth7y3",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen59-1qjwx39-vs-baseline-random-walker-seed2553649064.json",
+    "gen": 59,
+    "childId": "gen59-1qjwx39",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 220
+  },
+  {
+    "file": "gen60-1mdqgb2-vs-baseline-random-walker-seed3932847721.json",
+    "gen": 60,
+    "childId": "gen60-1mdqgb2",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 71
+  },
+  {
+    "file": "gen62-16qz426-vs-gen12-82qe8d-seed4002382657.json",
+    "gen": 62,
+    "childId": "gen62-16qz426",
+    "opponentId": "gen12-82qe8d",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 31
+  },
+  {
+    "file": "gen63-1qqd40c-vs-baseline-random-walker-seed371231098.json",
+    "gen": 63,
+    "childId": "gen63-1qqd40c",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 209
+  },
+  {
+    "file": "gen61-10jps1g-vs-gen30-k88gqz-seed2322585041.json",
+    "gen": 61,
+    "childId": "gen61-10jps1g",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 87
+  },
+  {
+    "file": "gen64-z0g00q-vs-baseline-random-walker-seed79731331.json",
+    "gen": 64,
+    "childId": "gen64-z0g00q",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen65-1blbmhf-vs-baseline-camper-seed1009095020.json",
+    "gen": 65,
+    "childId": "gen65-1blbmhf",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 55
+  },
+  {
+    "file": "gen66-3rnui4-vs-baseline-random-walker-seed2771055536.json",
+    "gen": 66,
+    "childId": "gen66-3rnui4",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 196
+  },
+  {
+    "file": "gen67-1n6hlps-vs-gen19-7nj84h-seed3289176849.json",
+    "gen": 67,
+    "childId": "gen67-1n6hlps",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 119
+  },
+  {
+    "file": "gen68-18k9kcp-vs-baseline-camper-seed3840575254.json",
+    "gen": 68,
+    "childId": "gen68-18k9kcp",
+    "opponentId": "baseline-camper",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 93
+  },
+  {
+    "file": "gen69-1rhi3pv-vs-baseline-random-walker-seed1923310249.json",
+    "gen": 69,
+    "childId": "gen69-1rhi3pv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 208
+  },
+  {
+    "file": "gen70-3ugud3-vs-baseline-random-walker-seed648554695.json",
+    "gen": 70,
+    "childId": "gen70-3ugud3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 293
+  },
+  {
+    "file": "gen72-1k65a62-vs-baseline-random-walker-seed1353262248.json",
+    "gen": 72,
+    "childId": "gen72-1k65a62",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 216
+  },
+  {
+    "file": "gen73-10j2r51-vs-gen30-k88gqz-seed2590369370.json",
+    "gen": 73,
+    "childId": "gen73-10j2r51",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 246
+  },
+  {
+    "file": "gen71-65np4u-vs-baseline-camper-seed2922550571.json",
+    "gen": 71,
+    "childId": "gen71-65np4u",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 55
+  },
+  {
+    "file": "gen76-1nvi3j1-vs-baseline-random-walker-seed4163478380.json",
+    "gen": 76,
+    "childId": "gen76-1nvi3j1",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 46
+  },
+  {
+    "file": "gen74-1hzf7cs-vs-baseline-camper-seed3209220904.json",
+    "gen": 74,
+    "childId": "gen74-1hzf7cs",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 58
+  },
+  {
+    "file": "gen75-67nbog-vs-gen31-1lkmjr9-seed2313475723.json",
+    "gen": 75,
+    "childId": "gen75-67nbog",
+    "opponentId": "gen31-1lkmjr9",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 37
+  },
+  {
+    "file": "gen77-1jvkn7c-vs-baseline-random-walker-seed3434449757.json",
+    "gen": 77,
+    "childId": "gen77-1jvkn7c",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 286
+  },
+  {
+    "file": "gen78-1f9s8ru-vs-baseline-camper-seed777185960.json",
+    "gen": 78,
+    "childId": "gen78-1f9s8ru",
+    "opponentId": "baseline-camper",
+    "interestScore": 8,
+    "winner": null,
+    "finalHp": {
+      "b1": 1,
+      "b2": 1
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen79-182q6m7-vs-baseline-random-walker-seed596702506.json",
+    "gen": 79,
+    "childId": "gen79-182q6m7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 168
+  },
+  {
+    "file": "gen80-viqry3-vs-baseline-random-walker-seed205573161.json",
+    "gen": 80,
+    "childId": "gen80-viqry3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 243
+  },
+  {
+    "file": "gen83-47oiy5-vs-baseline-random-walker-seed1056836267.json",
+    "gen": 83,
+    "childId": "gen83-47oiy5",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 205
+  },
+  {
+    "file": "gen82-1lb3ymp-vs-gen54-rorukv-seed2623134536.json",
+    "gen": 82,
+    "childId": "gen82-1lb3ymp",
+    "opponentId": "gen54-rorukv",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 32
+  },
+  {
+    "file": "gen81-1am6nf4-vs-gen78-1f9s8ru-seed839351015.json",
+    "gen": 81,
+    "childId": "gen81-1am6nf4",
+    "opponentId": "gen78-1f9s8ru",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 61
+  },
+  {
+    "file": "gen84-fon8vz-vs-gen83-47oiy5-seed3004329871.json",
+    "gen": 84,
+    "childId": "gen84-fon8vz",
+    "opponentId": "gen83-47oiy5",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 39
+  },
+  {
+    "file": "gen85-adnrro-vs-gen48-oj07op-seed1009722370.json",
+    "gen": 85,
+    "childId": "gen85-adnrro",
+    "opponentId": "gen48-oj07op",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 42
+  },
+  {
+    "file": "gen86-1nefocp-vs-baseline-camper-seed3846967140.json",
+    "gen": 86,
+    "childId": "gen86-1nefocp",
+    "opponentId": "baseline-camper",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 210
+  },
+  {
+    "file": "gen87-1fnrb3e-vs-baseline-random-walker-seed1910323483.json",
+    "gen": 87,
+    "childId": "gen87-1fnrb3e",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 46
+  },
+  {
+    "file": "gen89-16v2ntp-vs-baseline-random-walker-seed2609708327.json",
+    "gen": 89,
+    "childId": "gen89-16v2ntp",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 151
+  },
+  {
+    "file": "gen88-1n0c94d-vs-gen76-1nvi3j1-seed1174165374.json",
+    "gen": 88,
+    "childId": "gen88-1n0c94d",
+    "opponentId": "gen76-1nvi3j1",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 172
+  },
+  {
+    "file": "gen90-1kouy0f-vs-baseline-random-walker-seed3024644811.json",
+    "gen": 90,
+    "childId": "gen90-1kouy0f",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen91-a7izoo-vs-baseline-random-walker-seed718383826.json",
+    "gen": 91,
+    "childId": "gen91-a7izoo",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen93-wwayrh-vs-baseline-camper-seed2425020577.json",
+    "gen": 93,
+    "childId": "gen93-wwayrh",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 31
+  },
+  {
+    "file": "gen92-14v1do-vs-baseline-camper-seed2756031883.json",
+    "gen": 92,
+    "childId": "gen92-14v1do",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 23
+  },
+  {
+    "file": "gen96-1tcmbiz-vs-baseline-random-walker-seed1367210144.json",
+    "gen": 96,
+    "childId": "gen96-1tcmbiz",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 192
+  },
+  {
+    "file": "gen94-4glzdb-vs-baseline-random-walker-seed3687229417.json",
+    "gen": 94,
+    "childId": "gen94-4glzdb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen95-1nnd3nj-vs-baseline-camper-seed2807979711.json",
+    "gen": 95,
+    "childId": "gen95-1nnd3nj",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 32
+  },
+  {
+    "file": "gen98-c6z10s-vs-gen83-47oiy5-seed1618099903.json",
+    "gen": 98,
+    "childId": "gen98-c6z10s",
+    "opponentId": "gen83-47oiy5",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 78
+  },
+  {
+    "file": "gen99-es4xpu-vs-gen17-wkt14i-seed2453887868.json",
+    "gen": 99,
+    "childId": "gen99-es4xpu",
+    "opponentId": "gen17-wkt14i",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 44
+  },
+  {
+    "file": "gen97-17mnv85-vs-baseline-random-walker-seed1544355035.json",
+    "gen": 97,
+    "childId": "gen97-17mnv85",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen100-10qn9wi-vs-baseline-random-walker-seed905312995.json",
+    "gen": 100,
+    "childId": "gen100-10qn9wi",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen102-1aydbrz-vs-baseline-random-walker-seed3746384455.json",
+    "gen": 102,
+    "childId": "gen102-1aydbrz",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen101-bd6svo-vs-baseline-random-walker-seed1761798379.json",
+    "gen": 101,
+    "childId": "gen101-bd6svo",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen103-1cgu7ku-vs-baseline-random-walker-seed1546995856.json",
+    "gen": 103,
+    "childId": "gen103-1cgu7ku",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 223
+  },
+  {
+    "file": "gen106-7qsdvb-vs-gen74-1hzf7cs-seed3816433534.json",
+    "gen": 106,
+    "childId": "gen106-7qsdvb",
+    "opponentId": "gen74-1hzf7cs",
+    "interestScore": 3,
+    "winner": 1,
+    "finalHp": {
+      "b1": 3,
+      "b2": 0
+    },
+    "ticks": 85
+  },
+  {
+    "file": "gen104-1uzfznh-vs-baseline-random-walker-seed1402401918.json",
+    "gen": 104,
+    "childId": "gen104-1uzfznh",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 116
+  },
+  {
+    "file": "gen105-3ahvj6-vs-baseline-random-walker-seed3171479759.json",
+    "gen": 105,
+    "childId": "gen105-3ahvj6",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen108-1mzpx8v-vs-baseline-random-walker-seed4276072776.json",
+    "gen": 108,
+    "childId": "gen108-1mzpx8v",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 138
+  },
+  {
+    "file": "gen109-16rmaf3-vs-gen86-1nefocp-seed2425007714.json",
+    "gen": 109,
+    "childId": "gen109-16rmaf3",
+    "opponentId": "gen86-1nefocp",
+    "interestScore": 2,
+    "winner": 2,
+    "finalHp": {
+      "b1": 1,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen107-u5ibme-vs-gen17-wkt14i-seed596425986.json",
+    "gen": 107,
+    "childId": "gen107-u5ibme",
+    "opponentId": "gen17-wkt14i",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 89
+  },
+  {
+    "file": "gen111-1y9gjsb-vs-gen23-18ogqos-seed760977669.json",
+    "gen": 111,
+    "childId": "gen111-1y9gjsb",
+    "opponentId": "gen23-18ogqos",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 130
+  },
+  {
+    "file": "gen112-1v6bdq6-vs-baseline-random-walker-seed218075803.json",
+    "gen": 112,
+    "childId": "gen112-1v6bdq6",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen113-f2y6z5-vs-baseline-random-walker-seed248184715.json",
+    "gen": 113,
+    "childId": "gen113-f2y6z5",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 168
+  },
+  {
+    "file": "gen115-bcvw6u-vs-baseline-random-walker-seed4272774639.json",
+    "gen": 115,
+    "childId": "gen115-bcvw6u",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 211
+  },
+  {
+    "file": "gen114-d3qcmw-vs-baseline-random-walker-seed3316058428.json",
+    "gen": 114,
+    "childId": "gen114-d3qcmw",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen116-1qcwytt-vs-baseline-random-walker-seed28465444.json",
+    "gen": 116,
+    "childId": "gen116-1qcwytt",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen117-1h2k7lv-vs-baseline-random-walker-seed1384166003.json",
+    "gen": 117,
+    "childId": "gen117-1h2k7lv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen118-1ngpxj1-vs-baseline-random-walker-seed3462124384.json",
+    "gen": 118,
+    "childId": "gen118-1ngpxj1",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 235
+  },
+  {
+    "file": "gen119-1vhzimb-vs-gen30-k88gqz-seed2872953754.json",
+    "gen": 119,
+    "childId": "gen119-1vhzimb",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 285
+  },
+  {
+    "file": "gen120-14rrjlb-vs-baseline-random-walker-seed762461071.json",
+    "gen": 120,
+    "childId": "gen120-14rrjlb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen121-blcghs-vs-baseline-random-walker-seed489666464.json",
+    "gen": 121,
+    "childId": "gen121-blcghs",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen122-qwnjo7-vs-baseline-random-walker-seed696747796.json",
+    "gen": 122,
+    "childId": "gen122-qwnjo7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen123-qoa5fc-vs-baseline-random-walker-seed239937822.json",
+    "gen": 123,
+    "childId": "gen123-qoa5fc",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen124-1g49elq-vs-baseline-camper-seed838115577.json",
+    "gen": 124,
+    "childId": "gen124-1g49elq",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen125-1w5dx6b-vs-baseline-random-walker-seed391071546.json",
+    "gen": 125,
+    "childId": "gen125-1w5dx6b",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen127-1oylpqf-vs-baseline-camper-seed1295497661.json",
+    "gen": 127,
+    "childId": "gen127-1oylpqf",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen126-1b82juq-vs-gen108-1mzpx8v-seed3356824934.json",
+    "gen": 126,
+    "childId": "gen126-1b82juq",
+    "opponentId": "gen108-1mzpx8v",
+    "interestScore": 1,
+    "winner": 2,
+    "finalHp": {
+      "b1": 2,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen128-1bge78f-vs-baseline-random-walker-seed995397140.json",
+    "gen": 128,
+    "childId": "gen128-1bge78f",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen129-m7zi0z-vs-gen30-k88gqz-seed1162862673.json",
+    "gen": 129,
+    "childId": "gen129-m7zi0z",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 142
+  },
+  {
+    "file": "gen130-1no6i3b-vs-baseline-random-walker-seed3930129369.json",
+    "gen": 130,
+    "childId": "gen130-1no6i3b",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 1,
+    "winner": 2,
+    "finalHp": {
+      "b1": 2,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen131-gwwlro-vs-baseline-random-walker-seed3937069768.json",
+    "gen": 131,
+    "childId": "gen131-gwwlro",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen133-1hovv7m-vs-baseline-random-walker-seed1752511544.json",
+    "gen": 133,
+    "childId": "gen133-1hovv7m",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 208
+  },
+  {
+    "file": "gen132-iz75w5-vs-gen108-1mzpx8v-seed1458783925.json",
+    "gen": 132,
+    "childId": "gen132-iz75w5",
+    "opponentId": "gen108-1mzpx8v",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 43
+  },
+  {
+    "file": "gen135-aqshcq-vs-baseline-random-walker-seed4147121317.json",
+    "gen": 135,
+    "childId": "gen135-aqshcq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen134-l6kch5-vs-baseline-random-walker-seed3777827028.json",
+    "gen": 134,
+    "childId": "gen134-l6kch5",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 170
+  },
+  {
+    "file": "gen136-pqpkus-vs-baseline-random-walker-seed626006945.json",
+    "gen": 136,
+    "childId": "gen136-pqpkus",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 236
+  },
+  {
+    "file": "gen57-97eucf-vs-baseline-random-walker-seed1401312726.json",
+    "gen": 57,
+    "childId": "gen57-97eucf",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen139-1unusx7-vs-baseline-random-walker-seed2152041071.json",
+    "gen": 139,
+    "childId": "gen139-1unusx7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen138-1p9ixl8-vs-baseline-random-walker-seed44190966.json",
+    "gen": 138,
+    "childId": "gen138-1p9ixl8",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 223
+  },
+  {
+    "file": "gen140-f1bkp-vs-gen51-3qxs1l-seed1955549106.json",
+    "gen": 140,
+    "childId": "gen140-f1bkp",
+    "opponentId": "gen51-3qxs1l",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 90
+  },
+  {
+    "file": "gen141-19d2dlc-vs-baseline-random-walker-seed4024365954.json",
+    "gen": 141,
+    "childId": "gen141-19d2dlc",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen142-1bjt1f3-vs-baseline-random-walker-seed2095884591.json",
+    "gen": 142,
+    "childId": "gen142-1bjt1f3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 251
+  },
+  {
+    "file": "gen143-sojmsc-vs-baseline-random-walker-seed3939089700.json",
+    "gen": 143,
+    "childId": "gen143-sojmsc",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen144-1qqp5tw-vs-baseline-random-walker-seed1741475365.json",
+    "gen": 144,
+    "childId": "gen144-1qqp5tw",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen145-hefsz6-vs-baseline-random-walker-seed710886437.json",
+    "gen": 145,
+    "childId": "gen145-hefsz6",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen147-1ahu2i4-vs-baseline-random-walker-seed1329019771.json",
+    "gen": 147,
+    "childId": "gen147-1ahu2i4",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen146-1sejlfw-vs-baseline-random-walker-seed500292296.json",
+    "gen": 146,
+    "childId": "gen146-1sejlfw",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen148-1xiq6jt-vs-baseline-camper-seed2310606795.json",
+    "gen": 148,
+    "childId": "gen148-1xiq6jt",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen149-4140xt-vs-baseline-random-walker-seed34585436.json",
+    "gen": 149,
+    "childId": "gen149-4140xt",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 116
+  },
+  {
+    "file": "gen151-wazpyw-vs-baseline-random-walker-seed2116381978.json",
+    "gen": 151,
+    "childId": "gen151-wazpyw",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 294
+  },
+  {
+    "file": "gen150-1vuith0-vs-baseline-random-walker-seed903890870.json",
+    "gen": 150,
+    "childId": "gen150-1vuith0",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen152-1mxfbg8-vs-baseline-random-walker-seed3486560994.json",
+    "gen": 152,
+    "childId": "gen152-1mxfbg8",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen153-t3nwd7-vs-baseline-random-walker-seed1956211495.json",
+    "gen": 153,
+    "childId": "gen153-t3nwd7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen154-l2zr2n-vs-baseline-random-walker-seed1529919349.json",
+    "gen": 154,
+    "childId": "gen154-l2zr2n",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 229
+  },
+  {
+    "file": "gen155-wkedrl-vs-baseline-camper-seed497096387.json",
+    "gen": 155,
+    "childId": "gen155-wkedrl",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen156-61fxd4-vs-baseline-random-walker-seed1420251544.json",
+    "gen": 156,
+    "childId": "gen156-61fxd4",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen157-1wclkb9-vs-baseline-random-walker-seed2223270023.json",
+    "gen": 157,
+    "childId": "gen157-1wclkb9",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen110-9fb7b2-vs-baseline-random-walker-seed274667647.json",
+    "gen": 110,
+    "childId": "gen110-9fb7b2",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen158-17v9q0l-vs-baseline-random-walker-seed4246420919.json",
+    "gen": 158,
+    "childId": "gen158-17v9q0l",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen159-wp8lhx-vs-baseline-random-walker-seed183492377.json",
+    "gen": 159,
+    "childId": "gen159-wp8lhx",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen162-7q48q3-vs-gen103-1cgu7ku-seed1862242480.json",
+    "gen": 162,
+    "childId": "gen162-7q48q3",
+    "opponentId": "gen103-1cgu7ku",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen160-vlk98c-vs-baseline-random-walker-seed2358790025.json",
+    "gen": 160,
+    "childId": "gen160-vlk98c",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen161-12ezvha-vs-baseline-random-walker-seed843174000.json",
+    "gen": 161,
+    "childId": "gen161-12ezvha",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 231
+  },
+  {
+    "file": "gen163-dekf6p-vs-baseline-random-walker-seed3908300325.json",
+    "gen": 163,
+    "childId": "gen163-dekf6p",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 286
+  },
+  {
+    "file": "gen164-ou1wyo-vs-baseline-random-walker-seed2366742032.json",
+    "gen": 164,
+    "childId": "gen164-ou1wyo",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen166-1qnui3z-vs-baseline-random-walker-seed2081247637.json",
+    "gen": 166,
+    "childId": "gen166-1qnui3z",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 286
+  },
+  {
+    "file": "gen167-z5jkwc-vs-gen113-f2y6z5-seed1457799176.json",
+    "gen": 167,
+    "childId": "gen167-z5jkwc",
+    "opponentId": "gen113-f2y6z5",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 31
+  },
+  {
+    "file": "gen165-1m79frx-vs-baseline-camper-seed3802223541.json",
+    "gen": 165,
+    "childId": "gen165-1m79frx",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen168-1tu8xep-vs-baseline-camper-seed2029161829.json",
+    "gen": 168,
+    "childId": "gen168-1tu8xep",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen169-1728zv6-vs-baseline-random-walker-seed3520420459.json",
+    "gen": 169,
+    "childId": "gen169-1728zv6",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 211
+  },
+  {
+    "file": "gen170-1mkrrz6-vs-baseline-random-walker-seed2592101396.json",
+    "gen": 170,
+    "childId": "gen170-1mkrrz6",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen173-vxh9ya-vs-baseline-random-walker-seed1832372833.json",
+    "gen": 173,
+    "childId": "gen173-vxh9ya",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 223
+  },
+  {
+    "file": "gen171-7ofx9t-vs-baseline-camper-seed2336114545.json",
+    "gen": 171,
+    "childId": "gen171-7ofx9t",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen172-18hnuvy-vs-baseline-random-walker-seed2405777022.json",
+    "gen": 172,
+    "childId": "gen172-18hnuvy",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen175-uq5a29-vs-gen86-1nefocp-seed703208036.json",
+    "gen": 175,
+    "childId": "gen175-uq5a29",
+    "opponentId": "gen86-1nefocp",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 82
+  },
+  {
+    "file": "gen176-hq7tgq-vs-baseline-random-walker-seed1279671175.json",
+    "gen": 176,
+    "childId": "gen176-hq7tgq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 247
+  },
+  {
+    "file": "gen177-1vm6tzb-vs-baseline-random-walker-seed4225108202.json",
+    "gen": 177,
+    "childId": "gen177-1vm6tzb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen178-lytz1z-vs-baseline-random-walker-seed429542875.json",
+    "gen": 178,
+    "childId": "gen178-lytz1z",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 192
+  },
+  {
+    "file": "gen180-1a1yk3e-vs-baseline-random-walker-seed3356407203.json",
+    "gen": 180,
+    "childId": "gen180-1a1yk3e",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen179-1p3sg4e-vs-baseline-random-walker-seed2505843445.json",
+    "gen": 179,
+    "childId": "gen179-1p3sg4e",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen137-95yo4t-vs-baseline-random-walker-seed324258486.json",
+    "gen": 137,
+    "childId": "gen137-95yo4t",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen182-1qtjjby-vs-baseline-random-walker-seed1713103259.json",
+    "gen": 182,
+    "childId": "gen182-1qtjjby",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 253
+  },
+  {
+    "file": "gen183-1e8qim8-vs-baseline-random-walker-seed991110236.json",
+    "gen": 183,
+    "childId": "gen183-1e8qim8",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen185-1jo25ma-vs-baseline-random-walker-seed3782968944.json",
+    "gen": 185,
+    "childId": "gen185-1jo25ma",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen184-vxpikd-vs-baseline-random-walker-seed1075653556.json",
+    "gen": 184,
+    "childId": "gen184-vxpikd",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen186-1yvehnr-vs-gen19-7nj84h-seed1573001320.json",
+    "gen": 186,
+    "childId": "gen186-1yvehnr",
+    "opponentId": "gen19-7nj84h",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 223
+  },
+  {
+    "file": "gen187-94urlb-vs-baseline-random-walker-seed2740344011.json",
+    "gen": 187,
+    "childId": "gen187-94urlb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen188-12xbboh-vs-baseline-camper-seed1768856276.json",
+    "gen": 188,
+    "childId": "gen188-12xbboh",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 32
+  },
+  {
+    "file": "gen190-1lnc61r-vs-baseline-random-walker-seed3469719450.json",
+    "gen": 190,
+    "childId": "gen190-1lnc61r",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 227
+  },
+  {
+    "file": "gen189-1o7zrhz-vs-baseline-random-walker-seed2752292988.json",
+    "gen": 189,
+    "childId": "gen189-1o7zrhz",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 255
+  },
+  {
+    "file": "gen191-16vzstx-vs-baseline-random-walker-seed2906809802.json",
+    "gen": 191,
+    "childId": "gen191-16vzstx",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen192-i4jeqs-vs-baseline-random-walker-seed1842105533.json",
+    "gen": 192,
+    "childId": "gen192-i4jeqs",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen193-13ak3kx-vs-baseline-random-walker-seed1799960818.json",
+    "gen": 193,
+    "childId": "gen193-13ak3kx",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen194-114q4nl-vs-baseline-camper-seed2407755458.json",
+    "gen": 194,
+    "childId": "gen194-114q4nl",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 77
+  },
+  {
+    "file": "gen195-qiaraw-vs-gen173-vxh9ya-seed3975603176.json",
+    "gen": 195,
+    "childId": "gen195-qiaraw",
+    "opponentId": "gen173-vxh9ya",
+    "interestScore": 1,
+    "winner": 2,
+    "finalHp": {
+      "b1": 2,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen196-7842aq-vs-baseline-random-walker-seed2008962416.json",
+    "gen": 196,
+    "childId": "gen196-7842aq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen197-pl0pg5-vs-baseline-random-walker-seed2097662098.json",
+    "gen": 197,
+    "childId": "gen197-pl0pg5",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen198-orh9kf-vs-gen51-3qxs1l-seed2943398301.json",
+    "gen": 198,
+    "childId": "gen198-orh9kf",
+    "opponentId": "gen51-3qxs1l",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 97
+  },
+  {
+    "file": "gen199-mw3w38-vs-gen86-1nefocp-seed1208846910.json",
+    "gen": 199,
+    "childId": "gen199-mw3w38",
+    "opponentId": "gen86-1nefocp",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 162
+  },
+  {
+    "file": "gen200-mqb7ss-vs-baseline-random-walker-seed42214018.json",
+    "gen": 200,
+    "childId": "gen200-mqb7ss",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 207
+  },
+  {
+    "file": "gen201-mxj826-vs-gen83-47oiy5-seed3916462600.json",
+    "gen": 201,
+    "childId": "gen201-mxj826",
+    "opponentId": "gen83-47oiy5",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 145
+  },
+  {
+    "file": "gen202-2m103h-vs-baseline-camper-seed2317274214.json",
+    "gen": 202,
+    "childId": "gen202-2m103h",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen204-1lxbtwt-vs-baseline-rusher-seed1179969543.json",
+    "gen": 204,
+    "childId": "gen204-1lxbtwt",
+    "opponentId": "baseline-rusher",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 77
+  },
+  {
+    "file": "gen203-1wqj6o1-vs-baseline-camper-seed3947460433.json",
+    "gen": 203,
+    "childId": "gen203-1wqj6o1",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 31
+  },
+  {
+    "file": "gen206-1pjkuze-vs-gen83-47oiy5-seed345040071.json",
+    "gen": 206,
+    "childId": "gen206-1pjkuze",
+    "opponentId": "gen83-47oiy5",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 202
+  },
+  {
+    "file": "gen205-dd7vwb-vs-baseline-random-walker-seed1696611372.json",
+    "gen": 205,
+    "childId": "gen205-dd7vwb",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 1,
+    "winner": 1,
+    "finalHp": {
+      "b1": 3,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen208-18i6sd8-vs-gen86-1nefocp-seed4085166759.json",
+    "gen": 208,
+    "childId": "gen208-18i6sd8",
+    "opponentId": "gen86-1nefocp",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 152
+  },
+  {
+    "file": "gen207-1314l0k-vs-baseline-camper-seed3000723600.json",
+    "gen": 207,
+    "childId": "gen207-1314l0k",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen209-1me4bfc-vs-gen51-3qxs1l-seed2071571041.json",
+    "gen": 209,
+    "childId": "gen209-1me4bfc",
+    "opponentId": "gen51-3qxs1l",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 39
+  },
+  {
+    "file": "gen210-aay0ed-vs-baseline-camper-seed2062075818.json",
+    "gen": 210,
+    "childId": "gen210-aay0ed",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 23
+  },
+  {
+    "file": "gen211-15fwpw7-vs-baseline-camper-seed3198792536.json",
+    "gen": 211,
+    "childId": "gen211-15fwpw7",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen212-1bbymmt-vs-baseline-random-walker-seed2314876354.json",
+    "gen": 212,
+    "childId": "gen212-1bbymmt",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen213-18110i-vs-baseline-random-walker-seed1320208659.json",
+    "gen": 213,
+    "childId": "gen213-18110i",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen214-p0jbpf-vs-baseline-random-walker-seed709031772.json",
+    "gen": 214,
+    "childId": "gen214-p0jbpf",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen215-rkjtls-vs-baseline-camper-seed2162856265.json",
+    "gen": 215,
+    "childId": "gen215-rkjtls",
+    "opponentId": "baseline-camper",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 60
+  },
+  {
+    "file": "gen217-3cyinq-vs-baseline-random-walker-seed3340474660.json",
+    "gen": 217,
+    "childId": "gen217-3cyinq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen216-1f2t6ez-vs-baseline-camper-seed1274486150.json",
+    "gen": 216,
+    "childId": "gen216-1f2t6ez",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen219-1h475me-vs-baseline-random-walker-seed1431636190.json",
+    "gen": 219,
+    "childId": "gen219-1h475me",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 170
+  },
+  {
+    "file": "gen218-1cbzkri-vs-baseline-random-walker-seed3124569308.json",
+    "gen": 218,
+    "childId": "gen218-1cbzkri",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen174-ag63qq-vs-baseline-random-walker-seed3323415370.json",
+    "gen": 174,
+    "childId": "gen174-ag63qq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen222-1s8x612-vs-baseline-random-walker-seed1806734631.json",
+    "gen": 222,
+    "childId": "gen222-1s8x612",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 138
+  },
+  {
+    "file": "gen220-1wc86v2-vs-baseline-random-walker-seed2568084680.json",
+    "gen": 220,
+    "childId": "gen220-1wc86v2",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen221-ggp1dq-vs-baseline-camper-seed767332570.json",
+    "gen": 221,
+    "childId": "gen221-ggp1dq",
+    "opponentId": "baseline-camper",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 41
+  },
+  {
+    "file": "gen223-6mjejg-vs-baseline-rusher-seed860663335.json",
+    "gen": 223,
+    "childId": "gen223-6mjejg",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 83
+  },
+  {
+    "file": "gen225-1ro6f8-vs-baseline-random-walker-seed1754483798.json",
+    "gen": 225,
+    "childId": "gen225-1ro6f8",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen224-1ssx1gq-vs-baseline-random-walker-seed4090191424.json",
+    "gen": 224,
+    "childId": "gen224-1ssx1gq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen226-1w6zyy5-vs-baseline-rusher-seed794794695.json",
+    "gen": 226,
+    "childId": "gen226-1w6zyy5",
+    "opponentId": "baseline-rusher",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 118
+  },
+  {
+    "file": "gen227-rfaqyz-vs-baseline-random-walker-seed1518393499.json",
+    "gen": 227,
+    "childId": "gen227-rfaqyz",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 273
+  },
+  {
+    "file": "gen230-1qgrecm-vs-baseline-rusher-seed3785999344.json",
+    "gen": 230,
+    "childId": "gen230-1qgrecm",
+    "opponentId": "baseline-rusher",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 60
+  },
+  {
+    "file": "gen229-je0ly0-vs-baseline-random-walker-seed1223959198.json",
+    "gen": 229,
+    "childId": "gen229-je0ly0",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen228-5fxmab-vs-baseline-camper-seed3298577138.json",
+    "gen": 228,
+    "childId": "gen228-5fxmab",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen231-1fnx4tv-vs-baseline-random-walker-seed4014972271.json",
+    "gen": 231,
+    "childId": "gen231-1fnx4tv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen232-nm8xsc-vs-baseline-camper-seed1751071971.json",
+    "gen": 232,
+    "childId": "gen232-nm8xsc",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 162
+  },
+  {
+    "file": "gen233-x7vann-vs-baseline-random-walker-seed1453520429.json",
+    "gen": 233,
+    "childId": "gen233-x7vann",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen235-1pje48r-vs-gen51-3qxs1l-seed3032544818.json",
+    "gen": 235,
+    "childId": "gen235-1pje48r",
+    "opponentId": "gen51-3qxs1l",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 109
+  },
+  {
+    "file": "gen236-r9taed-vs-gen30-k88gqz-seed3645213670.json",
+    "gen": 236,
+    "childId": "gen236-r9taed",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 87
+  },
+  {
+    "file": "gen181-rmrqp7-vs-baseline-random-walker-seed1893427926.json",
+    "gen": 181,
+    "childId": "gen181-rmrqp7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen237-1avk47y-vs-baseline-random-walker-seed2459971308.json",
+    "gen": 237,
+    "childId": "gen237-1avk47y",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 5,
+    "winner": 2,
+    "finalHp": {
+      "b1": 1,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen238-1ctm5qn-vs-gen216-1f2t6ez-seed2635666200.json",
+    "gen": 238,
+    "childId": "gen238-1ctm5qn",
+    "opponentId": "gen216-1f2t6ez",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 31
+  },
+  {
+    "file": "gen239-boharx-vs-baseline-random-walker-seed1912709314.json",
+    "gen": 239,
+    "childId": "gen239-boharx",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen241-1hdhxig-vs-gen224-1ssx1gq-seed3442419834.json",
+    "gen": 241,
+    "childId": "gen241-1hdhxig",
+    "opponentId": "gen224-1ssx1gq",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 154
+  },
+  {
+    "file": "gen240-ef20qt-vs-gen202-2m103h-seed2918124346.json",
+    "gen": 240,
+    "childId": "gen240-ef20qt",
+    "opponentId": "gen202-2m103h",
+    "interestScore": 1,
+    "winner": 2,
+    "finalHp": {
+      "b1": 2,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen242-1ygpmif-vs-baseline-random-walker-seed1429246436.json",
+    "gen": 242,
+    "childId": "gen242-1ygpmif",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 8,
+    "winner": null,
+    "finalHp": {
+      "b1": 1,
+      "b2": 1
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen244-tls7bo-vs-gen173-vxh9ya-seed4188871131.json",
+    "gen": 244,
+    "childId": "gen244-tls7bo",
+    "opponentId": "gen173-vxh9ya",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen243-nm8vmj-vs-baseline-random-walker-seed531513854.json",
+    "gen": 243,
+    "childId": "gen243-nm8vmj",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen246-vf5ylt-vs-baseline-random-walker-seed622241111.json",
+    "gen": 246,
+    "childId": "gen246-vf5ylt",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 81
+  },
+  {
+    "file": "gen247-b2r57c-vs-baseline-random-walker-seed1658328455.json",
+    "gen": 247,
+    "childId": "gen247-b2r57c",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen245-n9z2cd-vs-baseline-random-walker-seed203210469.json",
+    "gen": 245,
+    "childId": "gen245-n9z2cd",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen248-1oje9g3-vs-baseline-random-walker-seed380028369.json",
+    "gen": 248,
+    "childId": "gen248-1oje9g3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 5,
+    "winner": 2,
+    "finalHp": {
+      "b1": 1,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen249-16hrw3m-vs-gen173-vxh9ya-seed188398661.json",
+    "gen": 249,
+    "childId": "gen249-16hrw3m",
+    "opponentId": "gen173-vxh9ya",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 76
+  },
+  {
+    "file": "gen250-1a2muy1-vs-baseline-random-walker-seed1552523704.json",
+    "gen": 250,
+    "childId": "gen250-1a2muy1",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 147
+  },
+  {
+    "file": "gen251-dftled-vs-baseline-camper-seed4124284074.json",
+    "gen": 251,
+    "childId": "gen251-dftled",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen253-1qxvoge-vs-baseline-random-walker-seed2134210151.json",
+    "gen": 253,
+    "childId": "gen253-1qxvoge",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 138
+  },
+  {
+    "file": "gen252-1czpq9p-vs-baseline-random-walker-seed3528914609.json",
+    "gen": 252,
+    "childId": "gen252-1czpq9p",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 199
+  },
+  {
+    "file": "gen255-1or7h05-vs-baseline-random-walker-seed1997049655.json",
+    "gen": 255,
+    "childId": "gen255-1or7h05",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen256-8omtei-vs-baseline-random-walker-seed946876902.json",
+    "gen": 256,
+    "childId": "gen256-8omtei",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen254-17957ku-vs-baseline-camper-seed3442088727.json",
+    "gen": 254,
+    "childId": "gen254-17957ku",
+    "opponentId": "baseline-camper",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 60
+  },
+  {
+    "file": "gen257-1nsdnlp-vs-gen86-1nefocp-seed3116199083.json",
+    "gen": 257,
+    "childId": "gen257-1nsdnlp",
+    "opponentId": "gen86-1nefocp",
+    "interestScore": 1,
+    "winner": 2,
+    "finalHp": {
+      "b1": 2,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen259-15ryjmz-vs-gen224-1ssx1gq-seed1793960910.json",
+    "gen": 259,
+    "childId": "gen259-15ryjmz",
+    "opponentId": "gen224-1ssx1gq",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 62
+  },
+  {
+    "file": "gen258-tawccc-vs-baseline-random-walker-seed1253499536.json",
+    "gen": 258,
+    "childId": "gen258-tawccc",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 97
+  },
+  {
+    "file": "gen260-1q9laau-vs-baseline-random-walker-seed2767356338.json",
+    "gen": 260,
+    "childId": "gen260-1q9laau",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen262-rypigv-vs-baseline-rusher-seed3161979486.json",
+    "gen": 262,
+    "childId": "gen262-rypigv",
+    "opponentId": "baseline-rusher",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 40
+  },
+  {
+    "file": "gen263-n17uei-vs-gen222-1s8x612-seed3181301468.json",
+    "gen": 263,
+    "childId": "gen263-n17uei",
+    "opponentId": "gen222-1s8x612",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 199
+  },
+  {
+    "file": "gen261-2wq26o-vs-baseline-random-walker-seed1125383539.json",
+    "gen": 261,
+    "childId": "gen261-2wq26o",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen265-zj70m7-vs-baseline-random-walker-seed866022319.json",
+    "gen": 265,
+    "childId": "gen265-zj70m7",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 1,
+    "finalHp": {
+      "b1": 1,
+      "b2": 0
+    },
+    "ticks": 229
+  },
+  {
+    "file": "gen264-1kvkby3-vs-baseline-random-walker-seed775614195.json",
+    "gen": 264,
+    "childId": "gen264-1kvkby3",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen267-46ru0e-vs-gen37-18jvzj3-seed1815677356.json",
+    "gen": 267,
+    "childId": "gen267-46ru0e",
+    "opponentId": "gen37-18jvzj3",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 180
+  },
+  {
+    "file": "gen269-44bq6s-vs-baseline-camper-seed3786580922.json",
+    "gen": 269,
+    "childId": "gen269-44bq6s",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen268-rbicmq-vs-baseline-random-walker-seed955611063.json",
+    "gen": 268,
+    "childId": "gen268-rbicmq",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen271-1vg2d8p-vs-baseline-random-walker-seed3970062309.json",
+    "gen": 271,
+    "childId": "gen271-1vg2d8p",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 273
+  },
+  {
+    "file": "gen270-5t5liy-vs-baseline-random-walker-seed1281404641.json",
+    "gen": 270,
+    "childId": "gen270-5t5liy",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 127
+  },
+  {
+    "file": "gen272-s7h5sp-vs-baseline-random-walker-seed1658227144.json",
+    "gen": 272,
+    "childId": "gen272-s7h5sp",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen274-6pt1pi-vs-baseline-random-walker-seed1590966218.json",
+    "gen": 274,
+    "childId": "gen274-6pt1pi",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 155
+  },
+  {
+    "file": "gen273-8wz0dd-vs-baseline-random-walker-seed857805520.json",
+    "gen": 273,
+    "childId": "gen273-8wz0dd",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen275-173zejk-vs-baseline-random-walker-seed2374099602.json",
+    "gen": 275,
+    "childId": "gen275-173zejk",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen276-1mwcjuu-vs-baseline-random-walker-seed2175597124.json",
+    "gen": 276,
+    "childId": "gen276-1mwcjuu",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen277-11zdhu0-vs-gen242-1ygpmif-seed1324471956.json",
+    "gen": 277,
+    "childId": "gen277-11zdhu0",
+    "opponentId": "gen242-1ygpmif",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 229
+  },
+  {
+    "file": "gen278-53jbzx-vs-baseline-random-walker-seed1035821821.json",
+    "gen": 278,
+    "childId": "gen278-53jbzx",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen279-efptw4-vs-gen30-k88gqz-seed882940233.json",
+    "gen": 279,
+    "childId": "gen279-efptw4",
+    "opponentId": "gen30-k88gqz",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 36
+  },
+  {
+    "file": "gen281-12aj58o-vs-baseline-random-walker-seed1278491900.json",
+    "gen": 281,
+    "childId": "gen281-12aj58o",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 170
+  },
+  {
+    "file": "gen280-etrmtd-vs-baseline-random-walker-seed3224925996.json",
+    "gen": 280,
+    "childId": "gen280-etrmtd",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 115
+  },
+  {
+    "file": "gen283-14qpmoh-vs-baseline-camper-seed1412273673.json",
+    "gen": 283,
+    "childId": "gen283-14qpmoh",
+    "opponentId": "baseline-camper",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 82
+  },
+  {
+    "file": "gen282-1wwp9tl-vs-baseline-random-walker-seed1522704531.json",
+    "gen": 282,
+    "childId": "gen282-1wwp9tl",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 5,
+    "winner": 2,
+    "finalHp": {
+      "b1": 1,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen285-iozhn9-vs-baseline-camper-seed4216852681.json",
+    "gen": 285,
+    "childId": "gen285-iozhn9",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen284-15ee590-vs-baseline-random-walker-seed793925537.json",
+    "gen": 284,
+    "childId": "gen284-15ee590",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen286-1ra79uw-vs-baseline-camper-seed1881210719.json",
+    "gen": 286,
+    "childId": "gen286-1ra79uw",
+    "opponentId": "baseline-camper",
+    "interestScore": 0,
+    "winner": null,
+    "finalHp": {
+      "b1": 3,
+      "b2": 3
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen287-1k0vzvv-vs-baseline-random-walker-seed656218512.json",
+    "gen": 287,
+    "childId": "gen287-1k0vzvv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 286
+  },
+  {
+    "file": "gen288-h3c50l-vs-baseline-random-walker-seed4140568784.json",
+    "gen": 288,
+    "childId": "gen288-h3c50l",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen289-i9pfy4-vs-gen202-2m103h-seed4244228190.json",
+    "gen": 289,
+    "childId": "gen289-i9pfy4",
+    "opponentId": "gen202-2m103h",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen290-aiw5zv-vs-baseline-random-walker-seed1974603507.json",
+    "gen": 290,
+    "childId": "gen290-aiw5zv",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen291-4npi0k-vs-baseline-random-walker-seed1114639978.json",
+    "gen": 291,
+    "childId": "gen291-4npi0k",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 9,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen292-1qxw85j-vs-baseline-random-walker-seed2293615408.json",
+    "gen": 292,
+    "childId": "gen292-1qxw85j",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 116
+  },
+  {
+    "file": "gen234-5f36lk-vs-baseline-random-walker-seed4162420882.json",
+    "gen": 234,
+    "childId": "gen234-5f36lk",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen294-1ccqeos-vs-baseline-random-walker-seed1261181724.json",
+    "gen": 294,
+    "childId": "gen294-1ccqeos",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 212
+  },
+  {
+    "file": "gen293-14i2mr2-vs-baseline-random-walker-seed126075904.json",
+    "gen": 293,
+    "childId": "gen293-14i2mr2",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen295-1y1dspy-vs-baseline-random-walker-seed3476830099.json",
+    "gen": 295,
+    "childId": "gen295-1y1dspy",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 6,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 2
+    },
+    "ticks": 217
+  },
+  {
+    "file": "gen297-i24r0f-vs-gen222-1s8x612-seed3431290956.json",
+    "gen": 297,
+    "childId": "gen297-i24r0f",
+    "opponentId": "gen222-1s8x612",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 152
+  },
+  {
+    "file": "gen296-1044gdw-vs-baseline-random-walker-seed3274548183.json",
+    "gen": 296,
+    "childId": "gen296-1044gdw",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 3,
+    "winner": 2,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "ticks": 198
+  },
+  {
+    "file": "gen298-4b2so7-vs-baseline-camper-seed1640147768.json",
+    "gen": 298,
+    "childId": "gen298-4b2so7",
+    "opponentId": "baseline-camper",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 115
+  },
+  {
+    "file": "gen299-1xemlrl-vs-gen202-2m103h-seed565222703.json",
+    "gen": 299,
+    "childId": "gen299-1xemlrl",
+    "opponentId": "gen202-2m103h",
+    "interestScore": 4,
+    "winner": null,
+    "finalHp": {
+      "b1": 2,
+      "b2": 2
+    },
+    "ticks": 300
+  },
+  {
+    "file": "gen300-10fogve-vs-gen37-18jvzj3-seed773133576.json",
+    "gen": 300,
+    "childId": "gen300-10fogve",
+    "opponentId": "gen37-18jvzj3",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 46
+  },
+  {
+    "file": "gen266-1dnxku1-vs-baseline-random-walker-seed674134798.json",
+    "gen": 266,
+    "childId": "gen266-1dnxku1",
+    "opponentId": "baseline-random-walker",
+    "interestScore": 12,
+    "winner": null,
+    "finalHp": {
+      "b1": 0,
+      "b2": 0
+    },
+    "ticks": 212
+  }
+]

@@ -1,0 +1,164 @@
+{
+  "list": [
+    {
+      "signature": "deterministicHash is not defined",
+      "text": "Only call deterministicHash inside act (using lib.deterministicHash) and never reference it in helper functions defined outside act.",
+      "born_gen": 120,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "9/20 with vs 17/20 without, p=0.0094",
+      "p": 0.009350563021308255,
+      "retired_gen": 205
+    }
+  ],
+  "errorCounts": {
+    "dx is not defined": 1,
+    "state is not defined": 2,
+    "Script execution timed out after 10ms": 1,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "lib is not defined": 13,
+    "Cannot read properties of undefined (reading 'w')": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 5,
+    "Cannot read properties of null (reading 'x')": 6,
+    "blocked.has is not a function": 3,
+    "deterministicHash is not defined": 69,
+    "moveScore is not defined": 1,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "Spread syntax requires ...iterable[Symbol.iterator] to be a function": 1,
+    "predictNextPosition is not a function": 33,
+    "canStep is not a function": 9,
+    "Cannot access 'h' before initialization": 1,
+    "lib.predictNextPosition is not iterable (cannot read property Symbol(Symbol.iterator))": 1
+  },
+  "rejected": {
+    "lib is not defined": 10,
+    "Cannot read properties of null (reading 'x')": 5,
+    "deterministicHash is not defined": 62,
+    "predictNextPosition is not a function": 29,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 5,
+    "canStep is not a function": 5
+  },
+  "trials": [
+    {
+      "gen": 55,
+      "signature": "lib is not defined",
+      "text": "Never reference lib outside act; define helpers separately and call them inside act, passing lib as an argument, or access lib only via act's parameters.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 10,
+      "p": 0.261554,
+      "canonized": false
+    },
+    {
+      "gen": 120,
+      "signature": "deterministicHash is not defined",
+      "text": "Only call deterministicHash inside act (using lib.deterministicHash) and never reference it in helper functions defined outside act.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 17,
+      "p": 0.009351,
+      "canonized": true
+    },
+    {
+      "gen": 148,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; keep all helper functions inside `act` or pass `lib` as a parameter to any external helper you call.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 14,
+      "p": 0.257238,
+      "canonized": false
+    },
+    {
+      "gen": 170,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Never access properties of objects that may be null; always initialize `act.mem.seen` (and similar fields) to a non‑null object before reading its `.x` property.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 5,
+      "p": 0.975814,
+      "canonized": false
+    },
+    {
+      "gen": 148,
+      "signature": "deterministicHash is not defined",
+      "text": "Never call deterministicHash (or any lib function) from top‑level helpers; pass lib into helpers or invoke it only inside act’s body.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 8,
+      "p": 0.738446,
+      "canonized": false
+    },
+    {
+      "gen": 221,
+      "signature": "predictNextPosition is not a function",
+      "text": "Inside act, always reference `lib.predictNextPosition` (or assign `const predictNextPosition = lib.predictNextPosition`) instead of calling `predictNextPosition` as a free function.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 13,
+      "p": 0.749698,
+      "canonized": false
+    },
+    {
+      "gen": 262,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never iterate over a possibly undefined value—always coalesce to an empty array (e.g., `for (const w of state.walls||[])` or `state.walls?.[Symbol.iterator]`).",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 6,
+      "p": 0.749698,
+      "canonized": false
+    },
+    {
+      "gen": 263,
+      "signature": "deterministicHash is not defined",
+      "text": "Never define helper functions or variables outside `act`; always create them inside `act` (or attach to `act` before first use) so `deterministicHash` is never referenced globally.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 11,
+      "p": 0.376186,
+      "canonized": false
+    },
+    {
+      "gen": 264,
+      "signature": "predictNextPosition is not a function",
+      "text": "Never call or reference helper functions (e.g., `predictNextPosition`) outside `act`; define or import them inside `act`’s body or via `lib` so they exist at runtime.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 12,
+      "p": 0.375593,
+      "canonized": false
+    },
+    {
+      "gen": 276,
+      "signature": "canStep is not a function",
+      "text": "Never call `lib.canStep` from top‑level or helpers defined outside `act`; always invoke it inside `act` or pass `lib` as a parameter to any helper function that uses it.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 16,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 279,
+      "signature": "predictNextPosition is not a function",
+      "text": "Always call lib.predictNextPosition inside act and never assign or redeclare a variable named predictNextPosition in any scope.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 10,
+      "p": 0.899856,
+      "canonized": false
+    },
+    {
+      "gen": 282,
+      "signature": "deterministicHash is not defined",
+      "text": "Never call `lib.deterministicHash` (or any `lib` member) outside `act`; compute hashes only inside `act`’s body or pass the result in, avoiding outer‑scope references.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    }
+  ]
+}

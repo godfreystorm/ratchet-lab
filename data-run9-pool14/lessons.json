@@ -1,0 +1,195 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare any helper functions inside `act` (or pass `lib` as an argument) so only `act`’s scope accesses it.",
+      "born_gen": 18,
+      "status": "active",
+      "postCrashes": 2,
+      "trial": "1/20 with vs 9/20 without, p=0.0042",
+      "p": 0.0041808670840928815
+    },
+    {
+      "signature": "isTileFree is not a function",
+      "text": "Define all helper functions inside act and call lib.isTileFree(state, x, y) directly; never reference isTileFree as a global function.",
+      "born_gen": 198,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "12/20 with vs 19/20 without, p=0.0098",
+      "p": 0.009828009828009835,
+      "retired_gen": 249
+    }
+  ],
+  "errorCounts": {
+    "state is not defined": 3,
+    "lib is not defined": 66,
+    "Cannot read properties of null (reading 'x')": 2,
+    "Cannot set properties of undefined (setting 'lastSeen')": 1,
+    "isTileFree is not a function": 59,
+    "unknown runtime error": 10,
+    "isInLineOfFire is not defined": 14,
+    "Cannot read properties of undefined (reading 'w')": 55,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "Cannot read properties of undefined (reading '0')": 4,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "myY is not defined": 1
+  },
+  "rejected": {
+    "isTileFree is not a function": 48,
+    "Cannot read properties of undefined (reading 'w')": 54,
+    "isInLineOfFire is not defined": 10,
+    "unknown runtime error": 10
+  },
+  "trials": [
+    {
+      "gen": 18,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare any helper functions inside `act` (or pass `lib` as an argument) so only `act`’s scope accesses it.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 9,
+      "p": 0.004181,
+      "canonized": true
+    },
+    {
+      "gen": 77,
+      "signature": "isTileFree is not a function",
+      "text": "Never reference `lib` functions (e.g., `isTileFree`) outside the `act(state, lib)` body—call them only within `act` after receiving the `lib` argument.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 17,
+      "p": 0.136672,
+      "canonized": false
+    },
+    {
+      "gen": 134,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access properties of possibly undefined objects; guard with `if(state.you && state.you.w)` or use optional chaining `state.you?.w`.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 14,
+      "p": 0.100144,
+      "canonized": false
+    },
+    {
+      "gen": 160,
+      "signature": "isTileFree is not a function",
+      "text": "Never call isTileFree without the lib argument; pass lib into every helper or reference lib.isTileFree inside act only.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 17,
+      "p": 0.829175,
+      "canonized": false
+    },
+    {
+      "gen": 177,
+      "signature": "isInLineOfFire is not defined",
+      "text": "Declare all helper functions outside `act` (or pass `lib` to them) instead of defining them inside `act` where `lib` isn’t in scope.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 10,
+      "p": 0.975814,
+      "canonized": false
+    },
+    {
+      "gen": 134,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard nested properties with explicit checks (e.g., `if (state.arena && typeof state.arena.w === \"number\") …`) instead of relying on optional chaining that may read undefined.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 11,
+      "p": 0.263627,
+      "canonized": false
+    },
+    {
+      "gen": 186,
+      "signature": "unknown runtime error",
+      "text": "Never define or call helper functions that close over `state` or `lib` outside `act`; keep every `state`/`lib` usage inside `act`’s own body only.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 10,
+      "p": 0.166607,
+      "canonized": false
+    },
+    {
+      "gen": 198,
+      "signature": "isTileFree is not a function",
+      "text": "Define all helper functions inside act and call lib.isTileFree(state, x, y) directly; never reference isTileFree as a global function.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 19,
+      "p": 0.009828,
+      "canonized": true
+    },
+    {
+      "gen": 201,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Define every helper inside act or pass state and lib explicitly; never call functions that close over undefined state/lib outside act’s scope.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 14,
+      "p": 0.936307,
+      "canonized": false
+    },
+    {
+      "gen": 253,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never reference `state` or `lib` inside helper functions defined outside `act`; pass needed values as parameters instead.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 14,
+      "p": 0.166607,
+      "canonized": false
+    },
+    {
+      "gen": 240,
+      "signature": "unknown runtime error",
+      "text": "Never use `state` or `lib` outside the `act` function; keep all helper definitions inside `act`'s body.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 6,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 258,
+      "signature": "isTileFree is not a function",
+      "text": "Always call `lib.isTileFree` directly inside `act` (e.g., `if (lib.isTileFree(x,y)) …`) and never reference `isTileFree` as a free variable outside the function.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 13,
+      "p": 0.373764,
+      "canonized": false
+    },
+    {
+      "gen": 260,
+      "signature": "isInLineOfFire is not defined",
+      "text": "Define all helper functions inside act or pass lib as a parameter; never call lib.isInLineOfFire from top‑level code.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 7,
+      "p": 0.742762,
+      "canonized": false
+    },
+    {
+      "gen": 258,
+      "signature": "isTileFree is not a function",
+      "text": "Always call lib.isTileFree (or pass it as a parameter) inside act; never reference bare isTileFree, which isn’t defined in the bot’s scope.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 12,
+      "p": 0.263627,
+      "canonized": false
+    },
+    {
+      "gen": 298,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access `state.arena` directly inside helper functions; always pass `state` (or needed properties) as parameters to those helpers.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 13,
+      "p": 0.849578,
+      "canonized": false
+    }
+  ]
+}

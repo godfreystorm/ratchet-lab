@@ -1,0 +1,229 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare all helper functions inside `act` or pass `lib` explicitly as a parameter to any external helper.",
+      "born_gen": 50,
+      "status": "active",
+      "postCrashes": 2,
+      "trial": "1/20 with vs 7/20 without, p=0.0218",
+      "p": 0.021798021798021632
+    },
+    {
+      "signature": "walls.has is not a function",
+      "text": "Do not call `.has` on `state.walls`; treat `walls` as an object/array and use `walls[dir]` or `walls.includes(dir)` instead.",
+      "born_gen": 288,
+      "status": "active",
+      "postCrashes": 0,
+      "trial": "5/20 with vs 12/20 without, p=0.0268",
+      "p": 0.0267754962971868
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 37,
+    "Cannot read properties of undefined (reading 'w')": 9,
+    "Cannot read properties of undefined (reading 'length')": 11,
+    "Cannot read properties of null (reading 'length')": 8,
+    "walls.has is not a function": 38,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "opposite is not a function": 1,
+    "canMove is not a function": 89,
+    "lib.chooseDirectionTowardsWithWallPreference is not a function": 19,
+    "state is not defined": 1,
+    "Script execution timed out after 10ms": 1,
+    "Cannot access 'order' before initialization": 1,
+    "opposite is not defined": 1,
+    "(intermediate value)(intermediate value)(intermediate value) is not iterable": 1
+  },
+  "rejected": {
+    "lib is not defined": 5,
+    "Cannot read properties of undefined (reading 'w')": 5,
+    "Cannot read properties of undefined (reading 'length')": 10,
+    "Cannot read properties of null (reading 'length')": 5,
+    "walls.has is not a function": 32,
+    "canMove is not a function": 84,
+    "lib.chooseDirectionTowardsWithWallPreference is not a function": 15
+  },
+  "trials": [
+    {
+      "gen": 23,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare all helper functions separately and call them *inside* `act(state, lib)` without using `lib` in the outer script.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 21,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard against undefined by checking each object before property access (e.g., `if (enemy && enemy.x !== undefined) …`) or use optional chaining (`enemy?.x`).",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 20,
+      "p": 0.24359,
+      "canonized": false
+    },
+    {
+      "gen": 26,
+      "signature": "Cannot read properties of undefined (reading 'length')",
+      "text": "Always check that any variable you call `.length` on is defined (e.g., `if (arr && arr.length) …` or initialize it to `[]` before use).",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 17,
+      "p": 0.946985,
+      "canonized": false
+    },
+    {
+      "gen": 43,
+      "signature": "Cannot read properties of null (reading 'length')",
+      "text": "Always verify a variable is non‑null before accessing its .length property (e.g., `if (arr && arr.length) { … }`).",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 13,
+      "p": 0.922406,
+      "canonized": false
+    },
+    {
+      "gen": 50,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare all helper functions inside `act` or pass `lib` explicitly as a parameter to any external helper.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 7,
+      "p": 0.021798,
+      "canonized": true
+    },
+    {
+      "gen": 72,
+      "signature": "Cannot read properties of undefined (reading 'length')",
+      "text": "Never assume a variable is an array; always verify it exists before accessing `.length` (e.g., `if (myArray && myArray.length) { … }`).",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 9,
+      "p": 0.897536,
+      "canonized": false
+    },
+    {
+      "gen": 90,
+      "signature": "walls.has is not a function",
+      "text": "Never assign a non‑Set value to `walls` inside act; keep the global `walls` Set unchanged and call `walls.has(...)` only on that Set.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 129,
+      "signature": "canMove is not a function",
+      "text": "Define all helper functions inside act’s body; avoid declaring them outside where lib’s methods (e.g., canMove) are undefined.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 10,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 143,
+      "signature": "walls.has is not a function",
+      "text": "Never use `walls.has(...)`; `state.walls` is an array, so use `walls.includes(...)` or convert it to a Set first—avoid calling Set methods on the raw walls array.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 11,
+      "p": 0.999782,
+      "canonized": false
+    },
+    {
+      "gen": 157,
+      "signature": "lib.chooseDirectionTowardsWithWallPreference is not a function",
+      "text": "Never destructure or call lib functions outside act; only use lib inside act’s body, e.g., call lib.chooseDirectionTowardsWithWallPreference within act.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 15,
+      "p": 0.365547,
+      "canonized": false
+    },
+    {
+      "gen": 129,
+      "signature": "canMove is not a function",
+      "text": "Always access movement via `lib?.canMove?.bind(lib)` or check `typeof lib.canMove==='function'` before calling; never assume `lib` or `canMove` exists.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 12,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 191,
+      "signature": "walls.has is not a function",
+      "text": "Never treat the “walls” array as a Set—use `lib.walls.has()` or `Array.includes()`, and avoid naming any local variable `walls` that shadows `lib.walls`.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    },
+    {
+      "gen": 216,
+      "signature": "canMove is not a function",
+      "text": "Never reference or destructure library functions (e.g., `canMove`) outside `act`; call them only inside `act`’s body using the `lib` argument you receive.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 215,
+      "signature": "lib.chooseDirectionTowardsWithWallPreference is not a function",
+      "text": "Never declare helper functions or variables that capture `lib` outside `act`; define all `lib.*` calls inside `act`’s body so the passed `lib` object is always in scope.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 6,
+      "p": 0.749698,
+      "canonized": false
+    },
+    {
+      "gen": 216,
+      "signature": "canMove is not a function",
+      "text": "Always invoke lib.canMove only within act’s body—never call it from helper functions defined outside act, because lib isn’t available there.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 257,
+      "signature": "lib.chooseDirectionTowardsWithWallPreference is not a function",
+      "text": "Call lib.chooseDirectionTowardsWithWallPreference only inside act’s body; do not reference or alias lib functions outside the act function.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 6,
+      "p": 0.839867,
+      "canonized": false
+    },
+    {
+      "gen": 288,
+      "signature": "walls.has is not a function",
+      "text": "Do not call `.has` on `state.walls`; treat `walls` as an object/array and use `walls[dir]` or `walls.includes(dir)` instead.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 12,
+      "p": 0.026775,
+      "canonized": true
+    },
+    {
+      "gen": 290,
+      "signature": "canMove is not a function",
+      "text": "Always call movement via the passed‑in `lib` object inside `act` (e.g., `lib.canMove(dir)`), never rely on a globally‑named `canMove` or destructure it outside the function.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 6,
+      "p": 0.5,
+      "canonized": false
+    }
+  ]
+}

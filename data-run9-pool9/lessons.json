@@ -1,0 +1,68 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `function act(state, lib){…}`; keep all lib calls inside act’s body and never use `lib` in top‑level code or helper functions.",
+      "born_gen": 188,
+      "status": "active",
+      "postCrashes": 2,
+      "trial": "0/20 with vs 6/20 without, p=0.0101",
+      "p": 0.010098010098010153
+    }
+  ],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 18,
+    "lib is not defined": 21,
+    "unknown runtime error": 4,
+    "Cannot read properties of undefined (reading '0')": 2,
+    "Cannot destructure property 'dx' of 'delta[dir]' as it is undefined.": 2,
+    "Cannot read properties of null (reading 'x')": 1,
+    "Cannot read properties of undefined (reading 'map')": 1
+  },
+  "rejected": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "lib is not defined": 5
+  },
+  "trials": [
+    {
+      "gen": 104,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard against undefined before destructuring or spreading `state` or `lib` (e.g., `const {players}=state||{};`) so you never attempt to iterate over a non‑iterable.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 13,
+      "p": 0.102464,
+      "canonized": false
+    },
+    {
+      "gen": 98,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `function act(state, lib){…}`; keep all helper functions defined inside `act` or pass `lib` as a parameter, never as a global variable.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 1,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 188,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `function act(state, lib){…}`; keep all lib calls inside act’s body and never use `lib` in top‑level code or helper functions.",
+      "armSize": 20,
+      "withCrashes": 0,
+      "withoutCrashes": 6,
+      "p": 0.010098,
+      "canonized": true
+    },
+    {
+      "gen": 249,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always ensure collections exist before iterating—initialize with defaults like `const walls = state.walls || [];` so methods such as `.map` never receive undefined.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 4,
+      "p": 0.5,
+      "canonized": false
+    }
+  ]
+}

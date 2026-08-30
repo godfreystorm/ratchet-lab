@@ -1,0 +1,188 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; only use it inside the function body, and keep all helper functions defined without accessing `lib`.",
+      "born_gen": 142,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "5/20 with vs 12/20 without, p=0.0268",
+      "p": 0.0267754962971868,
+      "retired_gen": 274
+    },
+    {
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always verify objects exist before property access—e.g., `if (state && state.x !== null) { … }`—and never read `state.x` or `lib.x` directly without a null‑check.",
+      "born_gen": 193,
+      "status": "active",
+      "postCrashes": 1,
+      "trial": "9/20 with vs 17/20 without, p=0.0094",
+      "p": 0.009350563021308255
+    }
+  ],
+  "errorCounts": {
+    "Cannot read properties of undefined (reading 'd')": 1,
+    "state is not defined": 1,
+    "Cannot read properties of undefined (reading '0')": 3,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 19,
+    "ex is not defined": 1,
+    "hash is not defined": 1,
+    "lib is not defined": 24,
+    "Cannot read properties of null (reading 'x')": 6,
+    "Script execution timed out after 10ms": 4,
+    "Cannot read properties of undefined (reading 'w')": 28,
+    "lastSeen is not defined": 1,
+    "walls is not iterable": 21,
+    "unknown runtime error": 2,
+    "Cannot read properties of undefined (reading '1')": 1,
+    "Assignment to constant variable.": 1
+  },
+  "rejected": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 19,
+    "lib is not defined": 20,
+    "Cannot read properties of undefined (reading 'w')": 24,
+    "walls is not iterable": 18
+  },
+  "trials": [
+    {
+      "gen": 71,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always check that any collection (e.g., state.walls) is defined and iterable before looping or spreading—guard with `if (Array.isArray(state.walls))` or similar.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 7,
+      "p": 0.063693,
+      "canonized": false
+    },
+    {
+      "gen": 142,
+      "signature": "lib is not defined",
+      "text": "Never access `lib` outside `function act(state, lib){…}`; keep all logic inside `act` and only reference `lib` within that function’s body.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 13,
+      "p": 0.170322,
+      "canonized": false
+    },
+    {
+      "gen": 173,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never assume `state.arena` exists—always destructure it inside `act` (e.g., `const { arena:{w, h}= {} } = state;`) or check `state.arena` before using its `w`/`h`.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 12,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 178,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never access `state` or `lib` outside the `act` function; keep all iteration on those variables inside `act` with proper defaults.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 16,
+      "p": 0.150422,
+      "canonized": false
+    },
+    {
+      "gen": 189,
+      "signature": "walls is not iterable",
+      "text": "Always guard the walls array before looping: `for (const p of (state.walls ?? [])) { … }` (or check `Array.isArray(state.walls)`), never assume `walls` is iterable.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 6,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 142,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; only use it inside the function body, and keep all helper functions defined without accessing `lib`.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 12,
+      "p": 0.026775,
+      "canonized": true
+    },
+    {
+      "gen": 192,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access `state` or `lib` inside helper functions; only use them inside `act` or pass them as arguments explicitly.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 15,
+      "p": 0.365547,
+      "canonized": false
+    },
+    {
+      "gen": 193,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always verify objects exist before property access—e.g., `if (state && state.x !== null) { … }`—and never read `state.x` or `lib.x` directly without a null‑check.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 17,
+      "p": 0.009351,
+      "canonized": true
+    },
+    {
+      "gen": 231,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never reference state properties (e.g., state.arena.w) outside act’s body; always access them inside act using the provided parameters.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 241,
+      "signature": "walls is not iterable",
+      "text": "Never reference a global `walls` array; always loop over `state.walls` (or `lib.walls`) inside `act`, ensuring the variable exists and is iterable.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 14,
+      "p": 0.863328,
+      "canonized": false
+    },
+    {
+      "gen": 278,
+      "signature": "lib is not defined",
+      "text": "Only access `lib` inside the `act(state, lib)` function; never reference it in top‑level code or helper definitions outside `act`.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 12,
+      "p": 0.263627,
+      "canonized": false
+    },
+    {
+      "gen": 284,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never reference a possibly‑undefined variable; always declare and assign it (e.g., `const arena = state.arena;`) before iterating or spreading it.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 2,
+      "p": 0.978202,
+      "canonized": false
+    },
+    {
+      "gen": 279,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always verify `state.arena` exists before destructuring `{ w, h }`—e.g., `if (!state.arena) return …`—to prevent reading undefined .w.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 6,
+      "p": 0.839867,
+      "canonized": false
+    },
+    {
+      "gen": 241,
+      "signature": "walls is not iterable",
+      "text": "Never reference a bare `walls` identifier; always use `lib.arena.walls` (or another defined array) inside `act`, and never try to iterate over an undefined variable.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 11,
+      "p": 0.952077,
+      "canonized": false
+    }
+  ]
+}

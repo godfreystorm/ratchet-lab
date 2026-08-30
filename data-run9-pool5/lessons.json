@@ -1,0 +1,291 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Only access `lib` inside `act`; never reference `lib` in top‑level code or in helper functions defined outside `act`’s own body.",
+      "born_gen": 67,
+      "status": "active",
+      "postCrashes": 3,
+      "trial": "11/20 with vs 17/20 without, p=0.0412",
+      "p": 0.04117938850975533
+    },
+    {
+      "signature": "walls is not iterable",
+      "text": "Never assign `walls` (or any state property) to a top‑level constant; always reference `state.walls` inside `act` (or pass it as a parameter) so it isn’t shadowed or accessed before `act` runs.",
+      "born_gen": 216,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "7/20 with vs 17/20 without, p=0.0015",
+      "p": 0.0015282245538085306,
+      "retired_gen": 290
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 34,
+    "walls is not iterable": 55,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 14,
+    "Script execution timed out after 10ms": 27,
+    "unknown runtime error": 3,
+    "tryMove is not defined": 1,
+    "Cannot read properties of undefined (reading 'length')": 11,
+    "ws.some is not a function": 10,
+    "Cannot read properties of null (reading 'x')": 1,
+    "hasLineOfSight is not defined": 19,
+    "Cannot read properties of undefined (reading '0')": 4,
+    "Spread syntax requires ...iterable[Symbol.iterator] to be a function": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 14,
+    "ringPos is not iterable": 1
+  },
+  "rejected": {
+    "walls is not iterable": 52,
+    "lib is not defined": 5,
+    "Script execution timed out after 10ms": 23,
+    "ws.some is not a function": 10,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "hasLineOfSight is not defined": 16,
+    "Cannot read properties of undefined (reading 'length')": 10,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 10
+  },
+  "trials": [
+    {
+      "gen": 31,
+      "signature": "walls is not iterable",
+      "text": "Never access a global `walls` array; always use the `walls` provided in the `state` or `lib` parameters inside act.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 13,
+      "p": 0.373764,
+      "canonized": false
+    },
+    {
+      "gen": 33,
+      "signature": "lib is not defined",
+      "text": "Always reference the `lib` object only inside `function act(state, lib) { … }`; never use `lib` in top‑level code, helper functions, or outside the act body.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 13,
+      "p": 0.261554,
+      "canonized": false
+    },
+    {
+      "gen": 53,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never write unbounded loops or recursion; always bound iteration counts (e.g., `for` ≤ 10 steps) so every execution finishes well under the 10 ms timeout.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 14,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 67,
+      "signature": "lib is not defined",
+      "text": "Only access `lib` inside `act`; never reference `lib` in top‑level code or in helper functions defined outside `act`’s own body.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 17,
+      "p": 0.041179,
+      "canonized": true
+    },
+    {
+      "gen": 31,
+      "signature": "walls is not iterable",
+      "text": "Never reference a global `walls` array—always use the `state.walls` passed into `act`, and only iterate over it inside `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 12,
+      "p": 0.102464,
+      "canonized": false
+    },
+    {
+      "gen": 84,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never include unbounded loops, deep recursion, or expensive calculations inside `act`; keep the function’s logic O(1) and guarantee it returns within a few milliseconds.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 17,
+      "p": 0.829175,
+      "canonized": false
+    },
+    {
+      "gen": 108,
+      "signature": "walls is not iterable",
+      "text": "Iterate over `state.arena.walls` (or a locally assigned const) inside `act`; never loop over an undeclared variable `walls`.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 11,
+      "p": 0.376186,
+      "canonized": false
+    },
+    {
+      "gen": 148,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Declare helper functions outside act and avoid looping through the entire walls array each tick; use a precomputed map or early return to stay under the 10 ms limit.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 8,
+      "p": 0.738446,
+      "canonized": false
+    },
+    {
+      "gen": 152,
+      "signature": "ws.some is not a function",
+      "text": "Never call `.some` on a possibly‑undefined value—always verify the variable is an array (e.g., `Array.isArray(ws) && ws.some(...)`) and avoid misspelled state properties.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 17,
+      "p": 0.66929,
+      "canonized": false
+    },
+    {
+      "gen": 167,
+      "signature": "walls is not iterable",
+      "text": "Never destructure `walls` from `state`; always use `state.arena.walls` (or check it’s an array) before attempting to iterate.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 2,
+      "p": 0.999995,
+      "canonized": false
+    },
+    {
+      "gen": 174,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over values that may be undefined; always check a variable is an array/string before using for…of or spread syntax.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 15,
+      "p": 0.365547,
+      "canonized": false
+    },
+    {
+      "gen": 194,
+      "signature": "hasLineOfSight is not defined",
+      "text": "Only call `hasLineOfSight` as `lib.hasLineOfSight` inside `act`; never reference it as a free variable or define helper functions outside `act` that use it.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 8,
+      "p": 0.829678,
+      "canonized": false
+    },
+    {
+      "gen": 204,
+      "signature": "walls is not iterable",
+      "text": "Never access or iterate over state.walls outside act; always build any wall lookup inside act’s body using the passed‑in state parameter.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 8,
+      "p": 0.370527,
+      "canonized": false
+    },
+    {
+      "gen": 202,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never build large data structures (e.g., Set of all walls) inside act; compute them once globally or reuse across ticks to keep act under 10 ms.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 10,
+      "p": 0.736373,
+      "canonized": false
+    },
+    {
+      "gen": 210,
+      "signature": "Cannot read properties of undefined (reading 'length')",
+      "text": "Never reference `state` inside helper functions; always pass required data as arguments (e.g., `function free(x,y,walls,w,h){…}`) to avoid undefined properties.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 11,
+      "p": 0.738446,
+      "canonized": false
+    },
+    {
+      "gen": 216,
+      "signature": "walls is not iterable",
+      "text": "Never assign `walls` (or any state property) to a top‑level constant; always reference `state.walls` inside `act` (or pass it as a parameter) so it isn’t shadowed or accessed before `act` runs.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 17,
+      "p": 0.001528,
+      "canonized": true
+    },
+    {
+      "gen": 222,
+      "signature": "hasLineOfSight is not defined",
+      "text": "Never call `hasLineOfSight` directly; always use `lib.hasLineOfSight` or define a local helper inside `act`.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 13,
+      "p": 0.629473,
+      "canonized": false
+    },
+    {
+      "gen": 234,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or use `for…of` on values that might be undefined; always verify a variable is an array (e.g., `Array.isArray(x) ? x : []`) before iterating.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 15,
+      "p": 0.05267,
+      "canonized": false
+    },
+    {
+      "gen": 257,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over a value without confirming it’s an array/object—use `const arr = something ?? []; for (const x of arr) …` or guard with `if (Array.isArray(something))`.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 7,
+      "p": 0.944515,
+      "canonized": false
+    },
+    {
+      "gen": 271,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over `state` or `lib` outside the `act` function; only use them inside `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 12,
+      "p": 0.912002,
+      "canonized": false
+    },
+    {
+      "gen": 275,
+      "signature": "hasLineOfSight is not defined",
+      "text": "Never call hasLineOfSight inside act unless you import it from lib or define it inside act; avoid referencing undefined globals.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 8,
+      "p": 0.897536,
+      "canonized": false
+    },
+    {
+      "gen": 279,
+      "signature": "Cannot read properties of undefined (reading 'length')",
+      "text": "Never call lib functions or access state properties outside act; always validate arrays (e.g., `if (arr && arr.length)`) before using `.length`.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 8,
+      "p": 0.829678,
+      "canonized": false
+    },
+    {
+      "gen": 289,
+      "signature": "ws.some is not a function",
+      "text": "Always treat wall collections as arrays—declare `const walls = state.walls;` and use `walls.some(...)` only after confirming `Array.isArray(walls)`; never call `.some` on non‑arrays.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 14,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 290,
+      "signature": "walls is not iterable",
+      "text": "Never destructure `walls` from `state`; instead retrieve it with `const walls = state.walls ?? []` (or `state.arena.walls`) so you always get an actual array before iterating.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 10,
+      "p": 0.94733,
+      "canonized": false
+    }
+  ]
+}

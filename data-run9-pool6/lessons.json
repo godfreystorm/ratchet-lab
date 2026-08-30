@@ -1,0 +1,53 @@
+{
+  "list": [],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 6,
+    "rand4 is not a function": 1,
+    "isFree is not a function": 2,
+    "Assignment to constant variable.": 1,
+    "lib is not defined": 21,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "y is not defined": 1,
+    "state is not defined": 2,
+    "unknown runtime error": 3,
+    "_spiralCache is not defined": 1,
+    "Cannot read properties of null (reading 'arguments')": 1,
+    "isBlocked is not a function": 1
+  },
+  "rejected": {
+    "lib is not defined": 10,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 5
+  },
+  "trials": [
+    {
+      "gen": 107,
+      "signature": "lib is not defined",
+      "text": "Always reference `lib` only inside `act`’s body—pass it as the second parameter and never use `lib` in top‑level code, helper functions, or closures defined outside `act`.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 1,
+      "p": 0.75641,
+      "canonized": false
+    },
+    {
+      "gen": 150,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over properties that may be undefined; always default‑initialize them (e.g., `const list = state.enemies ?? [];`).",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 5,
+      "p": 0.203742,
+      "canonized": false
+    },
+    {
+      "gen": 212,
+      "signature": "lib is not defined",
+      "text": "Only access lib inside the act(state, lib) function body; never reference lib in top‑level helpers or any code outside act’s scope.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 1,
+      "p": 0.884615,
+      "canonized": false
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; keep all logic inside `function act(state, lib){…}` and avoid top‑level or helper calls that capture `lib` globally.",
+      "born_gen": 40,
+      "status": "active",
+      "postCrashes": 2,
+      "trial": "3/20 with vs 14/20 without, p=0.0005",
+      "p": 0.0005322769505194371
+    },
+    {
+      "signature": "unknown runtime error",
+      "text": "Never reuse identifiers: don’t name a local variable (e.g., `h`) the same as a helper function (`h`) or any other in‑scope name; always give each function/variable a unique name.",
+      "born_gen": 296,
+      "status": "active",
+      "postCrashes": 0,
+      "trial": "5/20 with vs 13/20 without, p=0.0124",
+      "p": 0.012420860188911512
+    }
+  ],
+  "errorCounts": {
+    "unknown runtime error": 5,
+    "Cannot read properties of undefined (reading 'has')": 8,
+    "lineBlocked is not defined": 1,
+    "tryDir is not defined": 2,
+    "lib is not defined": 13,
+    "order is not defined": 1,
+    "dxE is not defined": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 20,
+    "wallDir is not defined": 1,
+    "dirDelta is not a function or its return value is not iterable": 1,
+    "wallCoords is not iterable": 48,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "Cannot read properties of null (reading 'x')": 2,
+    "Cannot read properties of undefined (reading '0')": 1,
+    "walkable is not a function": 15,
+    "tryDir is not a function": 1
+  },
+  "rejected": {
+    "Cannot read properties of undefined (reading 'has')": 5,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 20,
+    "wallCoords is not iterable": 32,
+    "walkable is not a function": 14
+  },
+  "trials": [
+    {
+      "gen": 28,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Never call lib or state methods from functions defined outside act; only access lib/state inside act’s own body to avoid undefined ‘has’ errors.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 15,
+      "p": 0.095396,
+      "canonized": false
+    },
+    {
+      "gen": 40,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; keep all logic inside `function act(state, lib){…}` and avoid top‑level or helper calls that capture `lib` globally.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 14,
+      "p": 0.000532,
+      "canonized": true
+    },
+    {
+      "gen": 108,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never use `for…of` or spread on objects; only iterate over arrays, strings, Maps, or use `Object.entries()` for object key/value loops.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 8,
+      "p": 0.077594,
+      "canonized": false
+    },
+    {
+      "gen": 203,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always verify `walls` (and other collections) are arrays before looping—e.g., `if (!Array.isArray(walls)) return;`—and never rely on destructuring undefined properties.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 10,
+      "p": 0.899856,
+      "canonized": false
+    },
+    {
+      "gen": 186,
+      "signature": "wallCoords is not iterable",
+      "text": "Never treat `wallCoords` as an array; always obtain it from `state.walls` (or convert a Set with `Array.from`) before iterating.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 8,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 251,
+      "signature": "wallCoords is not iterable",
+      "text": "Never treat wallCoords as iterable; always convert it to an array (e.g., [...wallCoords] or Array.from) or iterate its keys explicitly.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 264,
+      "signature": "walkable is not a function",
+      "text": "Never call `walkable` from top‑level code or helper functions defined outside `act`; invoke `lib.walkable` (or a wrapper) only inside the `act(state, lib)` body.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 14,
+      "p": 0.257238,
+      "canonized": false
+    },
+    {
+      "gen": 289,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or spread non‑iterable values; always check that arrays (e.g., walls, arena.tiles) exist and are iterable before using `for…of` or `...`.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 13,
+      "p": 0.261554,
+      "canonized": false
+    },
+    {
+      "gen": 296,
+      "signature": "unknown runtime error",
+      "text": "Never reuse identifiers: don’t name a local variable (e.g., `h`) the same as a helper function (`h`) or any other in‑scope name; always give each function/variable a unique name.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 13,
+      "p": 0.012421,
+      "canonized": true
+    },
+    {
+      "gen": 264,
+      "signature": "walkable is not a function",
+      "text": "Never assign or shadow a variable named `walkable` inside `act`; always call `lib.walkable(...)` (or `state.walkable`) directly, avoiding any local function or const named `walkable`.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 9,
+      "p": 0.828466,
+      "canonized": false
+    }
+  ]
+}

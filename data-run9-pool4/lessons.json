@@ -1,0 +1,326 @@
+{
+  "list": [
+    {
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never reference state or lib outside act; define helpers externally and always call them with explicit state and lib arguments inside act.",
+      "born_gen": 185,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "15/20 with vs 20/20 without, p=0.0236",
+      "p": 0.02356202356202354,
+      "retired_gen": 221
+    }
+  ],
+  "errorCounts": {
+    "Cannot access 'h' before initialization": 1,
+    "lib is not defined": 26,
+    "dx is not defined": 1,
+    "state is not defined": 1,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "Cannot read properties of undefined (reading '0')": 76,
+    "Cannot access 'fire' before initialization": 1,
+    "Cannot convert undefined or null to object": 58,
+    "isFree is not a function": 71,
+    "Script execution timed out after 10ms": 1,
+    "unknown runtime error": 1
+  },
+  "rejected": {
+    "lib is not defined": 26,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "Cannot read properties of undefined (reading '0')": 72,
+    "Cannot convert undefined or null to object": 58,
+    "isFree is not a function": 68
+  },
+  "trials": [
+    {
+      "gen": 47,
+      "signature": "lib is not defined",
+      "text": "Only access lib inside the act function; avoid using lib in any top‑level code or helper definitions outside act’s body.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 3,
+      "p": 0.936307,
+      "canonized": false
+    },
+    {
+      "gen": 108,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never access or destructure `state` or `lib` outside the `act` function; define helpers externally and pass required values as arguments inside `act`.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 3,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 135,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Never index into a possibly undefined array; always verify the variable exists and has a length before accessing element 0.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 20,
+      "p": 0.24359,
+      "canonized": false
+    },
+    {
+      "gen": 130,
+      "signature": "lib is not defined",
+      "text": "Only use lib inside act’s body; if helpers need lib, pass it as a parameter instead of referencing lib globally.",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 7,
+      "p": 0.240058,
+      "canonized": false
+    },
+    {
+      "gen": 140,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never reference `state` or `lib` outside `act`; inside `act` always guard property access with `if (obj) {...}` or default‑assign (`obj = obj||{}`) before using object methods.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 12,
+      "p": 0.742762,
+      "canonized": false
+    },
+    {
+      "gen": 146,
+      "signature": "isFree is not a function",
+      "text": "Never reference `lib.isFree` outside `act`; always call `lib.isFree` inside `act`’s body using the passed `lib` parameter.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 18,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 148,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Never index into possibly‑undefined values—always check that arrays/strings exist (e.g., `if (arr && arr.length) …`) before using `[0]` or similar inside `act`.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 16,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 155,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Always check that any object (e.g., state.you, state.walls) is defined before accessing its properties—use `if (obj && obj.prop)` or optional chaining.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 19,
+      "p": 0.170825,
+      "canonized": false
+    },
+    {
+      "gen": 167,
+      "signature": "isFree is not a function",
+      "text": "Never call library functions (e.g., `lib.isFree`) outside `act`; keep all `lib` usage inside `act`’s body and avoid defining globals that shadow those helpers.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 14,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 172,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always check that any variable (e.g., enemy) is non‑null/undefined before indexing into it; guard with `if (enemy && enemy[0] !== undefined) …`.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 185,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never reference state or lib outside act; define helpers externally and always call them with explicit state and lib arguments inside act.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 20,
+      "p": 0.023562,
+      "canonized": true
+    },
+    {
+      "gen": 167,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside the `act` function; keep all `lib` calls strictly inside `function act(state, lib){ … }` body.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 15,
+      "p": 0.05267,
+      "canonized": false
+    },
+    {
+      "gen": 195,
+      "signature": "isFree is not a function",
+      "text": "Always call `lib.isFree` inside `act` (or pass it as a parameter) and never reference `isFree` as a free variable or helper outside `act`.",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 13,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 197,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always guard against null: check `if (enemy)` before accessing `enemy.x[0]` or any array/property; never assume `state.enemy` is defined.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 16,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 209,
+      "signature": "isFree is not a function",
+      "text": "Always declare helper functions (e.g., isFree) inside `act` or call them only from within `act` where `state` is passed—never invoke them at top level where `state` is undefined.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 14,
+      "p": 0.863328,
+      "canonized": false
+    },
+    {
+      "gen": 225,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always verify objects like `enemy` are non‑null before accessing array elements (e.g., `if (enemy && enemy[0]) …`), never assume they exist.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 15,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 224,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never reference variables outside act; wrap all helper functions inside act or pass needed objects as arguments, avoiding top‑level closures that capture undefined.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 19,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 252,
+      "signature": "isFree is not a function",
+      "text": "Never call `isFree` directly in top‑level or helper functions; always use `lib.isFree` and pass `lib` as a parameter to any helper.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 16,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 250,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Never reference variables (including partially‑declared consts) outside `act`; always fully initialize any `const`/`let` before using it inside `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 17,
+      "p": 0.077594,
+      "canonized": false
+    },
+    {
+      "gen": 254,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over `state` properties (e.g., `for…of`, `...`) without first verifying they exist; guard with `if (state && Array.isArray(state.x))` before use.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 17,
+      "p": 0.077594,
+      "canonized": false
+    },
+    {
+      "gen": 260,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Always declare and initialize every variable used inside act (including helpers) within act’s scope; never rely on outer‑scope or undefined globals.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 14,
+      "p": 0.257238,
+      "canonized": false
+    },
+    {
+      "gen": 252,
+      "signature": "isFree is not a function",
+      "text": "Define all helper functions inside act or pass lib as a parameter; never reference lib.isFree from top‑level code.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 15,
+      "p": 0.365547,
+      "canonized": false
+    },
+    {
+      "gen": 269,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always define and call helper functions inside act or pass needed data as arguments; never reference state or lib variables outside act’s function body.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 15,
+      "p": 0.641787,
+      "canonized": false
+    },
+    {
+      "gen": 286,
+      "signature": "isFree is not a function",
+      "text": "Always call arena helpers via the `lib` argument (e.g., `lib.isFree(...)`) inside `act`; never reference `isFree` as a global or undefined identifier.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 16,
+      "p": 0.358213,
+      "canonized": false
+    },
+    {
+      "gen": 280,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never access properties of state or lib without first verifying the object exists; always guard with `if (obj && typeof obj === 'object')` before using Object methods.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 18,
+      "p": 0.203742,
+      "canonized": false
+    },
+    {
+      "gen": 269,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Never index into a variable that might be undefined; always initialize arrays or check with `if (arr && arr.length)` before using `arr[0]` inside act.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 16,
+      "p": 0.240058,
+      "canonized": false
+    },
+    {
+      "gen": 294,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; only use it inside `act`’s body or pass it explicitly as a parameter to any helper functions.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 19,
+      "p": 0.170825,
+      "canonized": false
+    },
+    {
+      "gen": 296,
+      "signature": "isFree is not a function",
+      "text": "Define helper functions outside act (or before any use) and never reassign a variable named isFree inside act; always call the declared function.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 12,
+      "p": 0.912002,
+      "canonized": false
+    },
+    {
+      "gen": 299,
+      "signature": "Cannot convert undefined or null to object",
+      "text": "Never destructure state properties without first verifying they exist; use `if (!state) return;` or `const { you } = state || {};` inside act.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 13,
+      "p": 0.749698,
+      "canonized": false
+    }
+  ]
+}

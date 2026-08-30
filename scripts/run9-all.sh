@@ -23,9 +23,14 @@ say "starting $COLONIES colonies x $GENS gens, concurrency 4"
 # ---- the colonies ----------------------------------------------------------
 for i in $(seq 1 $COLONIES); do
   DIR="data-run9-pool$i"
-  NEXT=$(python3 -c "import json;print(json.load(open('$DIR/run_state.json'))['nextGeneration'])" 2>/dev/null || echo 1)
-  if [ "$NEXT" -gt "$GENS" ]; then say "colony $i/$COLONIES already complete — skipping"; continue; fi
-  [ "$NEXT" -gt 1 ] && say "colony $i/$COLONIES resuming from gen $NEXT"
+  # Completion is measured from metrics.jsonl, NOT run_state.json: with async
+  # concurrency the run_state checkpoint lags the highest finished generation,
+  # so trusting it marks finished colonies as partial and re-runs them.
+  MAXGEN=$(python3 -c "
+import json
+print(max(json.loads(l)['gen'] for l in open('$DIR/metrics.jsonl') if l.strip()))" 2>/dev/null || echo 0)
+  if [ "$MAXGEN" -ge "$GENS" ]; then say "colony $i/$COLONIES already complete ($MAXGEN gens) — skipping"; continue; fi
+  [ "$MAXGEN" -gt 0 ] && say "colony $i/$COLONIES resuming (had $MAXGEN gens)"
 
   for attempt in 1 2 3; do
     say "colony $i/$COLONIES attempt $attempt"
@@ -36,7 +41,9 @@ for i in $(seq 1 $COLONIES); do
     sleep 180
   done
 
-  DONE=$(python3 -c "import json;print(json.load(open('$DIR/run_state.json'))['nextGeneration'])" 2>/dev/null || echo 0)
+  DONE=$(python3 -c "
+import json
+print(max(json.loads(l)['gen'] for l in open('$DIR/metrics.jsonl') if l.strip())+1)" 2>/dev/null || echo 0)
   COST=$(python3 -c "import json;d=json.load(open('$DIR/spend.json'));print('%.2f-%.2f USD'%(d['costLowerBoundUSD'],d['costUpperBoundUSD']))" 2>/dev/null || echo "?")
   TRIALS=$(python3 -c "import json;print(len(json.load(open('$DIR/lessons.json')).get('trials',[])))" 2>/dev/null || echo 0)
   say "colony $i/$COLONIES done — reached gen $((DONE-1)), $TRIALS trials, $COST"

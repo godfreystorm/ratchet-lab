@@ -1,0 +1,112 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Only use lib inside act; when calling helper functions, pass lib as an argument or define those helpers within act’s scope.",
+      "born_gen": 234,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "4/20 with vs 13/20 without, p=0.0048",
+      "p": 0.004765054264498049,
+      "retired_gen": 296
+    },
+    {
+      "signature": "Cannot read properties of undefined (reading 'W')",
+      "text": "Never reference `state` or `lib` outside the `act` function; define all helpers inside `act` or pass needed data as parameters, avoiding outer‑scope usage.",
+      "born_gen": 266,
+      "status": "active",
+      "postCrashes": 0,
+      "trial": "2/20 with vs 8/20 without, p=0.0324",
+      "p": 0.032416580803677535
+    }
+  ],
+  "errorCounts": {
+    "state is not defined": 3,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "lib is not defined": 197,
+    "x is not defined": 1,
+    "Cannot read properties of undefined (reading 'N')": 2,
+    "Cannot read properties of undefined (reading 'E')": 13,
+    "unknown runtime error": 1,
+    "Script execution timed out after 10ms": 3,
+    "Cannot read properties of undefined (reading 'S')": 4,
+    "Cannot read properties of undefined (reading 'W')": 5,
+    "Cannot read properties of undefined (reading 'w')": 1
+  },
+  "rejected": {
+    "lib is not defined": 96,
+    "Cannot read properties of undefined (reading 'E')": 10
+  },
+  "trials": [
+    {
+      "gen": 57,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside the `act` function; define helpers inside `act` or pass `lib` as a parameter to any external helper.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 3,
+      "p": 0.302495,
+      "canonized": false
+    },
+    {
+      "gen": 110,
+      "signature": "Cannot read properties of undefined (reading 'E')",
+      "text": "Never reference `lib` (or any of its properties like `lib.E`) outside `act`; always pass needed lib values as arguments to helper functions or define them inside `act`.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 11,
+      "p": 0.833393,
+      "canonized": false
+    },
+    {
+      "gen": 137,
+      "signature": "lib is not defined",
+      "text": "Always keep any code that uses `lib` inside the `act(state, lib)` function (or pass `lib` explicitly to helpers); never reference `lib` in top‑level or outer‑scoped code.",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 19,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 174,
+      "signature": "Cannot read properties of undefined (reading 'E')",
+      "text": "Never reference `state` or `lib` (or any act parameters) outside `act`; define all helper functions at top level but call them **inside** `act` passing needed arguments.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 18,
+      "p": 0.33071,
+      "canonized": false
+    },
+    {
+      "gen": 181,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside the `act(state, lib)` function; keep all `lib.` calls inside `act`’s body and avoid top‑level or helper code that uses `lib`.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 11,
+      "p": 0.170322,
+      "canonized": false
+    },
+    {
+      "gen": 234,
+      "signature": "lib is not defined",
+      "text": "Only use lib inside act; when calling helper functions, pass lib as an argument or define those helpers within act’s scope.",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 13,
+      "p": 0.004765,
+      "canonized": true
+    },
+    {
+      "gen": 266,
+      "signature": "Cannot read properties of undefined (reading 'W')",
+      "text": "Never reference `state` or `lib` outside the `act` function; define all helpers inside `act` or pass needed data as parameters, avoiding outer‑scope usage.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 8,
+      "p": 0.032417,
+      "canonized": true
+    }
+  ]
+}

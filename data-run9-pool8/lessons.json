@@ -1,0 +1,81 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; define all helper functions inside `act` (or as factories that receive `lib`) so only the act body accesses the passed‑in `lib`.",
+      "born_gen": 51,
+      "status": "active",
+      "postCrashes": 1,
+      "trial": "1/20 with vs 7/20 without, p=0.0218",
+      "p": 0.021798021798021632
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 22,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "state is not defined": 1,
+    "Cannot read properties of undefined (reading 'w')": 70,
+    "dx is not defined": 1,
+    "Cannot read properties of null (reading 'x')": 5,
+    "unknown runtime error": 2,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "isFree is not a function": 2,
+    "dirDelta is not a function or its return value is not iterable": 1
+  },
+  "rejected": {
+    "Cannot read properties of undefined (reading 'w')": 55,
+    "Cannot read properties of null (reading 'x')": 5
+  },
+  "trials": [
+    {
+      "gen": 51,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; define all helper functions inside `act` (or as factories that receive `lib`) so only the act body accesses the passed‑in `lib`.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 7,
+      "p": 0.021798,
+      "canonized": true
+    },
+    {
+      "gen": 85,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access `arena.w` or `arena.h` inside helper functions—pass arena or its dimensions as arguments, and only use `state.arena` inside the `act` body.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 17,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 139,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never reference lib or state in top‑level code; only use them inside act(), keeping all lib calls within act’s function body.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 11,
+      "p": 0.170322,
+      "canonized": false
+    },
+    {
+      "gen": 223,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against null before property access—use `if (obj !== null) { … }` or optional chaining (`obj?.x`) for every state-derived value you read.",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 3,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 247,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard property access on `state` and `lib` (e.g., `const { w } = state ?? {};` or `if (state && state.w) …`) before using any field.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 0,
+      "p": 1,
+      "canonized": false
+    }
+  ]
+}

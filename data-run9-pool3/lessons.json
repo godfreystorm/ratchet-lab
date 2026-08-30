@@ -1,0 +1,117 @@
+{
+  "list": [
+    {
+      "signature": "lib.pickGateTarget is not a function",
+      "text": "Define all helper functions inside `act` or pass `lib` explicitly; never call `lib.xxx` from functions declared outside `act`’s body.",
+      "born_gen": 92,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "13/20 with vs 20/20 without, p=0.0042",
+      "p": 0.004158004158004163,
+      "retired_gen": 168
+    },
+    {
+      "signature": "lib is not defined",
+      "text": "Never access `lib` outside `act`; declare all helper functions inside `act` (or inside a closure that receives `lib`) and call them only from within `act`.",
+      "born_gen": 178,
+      "status": "active",
+      "postCrashes": 1,
+      "trial": "3/20 with vs 10/20 without, p=0.0204",
+      "p": 0.020371197512465453
+    },
+    {
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never assume `state.arena` exists; destructure with a fallback or check it before reading `.w`/`.h`, e.g., `const { arena={} } = state; const w = arena.w ?? 0;`.",
+      "born_gen": 277,
+      "status": "active",
+      "postCrashes": 0,
+      "trial": "9/20 with vs 19/20 without, p=0.0006",
+      "p": 0.0006238162522923337
+    }
+  ],
+  "errorCounts": {
+    "state is not defined": 3,
+    "lib is not defined": 16,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "lib.pickGateTarget is not a function": 52,
+    "Cannot read properties of null (reading 'x')": 1,
+    "Cannot read properties of undefined (reading 'w')": 82
+  },
+  "rejected": {
+    "lib is not defined": 5,
+    "lib.pickGateTarget is not a function": 50,
+    "Cannot read properties of undefined (reading 'w')": 5
+  },
+  "trials": [
+    {
+      "gen": 25,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside the `act` function; only call `lib` within `act`’s body or pass it explicitly to any helper functions.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 14,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 92,
+      "signature": "lib.pickGateTarget is not a function",
+      "text": "Define all helper functions inside `act` or pass `lib` explicitly; never call `lib.xxx` from functions declared outside `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 20,
+      "p": 0.004158,
+      "canonized": true
+    },
+    {
+      "gen": 178,
+      "signature": "lib is not defined",
+      "text": "Never access `lib` outside `act`; declare all helper functions inside `act` (or inside a closure that receives `lib`) and call them only from within `act`.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 10,
+      "p": 0.020371,
+      "canonized": true
+    },
+    {
+      "gen": 176,
+      "signature": "lib.pickGateTarget is not a function",
+      "text": "Never assign to or redeclare a variable named `lib` inside act; keep the original `lib` object untouched so its functions like `pickGateTarget` remain defined.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 10,
+      "p": 0.999927,
+      "canonized": false
+    },
+    {
+      "gen": 217,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access nested properties without existence checks—always verify `state`, `state.walls`, `state.you`, and `lib.tinyHash` are defined before reading their fields.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 3,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 242,
+      "signature": "lib.pickGateTarget is not a function",
+      "text": "Never overwrite or redeclare lib (or its methods) inside act; always call lib.pickGateTarget directly without redefining lib or using a local variable named lib.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 12,
+      "p": 0.999386,
+      "canonized": false
+    },
+    {
+      "gen": 277,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never assume `state.arena` exists; destructure with a fallback or check it before reading `.w`/`.h`, e.g., `const { arena={} } = state; const w = arena.w ?? 0;`.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 19,
+      "p": 0.000624,
+      "canonized": true
+    }
+  ]
+}

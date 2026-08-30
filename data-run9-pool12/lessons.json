@@ -1,0 +1,225 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never use `lib` outside `act`; define helpers inside `act` or pass `lib` to them, so only `act`'s scope accesses `lib`.",
+      "born_gen": 87,
+      "status": "active",
+      "postCrashes": 0,
+      "trial": "2/20 with vs 18/20 without, p=0.0000",
+      "p": 2.6479448058980617e-7
+    },
+    {
+      "signature": "isMoveBlocked is not a function",
+      "text": "Never reference or assign `isMoveBlocked` (or any lib function) outside `act`; always call it as `lib.isMoveBlocked(...)` inside the `act(state, lib)` body.",
+      "born_gen": 251,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "4/20 with vs 11/20 without, p=0.0242",
+      "p": 0.02418603252863526,
+      "retired_gen": 296
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 35,
+    "tick is not defined": 1,
+    "state is not defined": 1,
+    "unknown runtime error": 2,
+    "walls is not iterable": 17,
+    "isMoveBlocked is not a function": 133,
+    "Cannot access '_lastEnemyPrev' before initialization": 1,
+    "getAwayDir is not a function": 52,
+    "_prevSeen is not defined": 1,
+    "Cannot read properties of undefined (reading 'getPerpendicularDirection')": 6,
+    "Cannot read properties of undefined (reading '0')": 1
+  },
+  "rejected": {
+    "lib is not defined": 5,
+    "isMoveBlocked is not a function": 131,
+    "walls is not iterable": 15,
+    "getAwayDir is not a function": 43,
+    "Cannot read properties of undefined (reading 'getPerpendicularDirection')": 5
+  },
+  "trials": [
+    {
+      "gen": 23,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare all helper functions separately and call them inside `act(state, lib)`, ensuring `lib` is only used within `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 6,
+      "p": 0.117558,
+      "canonized": false
+    },
+    {
+      "gen": 74,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Define any helper that calls `lib.isMoveBlocked` inside `act` or pass `lib` as an argument; never reference `lib` from top‑level functions.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 16,
+      "p": 0.358213,
+      "canonized": false
+    },
+    {
+      "gen": 75,
+      "signature": "walls is not iterable",
+      "text": "Never reference `walls` outside `act`; always retrieve it inside `act` (e.g., `const { walls } = state`) and pass it to any helper functions.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 12,
+      "p": 0.626236,
+      "canonized": false
+    },
+    {
+      "gen": 87,
+      "signature": "lib is not defined",
+      "text": "Never use `lib` outside `act`; define helpers inside `act` or pass `lib` to them, so only `act`'s scope accesses `lib`.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 18,
+      "p": 0,
+      "canonized": true
+    },
+    {
+      "gen": 74,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Always declare helper functions inside `act` (or pass `lib` as a parameter) and call `lib.isMoveBlocked(...)` directly within `act`; never reference `isMoveBlocked` from outer scopes.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 14,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 128,
+      "signature": "getAwayDir is not a function",
+      "text": "Declare all helper functions (e.g., getAwayDir) with a `function` statement placed before any call, never as `const/let`/arrow inside `act`.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 138,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Declare all helpers (e.g., isBlocked) inside act’s function body; never define or call lib.isMoveBlocked from outside act’s scope.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 18,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 140,
+      "signature": "walls is not iterable",
+      "text": "Never access `walls` (or any game state) outside `act`; keep all references inside `act(state, lib)` and never rely on global variables for iteration.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 13,
+      "p": 0.170322,
+      "canonized": false
+    },
+    {
+      "gen": 160,
+      "signature": "getAwayDir is not a function",
+      "text": "Declare getAwayDir (and any lib‑using helpers) inside act’s body or pass lib explicitly; never call a helper defined outside act that expects lib as a parameter.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 9,
+      "p": 0.624407,
+      "canonized": false
+    },
+    {
+      "gen": 162,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Never call or assign `lib.isMoveBlocked` (or any `lib` function) outside `act`; always invoke `isMoveBlocked` directly inside `act` using the passed‑in `lib` object.",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 18,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 206,
+      "signature": "getAwayDir is not a function",
+      "text": "Declare all helper functions (e.g., getAwayDir) as top‑level function declarations or const arrow functions **outside** act, and call them directly inside act; never rely on act‑local definitions.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 13,
+      "p": 0.849578,
+      "canonized": false
+    },
+    {
+      "gen": 205,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Never call `isMoveBlocked` directly—always invoke it as `lib.isMoveBlocked` (or pass `lib` into helpers) inside `act` so the function is correctly scoped.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 6,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 234,
+      "signature": "walls is not iterable",
+      "text": "Only iterate over `lib.walls` inside act; never reference an undefined `walls` variable or global array outside the function.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 14,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 206,
+      "signature": "getAwayDir is not a function",
+      "text": "Declare all helper functions (e.g., getAwayDir) as top‑level or inside act, and never call lib.getAwayDir unless you explicitly pass it in lib.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    },
+    {
+      "gen": 251,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Never reference or assign `isMoveBlocked` (or any lib function) outside `act`; always call it as `lib.isMoveBlocked(...)` inside the `act(state, lib)` body.",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 11,
+      "p": 0.024186,
+      "canonized": true
+    },
+    {
+      "gen": 286,
+      "signature": "getAwayDir is not a function",
+      "text": "Always declare helper functions (e.g., `getAwayDir`) **outside** `act` or assign them to a variable **inside** `act` before any external call; never call a function defined only within `act` from outside.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 288,
+      "signature": "Cannot read properties of undefined (reading 'getPerpendicularDirection')",
+      "text": "Never define helper functions that close over `lib` outside `act`; instead declare them inside `act` (or pass `lib` as a parameter) so `lib` is never undefined.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 5,
+      "p": 0.952077,
+      "canonized": false
+    },
+    {
+      "gen": 297,
+      "signature": "isMoveBlocked is not a function",
+      "text": "Never define helper functions inside `act` that capture `x` and `y` then call `lib.isMoveBlocked` outside `act`; always call `lib.isMoveBlocked` directly inside `act` using the current `you` coordinates.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 19,
+      "p": 0.090882,
+      "canonized": false
+    }
+  ]
+}
