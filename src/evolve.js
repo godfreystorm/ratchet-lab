@@ -33,7 +33,7 @@ const MAX_LESSONS = 8;
 function loadLessons(dataDir) {
   const p = path.join(dataDir, "lessons.json");
   if (fs.existsSync(p)) return JSON.parse(fs.readFileSync(p, "utf8"));
-  return { list: [], errorCounts: {}, rejected: {} };
+  return { list: [], errorCounts: {}, rejected: {}, trials: [] };
 }
 
 function saveLessons(state, dataDir) {
@@ -110,7 +110,7 @@ async function maybeLearnLesson({ lessonsState, crash, sourceHead, engine, anthr
       guardian.retired_gen = gen;
       log(`  [gen ${gen}] LESSON RETIRED (failed its family ${guardian.postCrashes}x): "${guardian.text}"`);
     }
-    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected: lessonsState.rejected || {} }, dataDir);
+    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected: lessonsState.rejected || {}, trials: lessonsState.trials || [] }, dataDir);
     return calls;
   }
 
@@ -121,7 +121,7 @@ async function maybeLearnLesson({ lessonsState, crash, sourceHead, engine, anthr
   const activeCount = lessonsState.list.filter((l) => l.status === "active").length;
 
   if (count < LESSON_THRESHOLD || alreadyTracked || rejectedRecently || pending.has(sig) || activeCount >= MAX_LESSONS) {
-    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected }, dataDir);
+    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected, trials: lessonsState.trials || [] }, dataDir);
     return calls;
   }
 
@@ -161,6 +161,20 @@ async function maybeLearnLesson({ lessonsState, crash, sourceHead, engine, anthr
     //    Direction alone is not evidence - it has to clear TRIAL_ALPHA too.
     const pValue = fisherOneSidedP(withCrashes, withoutCrashes, TRIAL_ARM_SIZE);
     const trialRecord = `${withCrashes}/${TRIAL_ARM_SIZE} with vs ${withoutCrashes}/${TRIAL_ARM_SIZE} without, p=${pValue.toFixed(4)}`;
+    // Every trial is persisted, accepted or not. A single trial at this arm size
+    // cannot resolve an effect this small, so the pooled record across many runs
+    // IS the experiment - and pooling is impossible if rejections only survive as
+    // a line of stdout. Rejected numbers are data, not exhaust.
+    (lessonsState.trials ||= []).push({
+      gen,
+      signature: sig,
+      text: lesson,
+      armSize: TRIAL_ARM_SIZE,
+      withCrashes,
+      withoutCrashes,
+      p: Number(pValue.toFixed(6)),
+      canonized: withCrashes < withoutCrashes && pValue <= TRIAL_ALPHA,
+    });
     if (withCrashes < withoutCrashes && pValue <= TRIAL_ALPHA) {
       lessonsState.list.push({ signature: sig, text: lesson, born_gen: gen, status: "active", postCrashes: 0, trial: trialRecord, p: pValue });
       log(`  [gen ${gen}] LESSON CANONIZED (trial: ${trialRecord}): "${lesson}"`);
@@ -169,7 +183,7 @@ async function maybeLearnLesson({ lessonsState, crash, sourceHead, engine, anthr
       const why = withCrashes < withoutCrashes ? `helped but not significantly (p=${pValue.toFixed(4)} > ${TRIAL_ALPHA})` : "did not beat its control";
       log(`  [gen ${gen}] LESSON REJECTED by trial (${trialRecord}) - ${why}: "${lesson}"`);
     }
-    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected }, dataDir);
+    saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected, trials: lessonsState.trials || [] }, dataDir);
     return calls;
   } finally {
     pending.delete(sig);

@@ -15,5 +15,106 @@
   "rejected": {
     "Cannot read properties of undefined (reading 'has')": 172,
     "lib is not defined": 24
-  }
+  },
+  "trials": [
+    {
+      "gen": 39,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 20,
+      "p": 0.2436,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 91,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 15,
+      "p": 0.5,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 116,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 9,
+      "p": 0.9445,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 144,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 10,
+      "p": 0.2616,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 189,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 9,
+      "p": 0.6244,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 205,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 14,
+      "p": 0.1001,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 247,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 13,
+      "p": 0.1703,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 258,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 4,
+      "p": 0.6526,
+      "canonized": false,
+      "backfilled": true
+    },
+    {
+      "gen": 247,
+      "signature": "(backfilled from run log)",
+      "text": "(backfilled from run log)",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.7747,
+      "canonized": false,
+      "backfilled": true
+    }
+  ]
 }
