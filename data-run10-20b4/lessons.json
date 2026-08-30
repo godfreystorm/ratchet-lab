@@ -1,0 +1,62 @@
+{
+  "list": [],
+  "errorCounts": {
+    "Cannot read properties of undefined (reading '0')": 5,
+    "Cannot read properties of undefined (reading 'dx')": 3,
+    "Cannot read properties of null (reading 'x')": 10,
+    "Script execution timed out after 10ms": 1,
+    "unknown runtime error": 5,
+    "state is not defined": 1,
+    "Cannot read properties of undefined (reading 'dir')": 1,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "Cannot read properties of undefined (reading 'x')": 2,
+    "lib is not defined": 1
+  },
+  "rejected": {
+    "Cannot read properties of null (reading 'x')": 10,
+    "unknown runtime error": 5,
+    "Cannot read properties of undefined (reading '0')": 5
+  },
+  "trials": [
+    {
+      "gen": 110,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against missing player data: use `if (!state.you) { return; }` before accessing `state.you.x`/`y`, or destructure with defaults `const {x=0,y=0} = state.you || {};` before use.",
+      "armSize": 20,
+      "withCrashes": 0,
+      "withoutCrashes": 3,
+      "p": 0.115385,
+      "canonized": false
+    },
+    {
+      "gen": 243,
+      "signature": "unknown runtime error",
+      "text": "Never rebuild the wall Set each act; create it once outside act or cache it on state to avoid excessive memory allocation and runtime errors.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 1,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 252,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always guard array accesses by verifying the index is within bounds or using optional chaining/default values; avoid assuming state.arena.w/h are defined before use.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 2,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 273,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always check that `state.walls` is non‑null before mapping: `const walls = new Set((state.walls ?? []).map(p => `${p.x},${p.y}`));` to avoid `null` dereference.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 1,
+      "p": 0.946985,
+      "canonized": false
+    }
+  ]
+}

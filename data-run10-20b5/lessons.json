@@ -1,0 +1,130 @@
+{
+  "list": [],
+  "errorCounts": {
+    "state is not defined": 5,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 16,
+    "Cannot read properties of undefined (reading 'some')": 1,
+    "Cannot read properties of null (reading 'x')": 10,
+    "Cannot read properties of undefined (reading 'dx')": 4,
+    "Cannot mix BigInt and other types, use explicit conversions": 1,
+    "walls is not defined": 1,
+    "Cannot read properties of undefined (reading '0')": 1,
+    "lib is not defined": 43,
+    "unknown runtime error": 6,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "walls is not iterable": 1,
+    "Cannot destructure property 'dx' of 'dirMap[d]' as it is undefined.": 2,
+    "walls.some is not a function": 2,
+    "Cannot destructure property 'dx' of '{(intermediate value)(intermediate value)(intermediate value)(intermediate value)}[": 1,
+    "Cannot destructure property 'dx' of 'dirVec[m]' as it is undefined.": 1
+  },
+  "rejected": {
+    "state is not defined": 5,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 15,
+    "Cannot read properties of null (reading 'x')": 10,
+    "lib is not defined": 37,
+    "unknown runtime error": 5
+  },
+  "trials": [
+    {
+      "gen": 51,
+      "signature": "state is not defined",
+      "text": "Never access `state` outside `act`; instead declare `wallSet` inside `act` or use `lib.state` for global data—keep all state references within the function signature.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 10,
+      "p": 0.261554,
+      "canonized": false
+    },
+    {
+      "gen": 75,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard against undefined before looping: `for (const x of (obj?.iterable ?? [])) {…}` or `if (Array.isArray(obj))`. Never directly destructure or iterate uninitialized variables.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 11,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 115,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against nulls: `const me = state.you ?? {}; const enemy = state.enemy ?? {};` and test each before accessing (`if (enemy && enemy.x != null) …`). Avoid direct property access without null checks.",
+      "armSize": 20,
+      "withCrashes": 0,
+      "withoutCrashes": 2,
+      "p": 0.24359,
+      "canonized": false
+    },
+    {
+      "gen": 135,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure an undefined or null value; always guard before iterating, e.g., use `if (arr && arr[Symbol.iterator]) { for (const x of arr) … }` instead of directly iterating.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 5,
+      "p": 0.347382,
+      "canonized": false
+    },
+    {
+      "gen": 201,
+      "signature": "lib is not defined",
+      "text": "Declare every helper inside `act(state, lib)` or explicitly pass `lib`; never use `lib` in functions defined outside `act`, otherwise `lib is not defined`.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 8,
+      "p": 0.829678,
+      "canonized": false
+    },
+    {
+      "gen": 209,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard against empty or missing data before iterating: `if (Array.isArray(walls)) walls.forEach(w=>…);` never call `.map()` on a possibly undefined variable.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 6,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 223,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against null: `const target = state.enemy || state.you; if (!target) return; // otherwise use target.x/y`. Use optional chaining (`state.enemy?.x`) instead of direct access.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 13,
+      "p": 0.849578,
+      "canonized": false
+    },
+    {
+      "gen": 236,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; define all helper functions inside `act` (or capture it in a closure), otherwise `lib` will be undefined at runtime.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 10,
+      "p": 0.899856,
+      "canonized": false
+    },
+    {
+      "gen": 275,
+      "signature": "unknown runtime error",
+      "text": "Always declare helper functions **inside** act() so they can’t reference or modify variables outside act’s scope, preventing “unknown runtime error” from global state clashes.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 16,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 289,
+      "signature": "lib is not defined",
+      "text": "Define every helper inside the act function body and never reference `lib` outside it; if you need reusable code, attach helpers to `lib` inside act, not globally.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 5,
+      "p": 0.849578,
+      "canonized": false
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "list": [],
+  "errorCounts": {
+    "d is not defined": 1,
+    "Cannot read properties of null (reading 'x')": 5,
+    "lib is not defined": 317,
+    "Assignment to constant variable.": 3,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "Cannot read properties of undefined (reading 'w')": 1,
+    "Cannot access 'best' before initialization": 2,
+    "N is not defined": 1,
+    "Cannot read properties of undefined (reading 'N')": 3,
+    "state is not defined": 1,
+    "unknown runtime error": 2,
+    "Cannot access 'dx' before initialization": 1
+  },
+  "rejected": {
+    "lib is not defined": 317,
+    "Cannot read properties of null (reading 'x')": 5
+  },
+  "trials": [
+    {
+      "gen": 28,
+      "signature": "lib is not defined",
+      "text": "Never declare helpers inside `act`; write helper functions **outside** the act body and call them with `lib` passed in, not accessed globally.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 17,
+      "p": 0.829175,
+      "canonized": false
+    },
+    {
+      "gen": 81,
+      "signature": "lib is not defined",
+      "text": "Always declare and use `lib` only inside the `act(state, lib)` function—do not reference `lib` in any helper or outside act, and pass it explicitly when calling helpers.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 10,
+      "p": 0.736373,
+      "canonized": false
+    },
+    {
+      "gen": 156,
+      "signature": "lib is not defined",
+      "text": "Always declare and use lib strictly within act, never in global helpers; pass lib via act’s parameters and avoid referencing lib outside act’s function body.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 200,
+      "signature": "lib is not defined",
+      "text": "Always declare act as `function(state, lib){…}` and never access lib outside act; do not hoist it—move helpers inside act or pass lib explicitly.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 13,
+      "p": 0.990172,
+      "canonized": false
+    },
+    {
+      "gen": 261,
+      "signature": "lib is not defined",
+      "text": "Always declare helper functions inside `act`, and pass `lib` as a parameter (or reference it via a closure) – never rely on a global `lib` variable.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 14,
+      "p": 0.936307,
+      "canonized": false
+    },
+    {
+      "gen": 292,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Never access `state.enemy.x` or similar without a null check – guard with `if (!state.enemy) return;` or use optional chaining (`state.enemy?.x`) to avoid “Cannot read properties of null”.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 12,
+      "p": 0.626236,
+      "canonized": false
+    },
+    {
+      "gen": 292,
+      "signature": "lib is not defined",
+      "text": "Always declare and use helper functions inside act’s body, not outside; if you need lib, reference it as lib.whatever or pass it as a parameter to any nested helper.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 12,
+      "p": 0.263627,
+      "canonized": false
+    }
+  ]
+}

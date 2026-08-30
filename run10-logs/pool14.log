@@ -1,0 +1,1378 @@
+ratchet-lab evolve: generations 1-300 (engine=groq), concurrency=4, maps=3, runDir=/Users/godfrey/Documents/ratchet-lab/data-run10-20b14
+gen 1: archive 16.7% | bestElo 1000 | meanElo 997 | lib 0 | child 0W-2L-22D -> INSERTED cell[0,4] (weird) | apiCalls(cum) 1
+gen 4: archive 16.7% | bestElo 1000 | meanElo 997 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 2
+gen 2: archive 19.4% | bestElo 1000 | meanElo 996 | lib 0 | child 0W-1L-23D -> INSERTED cell[1,5] | apiCalls(cum) 3
+  [gen 3] child crashed in smoke test ("tick 0: isFree is not defined") - retrying with error feedback
+gen 6: archive 22.2% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-2L-22D -> INSERTED cell[1,0] | apiCalls(cum) 4
+gen 7: archive 25.0% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-0L-24D -> INSERTED cell[0,3] (weird) | apiCalls(cum) 5
+gen 5: archive 27.8% | bestElo 1000 | meanElo 993 | lib 0 | child 0W-2L-22D -> INSERTED cell[1,3] | apiCalls(cum) 6
+gen 3: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-0L-24D -> INSERTED cell[2,3] | apiCalls(cum) 8
+gen 8: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 9
+gen 11: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-0L-24D -> INSERTED cell[1,5] (weird) | apiCalls(cum) 10
+gen 9: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 3W-7L-14D -> not inserted | apiCalls(cum) 11
+gen 10: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-7L-17D -> not inserted | apiCalls(cum) 12
+gen 12: archive 30.6% | bestElo 1000 | meanElo 994 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 13
+gen 13: archive 30.6% | bestElo 1000 | meanElo 995 | lib 0 | child 0W-1L-23D -> INSERTED cell[1,0] | apiCalls(cum) 14
+gen 14: archive 30.6% | bestElo 1000 | meanElo 995 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 15
+gen 15: archive 30.6% | bestElo 1000 | meanElo 995 | lib 0 | child 0W-11L-13D -> not inserted | apiCalls(cum) 16
+gen 18: archive 36.1% | bestElo 1000 | meanElo 988 | lib 0 | child 0W-5L-19D -> INSERTED cell[5,3] (weird) | apiCalls(cum) 17
+gen 19: archive 36.1% | bestElo 1000 | meanElo 988 | lib 0 | child 0W-10L-14D -> not inserted | apiCalls(cum) 18
+gen 17: archive 36.1% | bestElo 1000 | meanElo 990 | lib 0 | child 1W-0L-23D -> INSERTED cell[0,4] | apiCalls(cum) 19
+gen 16: archive 36.1% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-6L-18D -> INSERTED cell[1,1] | extracted tool "nextStepTowards" | apiCalls(cum) 21
+gen 21: archive 36.1% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-1L-23D -> not inserted | apiCalls(cum) 22
+gen 20: archive 38.9% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-0L-24D -> INSERTED cell[5,4] | apiCalls(cum) 23
+gen 23: archive 38.9% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-4L-20D -> not inserted | apiCalls(cum) 24
+gen 22: archive 38.9% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-13L-11D -> not inserted | apiCalls(cum) 25
+gen 25: archive 38.9% | bestElo 1000 | meanElo 990 | lib 1 | child 0W-20L-4D -> not inserted | apiCalls(cum) 26
+gen 24: archive 41.7% | bestElo 1000 | meanElo 979 | lib 1 | child 0W-20L-4D -> INSERTED cell[0,2] | apiCalls(cum) 27
+  [gen 26] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 27: archive 44.4% | bestElo 1000 | meanElo 980 | lib 1 | child 0W-1L-23D -> INSERTED cell[4,5] (weird) | apiCalls(cum) 28
+gen 28: archive 44.4% | bestElo 1000 | meanElo 980 | lib 1 | child 0W-2L-22D -> not inserted | apiCalls(cum) 29
+gen 29: archive 47.2% | bestElo 1033 | meanElo 983 | lib 1 | child 4W-0L-20D -> INSERTED cell[4,2] | apiCalls(cum) 30
+  [gen 26] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction hash(a, b, c, d) {\n  re")
+gen 26: archive 47.2% | bestElo 1033 | meanElo 983 | lib 1 | child 0W-24L-0D -> not inserted | apiCalls(cum) 32
+  [gen 30] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+gen 31: archive 50.0% | bestElo 1033 | meanElo 983 | lib 1 | child 0W-2L-22D -> INSERTED cell[5,5] (weird) | apiCalls(cum) 33
+gen 32: archive 50.0% | bestElo 1039 | meanElo 985 | lib 1 | child 4W-0L-20D -> INSERTED cell[1,2] (weird) | apiCalls(cum) 34
+gen 30: archive 50.0% | bestElo 1039 | meanElo 985 | lib 1 | child 0W-5L-19D -> not inserted | apiCalls(cum) 36
+  [gen 33] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [gen 34] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 35] child crashed in smoke test ("tick 19: walls is not iterable") - retrying with error feedback
+gen 36: archive 52.8% | bestElo 1039 | meanElo 982 | lib 1 | child 0W-8L-16D -> INSERTED cell[4,4] (weird) | apiCalls(cum) 37
+  [gen 35] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // quick wall lookup\n  const wallSet = {};\n  for (l")
+gen 35: archive 52.8% | bestElo 1039 | meanElo 982 | lib 1 | child 0W-24L-0D -> not inserted | apiCalls(cum) 39
+gen 34: archive 52.8% | bestElo 1039 | meanElo 982 | lib 1 | child 0W-5L-19D -> not inserted | apiCalls(cum) 41
+gen 37: archive 52.8% | bestElo 1039 | meanElo 982 | lib 1 | child 0W-0L-24D -> not inserted | apiCalls(cum) 42
+  [gen 33] LESSON CANDIDATE (pattern seen 5x): "Always pass lib explicitly to any helper function and avoid free references to lib outside act; declare helpers that accept lib or reference it through act's closure." - running A/B trial
+gen 38: archive 52.8% | bestElo 1039 | meanElo 982 | lib 1 | child 0W-5L-19D -> not inserted | apiCalls(cum) 43
+gen 39: archive 55.6% | bestElo 1039 | meanElo 982 | lib 1 | child 4W-5L-15D -> INSERTED cell[4,3] | apiCalls(cum) 44
+gen 40: archive 58.3% | bestElo 1039 | meanElo 982 | lib 1 | child 4W-8L-12D -> INSERTED cell[2,2] | apiCalls(cum) 45
+gen 41: archive 61.1% | bestElo 1039 | meanElo 980 | lib 1 | child 0W-6L-18D -> INSERTED cell[2,1] | apiCalls(cum) 46
+gen 42: archive 63.9% | bestElo 1068 | meanElo 984 | lib 1 | child 0W-1L-23D -> not inserted | apiCalls(cum) 47
+gen 43: archive 63.9% | bestElo 1068 | meanElo 984 | lib 2 | child 8W-0L-16D -> INSERTED cell[3,2] (weird) | extracted tool "manhattanDistance" | apiCalls(cum) 49
+  [gen 44] child crashed in smoke test ("tick 90: lib is not defined") - retrying with error feedback
+gen 46: archive 63.9% | bestElo 1068 | meanElo 984 | lib 2 | child 0W-9L-15D -> not inserted | apiCalls(cum) 50
+gen 45: archive 63.9% | bestElo 1068 | meanElo 984 | lib 2 | child 6W-0L-18D -> not inserted | apiCalls(cum) 51
+gen 44: archive 63.9% | bestElo 1068 | meanElo 984 | lib 2 | child 0W-14L-10D -> not inserted | apiCalls(cum) 53
+gen 48: archive 63.9% | bestElo 1068 | meanElo 987 | lib 2 | child 0W-16L-8D -> not inserted | apiCalls(cum) 54
+  [gen 49] child crashed in smoke test ("tick 139: Cannot read properties of undefined (reading 'dx')") - retrying with error feedback
+gen 47: archive 63.9% | bestElo 1068 | meanElo 987 | lib 3 | child 5W-3L-16D -> INSERTED cell[5,3] | extracted tool "clearLineOfSight" | apiCalls(cum) 56
+  [gen 50] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+  [gen 51] child crashed in smoke test ("tick 23: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 49: archive 63.9% | bestElo 1068 | meanElo 987 | lib 3 | child 4W-7L-13D -> not inserted | apiCalls(cum) 58
+gen 51: archive 63.9% | bestElo 1068 | meanElo 988 | lib 3 | child 0W-15L-9D -> INSERTED cell[0,2] | apiCalls(cum) 60
+  [gen 50] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid pursuit/retreat bot with deterministic corner wander and cooldown-awar")
+gen 50: archive 63.9% | bestElo 1068 | meanElo 988 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 62
+  [gen 52] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+gen 53: archive 63.9% | bestElo 1068 | meanElo 988 | lib 3 | child 0W-2L-22D -> not inserted | apiCalls(cum) 63
+  [gen 54] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+gen 52: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 3W-0L-21D -> INSERTED cell[2,1] | apiCalls(cum) 65
+gen 54: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 67
+  [gen 55] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [gen 56] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 56: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 4W-1L-19D -> not inserted | apiCalls(cum) 69
+  [gen 55] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for choosing among equal options\nfunction hash(a,b,c,d){re")
+gen 55: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 71
+  [gen 57] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 58] child crashed in smoke test ("tick 206: lib is not defined") - retrying with error feedback
+gen 57: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 73
+gen 59: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-3L-21D -> not inserted | apiCalls(cum) 74
+  [gen 58] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random deterministic choices\nfunction h(a, b, c")
+gen 58: archive 63.9% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 76
+gen 60: archive 63.9% | bestElo 1068 | meanElo 994 | lib 3 | child 0W-9L-15D -> INSERTED cell[0,2] | apiCalls(cum) 77
+gen 62: archive 66.7% | bestElo 1068 | meanElo 988 | lib 3 | child 0W-16L-8D -> INSERTED cell[5,0] (weird) | apiCalls(cum) 78
+  [gen 61] child crashed in smoke test ("tick 45: wallSet.has is not a function") - retrying with error feedback
+  [gen 63] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 64] child crashed in smoke test ("tick 167: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 61: archive 66.7% | bestElo 1068 | meanElo 989 | lib 3 | child 0W-5L-19D -> INSERTED cell[0,2] (weird) | apiCalls(cum) 80
+  [gen 63] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random decisions\nfunction hash(a,b,c){return ((")
+gen 63: archive 66.7% | bestElo 1068 | meanElo 989 | lib 3 | child 0W-20L-4D -> not inserted | apiCalls(cum) 82
+gen 64: archive 66.7% | bestElo 1068 | meanElo 989 | lib 3 | child 0W-11L-13D -> not inserted | apiCalls(cum) 84
+gen 65: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-1L-23D -> INSERTED cell[4,3] (weird) | apiCalls(cum) 85
+gen 66: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 7W-0L-17D -> not inserted | apiCalls(cum) 86
+  [gen 67] child crashed in smoke test ("tick 204: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 67: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-15L-9D -> not inserted | apiCalls(cum) 88
+gen 68: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-9L-15D -> not inserted | apiCalls(cum) 89
+  [gen 69] child crashed in smoke test ("tick 39: wallSet.has is not a function") - retrying with error feedback
+  [gen 71] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 69] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---- Helper utilities --------------------------")
+gen 69: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-2L-22D -> not inserted | apiCalls(cum) 91
+  [gen 70] child crashed in smoke test ("tick 0: walls.has is not a function") - retrying with error feedback
+gen 71: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-5L-19D -> not inserted | apiCalls(cum) 93
+  [gen 72] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+  [gen 70] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction hash(a,b,c,d){return ((")
+gen 70: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 95
+  [gen 73] child crashed in smoke test ("tick 151: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 72] LESSON CANDIDATE (pattern seen 5x): "Always test that the library object exists before using it: `if (!lib || typeof lib.has !== 'function') { /* handle or fallback */ }` and never call `lib.has` on an undefined variable." - running A/B trial
+gen 73: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-5L-19D -> not inserted | apiCalls(cum) 97
+gen 74: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-5L-19D -> not inserted | apiCalls(cum) 98
+  [gen 75] child crashed in smoke test ("tick 229: wallSet.has is not a function") - retrying with error feedback
+  [gen 76] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 76] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Helper: safe access to enemy\n  const enemy = sta")
+gen 76: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 100
+  [gen 75] LESSON CANDIDATE (pattern seen 5x): "Never call `.has` on an array; always create a `Set` first, e.g., `const wallSet = new Set(state.walls)` before using `wallSet.has(x)`." - running A/B trial
+  [gen 77] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [gen 77] LESSON CANDIDATE (pattern seen 5x): "Always check that `state.walls` is an array before mapping; use distinct names for dimensions, e.g., `const {w:arenaW,h:arenaH}=state.arena`, then `const ws=new Set(state.walls.map(w=>\`${w.x},${w.y}\`))`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 33] LESSON REJECTED by trial (7/20 with vs 10/20 without, p=0.2616) - helped but not significantly (p=0.2616 > 0.05): "Always pass lib explicitly to any helper function and avoid free references to lib outside act; declare helpers that accept lib or reference it through act's closure."
+  [gen 33] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash for pseudo‑randomness\nfunction hash(a,b,c){return ((a*1548")
+gen 33: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 143
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 78] child crashed in smoke test ("tick 37: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 72] LESSON REJECTED by trial (14/20 with vs 14/20 without, p=0.6345) - did not beat its control: "Always test that the library object exists before using it: `if (!lib || typeof lib.has !== 'function') { /* handle or fallback */ }` and never call `lib.has` on an undefined variable."
+  [gen 72] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic bot that seeks corners when the enemy is not in sight,\n// and a")
+gen 72: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-15L-9D -> not inserted | apiCalls(cum) 186
+  [gen 78] retry also crashed - proceeding with corpse (3 consecutive; source head: "// New bot: uses walls as cover, zig‑zag when no enemy, aggressive shooting when")
+gen 78: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 188
+gen 79: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 189
+gen 80: archive 66.7% | bestElo 1068 | meanElo 990 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 190
+  [gen 81] child crashed in smoke test ("tick 289: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 82] child crashed in smoke test ("tick 128: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 81: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 6W-1L-17D -> INSERTED cell[2,3] | apiCalls(cum) 192
+  [gen 82] LESSON CANDIDATE (pattern seen 10x): "Never use `obj.hasOwnProperty`; instead call `Object.prototype.hasOwnProperty.call(obj, prop)` or check with `obj != null && prop in obj` to avoid undefined `has`." - running A/B trial
+gen 83: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-0L-24D -> not inserted | apiCalls(cum) 193
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 84] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 84: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-12L-12D -> not inserted | apiCalls(cum) 195
+  [gen 85] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 85: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 197
+  [gen 86] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 86: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-5L-19D -> not inserted | apiCalls(cum) 199
+  [gen 87] child crashed in smoke test ("tick 176: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 87] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic pseudo‑random from tick\nfunction hashInt(x) {\n  x = (x ^ (x >>>")
+gen 87: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 201
+gen 88: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-9L-15D -> not inserted | apiCalls(cum) 202
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 77] LESSON REJECTED by trial (9/20 with vs 12/20 without, p=0.2636) - helped but not significantly (p=0.2636 > 0.05): "Always check that `state.walls` is an array before mapping; use distinct names for dimensions, e.g., `const {w:arenaW,h:arenaH}=state.arena`, then `const ws=new Set(state.walls.map(w=>\`${w.x},${w.y}\`))`."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 89] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 77: archive 66.7% | bestElo 1068 | meanElo 992 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 245
+gen 89: archive 69.4% | bestElo 1068 | meanElo 986 | lib 3 | child 0W-18L-6D -> INSERTED cell[5,2] | apiCalls(cum) 247
+  [gen 90] child crashed in smoke test ("tick 174: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 75] LESSON REJECTED by trial (16/20 with vs 12/20 without, p=0.9588) - did not beat its control: "Never call `.has` on an array; always create a `Set` first, e.g., `const wallSet = new Set(state.walls)` before using `wallSet.has(x)`."
+  [gen 75] retry also crashed - proceeding with corpse (0 consecutive; source head: "// New bot that mixes pursuit, evasive shooting, and deterministic wandering.\n//")
+gen 75: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-21L-3D -> INSERTED cell[0,1] | apiCalls(cum) 290
+  [gen 91] child crashed in smoke test ("tick 225: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 90: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-17L-7D -> not inserted | apiCalls(cum) 292
+gen 91: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-18L-6D -> not inserted | apiCalls(cum) 294
+  [gen 92] child crashed in smoke test ("tick 235: wallSet.has is not a function") - retrying with error feedback
+  [gen 93] child crashed in smoke test ("tick 18: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 94] child crashed in smoke test ("tick 18: wallSet.has is not a function") - retrying with error feedback
+  [gen 92] LESSON CANDIDATE (pattern seen 15x): "Define `const act = (state, lib) => { … };` and all helper functions **inside** this act wrapper or as separate consts; never reference `lib` outside act’s parameter scope." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 94] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Bot that alternates between “safe corner pursuit” and “ambush shooting”.\n// U")
+gen 94: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 296
+  [gen 93] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Fast bot that alternates between stalking the enemy and patrolling the arena.")
+gen 93: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-9L-15D -> not inserted | apiCalls(cum) 298
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 95] child crashed in smoke test ("tick 17: wallSet.has is not a function") - retrying with error feedback
+  [gen 95] LESSON CANDIDATE (pattern seen 10x): "Always pass a proper Set instance to `wallSet.has`; never assign a plain array to `wallSet`—use `const wallSet = new Set(walls.map(w=>w.x+','+w.y))` before checking." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 96: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-5L-19D -> not inserted | apiCalls(cum) 299
+  [gen 97] child crashed in smoke test ("tick 16: wallSet.has is not a function") - retrying with error feedback
+  [gen 97] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // --- Helpers ------------------------------------")
+gen 97: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-15L-9D -> not inserted | apiCalls(cum) 301
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 98] child crashed in smoke test ("tick 237: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 98] retry also crashed - proceeding with corpse (2 consecutive; source head: "// A cautious hunter that always moves towards the enemy when visible,\n// otherw")
+gen 98: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 303
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 99] child crashed in smoke test ("tick 234: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 82] LESSON REJECTED by trial (12/20 with vs 12/20 without, p=0.6262) - did not beat its control: "Never use `obj.hasOwnProperty`; instead call `Object.prototype.hasOwnProperty.call(obj, prop)` or check with `obj != null && prop in obj` to avoid undefined `has`."
+  [gen 82] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Helper to safely get property\n  function get(obj")
+gen 82: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-14L-10D -> not inserted | apiCalls(cum) 346
+gen 100: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 4W-3L-17D -> not inserted | apiCalls(cum) 347
+  [gen 99] LESSON CANDIDATE (pattern seen 18x): "Always initialize maps/sets before use and guard accesses: if (!wallSet) wallSet = new Map(); then use wallSet.has(key) or check `if (wallSet && wallSet.has(key))` to avoid undefined." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 101: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-10L-14D -> not inserted | apiCalls(cum) 348
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 102] child crashed in smoke test ("tick 260: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 102] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // helper: compute center of arena\n  const cx = Mat")
+gen 102: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-10L-14D -> not inserted | apiCalls(cum) 350
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 103] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 103: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 352
+  [gen 104] child crashed in smoke test ("tick 2: state is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 104] retry also crashed - proceeding with corpse (1 consecutive; source head: "// A bold new bot that balances pursuit, distance control and wall‑aware wanderi")
+gen 104: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 354
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 105: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-8L-16D -> not inserted | apiCalls(cum) 355
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 106] child crashed in smoke test ("tick 34: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 106] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑randomness\nfunction h(a, b, c, d) {\n  return ((")
+gen 106: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-8L-16D -> not inserted | apiCalls(cum) 357
+  [gen 107] child crashed in smoke test ("tick 234: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 107] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // deterministic hash for reproducible pseudo‑rando")
+gen 107: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 359
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 108] child crashed in smoke test ("tick 151: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 108: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 4W-9L-11D -> not inserted | apiCalls(cum) 361
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 109] child crashed in smoke test ("tick 16: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+gen 109: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-9L-15D -> not inserted | apiCalls(cum) 363
+  [gen 92] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 92: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 1W-15L-8D -> not inserted | apiCalls(cum) 365
+  [gen 110] child crashed in smoke test ("tick 16: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 110] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Guard helper\n  const get = (obj, prop, def) => (")
+gen 110: archive 72.2% | bestElo 1068 | meanElo 980 | lib 3 | child 0W-7L-17D -> not inserted | apiCalls(cum) 367
+gen 111: archive 72.2% | bestElo 1099 | meanElo 981 | lib 4 | child 9W-0L-15D -> INSERTED cell[3,2] (weird) | extracted tool "freeSpaceInAllDirs" | apiCalls(cum) 369
+  [gen 112] child crashed in smoke test ("tick 206: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 113] child crashed in smoke test ("tick 16: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 113] LESSON CANDIDATE (pattern seen 20x): "Always declare helpers to accept lib as a parameter and call them with lib, e.g., `function hasLOS(state, lib){ … }` to avoid “lib is not defined.”" - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 112: archive 72.2% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-4L-20D -> INSERTED cell[5,0] | apiCalls(cum) 371
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 114] child crashed in smoke test ("tick 153: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 114] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 114: archive 72.2% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 373
+  [gen 115] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 115] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Quick wall lookup\n  var wallSet = {};\n  for (var")
+gen 115: archive 72.2% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 375
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 116] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 116] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash for tie‑breaking\nfunction hash(a, b, c, d = 0) {\n  return ")
+gen 116: archive 72.2% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 377
+  [gen 117] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 117] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Pull fields with safe defaults\n  const you = sta")
+gen 117: archive 72.2% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 379
+  [gen 118] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 118: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-19L-5D -> INSERTED cell[0,1] | apiCalls(cum) 381
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 119] child crashed in smoke test ("tick 236: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 95] LESSON REJECTED by trial (14/20 with vs 15/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always pass a proper Set instance to `wallSet.has`; never assign a plain array to `wallSet`—use `const wallSet = new Set(walls.map(w=>w.x+','+w.y))` before checking."
+  [gen 119] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid pursuit/cover bot with deterministic retreat logic\nfunction act(state,")
+gen 119: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 383
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 95] LESSON CANDIDATE (pattern seen 20x): "Always declare `const wallSet = new Set(state.walls)` before using `wallSet.has`; never reuse `state.walls` directly—`has` is only on Set objects." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 120] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [gen 120] LESSON CANDIDATE (pattern seen 5x): "Define `act(state, lib)` first, then place any helper functions **inside** act or as constants that do not reference `state` or `lib`; never declare helpers that use those globals outside act." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 99] LESSON REJECTED by trial (13/20 with vs 12/20 without, p=0.7428) - did not beat its control: "Always initialize maps/sets before use and guard accesses: if (!wallSet) wallSet = new Map(); then use wallSet.has(key) or check `if (wallSet && wallSet.has(key))` to avoid undefined."
+  [gen 99] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // --- helpers ------------------------------------")
+gen 99: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-16L-8D -> not inserted | apiCalls(cum) 426
+  [gen 121] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 121: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 428
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 122] child crashed in smoke test ("tick 0: Cannot destructure property 'x' of 'end' as it is null.") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 122] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction hash(...nums) {\n  let h")
+gen 122: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 430
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 123: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 431
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 124] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 124] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash for pseudo‑random choices\nfunction hash4(a, b, c, ")
+gen 124: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 433
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 125: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 434
+  [gen 126] child crashed in smoke test ("tick 270: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 126] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: zig‑zag with line‑of‑sight firing, safe and fast\nfunction act(stat")
+gen 126: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 436
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 127] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 127] LESSON CANDIDATE (pattern seen 32x): "Always construct a wall set inside `act` using `state.walls`; avoid accessing `walls` from a variable that may be undefined, e.g., `const walls = state.walls || [];`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 120] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 120: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 437
+  [gen 128] child crashed in smoke test ("tick 56: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 128] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 128: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 439
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 129] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 129] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic pseudo‑random hash (same as before)\nfunction hash(a,b,c){return")
+gen 129: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 441
+  [gen 130] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 130] retry also crashed - proceeding with corpse (5 consecutive; source head: "// deterministic hash for pseudo‑random deterministic choices\nfunction hash(a,b,")
+  [gen 130] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 130: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 443
+  [gen 113] LESSON REJECTED by trial (19/20 with vs 19/20 without, p=0.7564) - did not beat its control: "Always declare helpers to accept lib as a parameter and call them with lib, e.g., `function hasLOS(state, lib){ … }` to avoid “lib is not defined.”"
+  [gen 113] retry also crashed - proceeding with corpse (5 consecutive; source head: "// deterministic hash for pseudo‑randomness\nfunction hash(a,b,c){return ((a*1548")
+  [gen 113] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 113: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-19L-5D -> INSERTED cell[0,1] | apiCalls(cum) 486
+  [gen 131] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 131] LESSON CANDIDATE (pattern seen 5x): "Never redeclare a destructured property (e.g., `const {w, h} = arena`) with another variable of the same name inside the same function—use a unique name or delete the duplicate." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 132: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 487
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 133: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-22L-2D -> not inserted | apiCalls(cum) 488
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 134: archive 72.2% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 489
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 135] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 135] LESSON CANDIDATE (pattern seen 28x): "Always declare and use lib within act; never reference lib outside act—define lib in act's parameters and avoid any global references." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 95] LESSON REJECTED by trial (12/20 with vs 14/20 without, p=0.3705) - helped but not significantly (p=0.3705 > 0.05): "Always declare `const wallSet = new Set(state.walls)` before using `wallSet.has`; never reuse `state.walls` directly—`has` is only on Set objects."
+  [gen 95] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot – “Echo‑Evasion”\n// Combines mirror targeting, line‑of‑sig")
+gen 95: archive 72.2% | bestElo 1099 | meanElo 987 | lib 4 | child 0W-18L-6D -> INSERTED cell[0,1] | apiCalls(cum) 573
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 136: archive 72.2% | bestElo 1099 | meanElo 987 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 574
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 137] child crashed in smoke test ("tick 196: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 137: archive 72.2% | bestElo 1099 | meanElo 987 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 576
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 138] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 138] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bold next‑generation bot – “Corridor‑Flicker”\nfunction act(state, lib) {\n  //")
+gen 138: archive 72.2% | bestElo 1099 | meanElo 987 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 578
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 139] child crashed in smoke test ("tick 218: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 139] LESSON CANDIDATE (pattern seen 25x): "Always store walls as a Set by calling `new Set(state.walls || [])`; then use `wallSet.has(point)` instead of `state.walls.has`, guaranteeing `has` exists." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 131] LESSON REJECTED by trial (12/20 with vs 12/20 without, p=0.6262) - did not beat its control: "Never redeclare a destructured property (e.g., `const {w, h} = arena`) with another variable of the same name inside the same function—use a unique name or delete the duplicate."
+  [gen 127] LESSON REJECTED by trial (18/20 with vs 19/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always construct a wall set inside `act` using `state.walls`; avoid accessing `walls` from a variable that may be undefined, e.g., `const walls = state.walls || [];`."
+  [gen 127] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic pseudo‑random hash (kept from parent for speed)\nfunction hash(a")
+gen 127: archive 72.2% | bestElo 1099 | meanElo 987 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 621
+gen 131: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 1W-8L-15D -> INSERTED cell[3,0] | apiCalls(cum) 664
+gen 140: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 665
+  [gen 141] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 142] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 141] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash based on state\nfunction hash(a,b,c){return ((a<<5)^a)+((b<")
+gen 141: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 667
+gen 142: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 669
+  [gen 139] LESSON REJECTED by trial (15/20 with vs 15/20 without, p=0.6418) - did not beat its control: "Always store walls as a Set by calling `new Set(state.walls || [])`; then use `wallSet.has(point)` instead of `state.walls.has`, guaranteeing `has` exists."
+  [gen 139] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const enemy = state.enemy;\n")
+gen 139: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 712
+  [gen 143] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 144: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 713
+  [gen 145] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 143] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random decisions\nfunction hash(a,b,c){return ((")
+gen 143: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 715
+  [gen 145] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const you = state.you;\n  const enemy = state.enemy;")
+gen 145: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 717
+  [gen 146] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 147] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 146] LESSON CANDIDATE (pattern seen 10x): "Always validate arena and wall objects before accessing, e.g., use `if (arena && arena.w && arena.h)` and store walls in a Set, then check presence with `has()` to avoid undefined." - running A/B trial
+  [gen 148] child crashed in smoke test ("tick 18: wallSet.has is not a function") - retrying with error feedback
+  [gen 147] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash for pseudo‑randomness\nconst HASH_SEEDS = [73856093, 193496")
+gen 147: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 719
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 148] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash\nfunction hash(a,b,c){return ((a*15485863)^(b*16777213)^(c*")
+gen 148: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 721
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 135] LESSON REJECTED by trial (13/20 with vs 16/20 without, p=0.2401) - helped but not significantly (p=0.2401 > 0.05): "Always declare and use lib within act; never reference lib outside act—define lib in act's parameters and avoid any global references."
+  [gen 135] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash for deterministic pseudo‑randomness\nfunction hash(a, b, c,")
+gen 135: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 764
+  [gen 150] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 151: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 765
+  [gen 149] child crashed in smoke test ("tick 3: lib is not defined") - retrying with error feedback
+  [gen 149] LESSON CANDIDATE (pattern seen 33x): "Always declare `act(state, lib)` at the top, use only `state` and `lib` inside act, and place any helper functions **after** act so they cannot reference lib." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 152] child crashed in smoke test ("tick 217: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 150] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 150: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 766
+  [gen 152] LESSON CANDIDATE (pattern seen 30x): "Use `new Set()` or `new Map()` for collections; never treat plain objects as Sets—e.g., `const wallSet = new Set(state.walls.map(w => `${w.x},${w.y}`));`" - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 153: archive 75.0% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 767
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 154] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 154] LESSON CANDIDATE (pattern seen 37x): "Always extract `const walls = state.walls;` and build `const wallSet = buildWallSet(walls);` at act’s start, then use `wallSet.has(x+','+y)`—never call `buildWallSet` with `state.walls` after a mutation." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 2s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 146] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 146: archive 75.0% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-12L-12D -> INSERTED cell[5,2] | apiCalls(cum) 768
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 155: archive 75.0% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 769
+  [gen 156] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 156] LESSON CANDIDATE (pattern seen 13x): "Always check that `state.you` and `state.enemy` exist before accessing their properties, e.g., `const you = state.you ?? {}; const enemy = state.enemy ?? {};`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 149] LESSON REJECTED by trial (19/20 with vs 17/20 without, p=0.9470) - did not beat its control: "Always declare `act(state, lib)` at the top, use only `state` and `lib` inside act, and place any helper functions **after** act so they cannot reference lib."
+  [gen 149] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: quick wall lookup\nconst makeWallSet = (walls) => {\n  const set = new ")
+gen 149: archive 75.0% | bestElo 1099 | meanElo 986 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 812
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 157] child crashed in smoke test ("tick 66: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 157] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const opp = { ")
+gen 157: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-22L-2D -> INSERTED cell[5,1] | apiCalls(cum) 814
+gen 158: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 815
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 159] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 152] LESSON REJECTED by trial (18/20 with vs 15/20 without, p=0.9543) - did not beat its control: "Use `new Set()` or `new Map()` for collections; never treat plain objects as Sets—e.g., `const wallSet = new Set(state.walls.map(w => `${w.x},${w.y}`));`"
+  [gen 152] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // --- Utility: quick wall lookup ---\n  var wallSet")
+gen 152: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-11L-13D -> not inserted | apiCalls(cum) 858
+  [gen 160] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 159] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: safe property guard\n  const you = state.")
+gen 159: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-22L-2D -> not inserted | apiCalls(cum) 860
+  [gen 160] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // ---------- helpers ----------\n  const dirs = ['N")
+gen 160: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 862
+  [gen 154] LESSON REJECTED by trial (14/20 with vs 18/20 without, p=0.1176) - helped but not significantly (p=0.1176 > 0.05): "Always extract `const walls = state.walls;` and build `const wallSet = buildWallSet(walls);` at act’s start, then use `wallSet.has(x+','+y)`—never call `buildWallSet` with `state.walls` after a mutation."
+  [gen 154] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Deterministic pseudo‑random helper\nfunction hash(a, b, c) { return ((a * 7385")
+gen 154: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 905
+  [gen 161] child crashed in smoke test ("tick 16: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 163: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-18L-6D -> not inserted | apiCalls(cum) 906
+  [gen 162] child crashed in smoke test ("tick 0: h is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 164] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+gen 161: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 908
+  [gen 164] LESSON CANDIDATE (pattern seen 42x): "Always guard property access: replace `obj.has(key)` with `obj && obj.has && obj.has(key)` or `obj?.has?.(key)` to avoid “Cannot read properties of undefined”." - running A/B trial
+gen 165: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 909
+  [gen 162] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: deterministic hash for small random choi")
+gen 162: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 911
+gen 166: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 912
+  [gen 167] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 167] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // small deterministic hash for pseudo‑randomness\n ")
+gen 167: archive 77.8% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 914
+  [gen 168] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 168] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const my = state.you;\n  const enemy = state.enemy;\n")
+gen 168: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 3W-9L-12D -> INSERTED cell[0,2] (weird) | apiCalls(cum) 916
+  [gen 169] child crashed in smoke test ("tick 186: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 170] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 169] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, arena } = state;\n\n  // F")
+gen 169: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 918
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 170] LESSON CANDIDATE (pattern seen 6x): "Always write your logic **inside** the `act(state, lib)` body; do not reference or modify variables outside it – helpers must be called via `lib` or redeclared within `act`." - running A/B trial
+  [gen 156] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 156: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 919
+  [gen 171] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 171] LESSON CANDIDATE (pattern seen 24x): "Always guard against missing fields: use safe access (e.g., `const enemy = state.enemies?.[0] ?? null`) before any property read, and avoid assuming `state` has populated arrays." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 172] child crashed in smoke test ("tick 59: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 172] retry also crashed - proceeding with corpse (5 consecutive; source head: "// deterministic hash for pseudo‑random choices based on tick and position\nfunct")
+  [gen 172] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 172: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-17L-7D -> not inserted | apiCalls(cum) 921
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 173] child crashed in smoke test ("tick 268: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 173] retry also crashed - proceeding with corpse (6 consecutive; source head: "// deterministic hash for pseudo‑randomness\nfunction hash(a,b,c){return ((a*1548")
+  [gen 173] WARNING: 6 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 173: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 923
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 174] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 174] retry also crashed - proceeding with corpse (7 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+  [gen 174] WARNING: 7 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 174: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-18L-6D -> not inserted | apiCalls(cum) 925
+  [gen 175] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 175] retry also crashed - proceeding with corpse (8 consecutive; source head: "// New bot: circular evasion with opportunistic shooting and wall-aware wanderin")
+  [gen 175] WARNING: 8 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 175: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 927
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 176] child crashed in smoke test ("tick 16: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 176] retry also crashed - proceeding with corpse (9 consecutive; source head: "// Bold Hybrid Bot – “Wall‑Sentry Evader”\n// Combines deterministic patrol, LOS ")
+  [gen 176] WARNING: 9 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 176: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 929
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 177] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 177: archive 77.8% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-1L-23D -> INSERTED cell[0,2] (weird) | apiCalls(cum) 931
+gen 178: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-16L-8D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 932
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 179] child crashed in smoke test ("tick 16: wallSet.has is not a function") - retrying with error feedback
+  [gen 179] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 179: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 934
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 180] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 180] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction h(a,b,c){return ((a*154")
+gen 180: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 936
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 181] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 181] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash for pseudo‑random tie breaking\nfunction hash(a,b,c){return")
+gen 181: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 938
+  [gen 164] LESSON REJECTED by trial (17/20 with vs 17/20 without, p=0.6693) - did not beat its control: "Always guard property access: replace `obj.has(key)` with `obj && obj.has && obj.has(key)` or `obj?.has?.(key)` to avoid “Cannot read properties of undefined”."
+  [gen 164] retry also crashed - proceeding with corpse (3 consecutive; source head: "// New generation bot: aggressive pursuit with wall‑aware evasion and\n// determi")
+gen 164: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 981
+  [gen 182] child crashed in smoke test ("tick 16: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 182] LESSON CANDIDATE (pattern seen 47x): "Always pass the full `state` object to every helper; do not destructure `state` inside helpers that are called before `act`, ensuring `state` is defined and accessible." - running A/B trial
+  [gen 183] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+gen 183: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 983
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 170] LESSON REJECTED by trial (15/20 with vs 14/20 without, p=0.7599) - did not beat its control: "Always write your logic **inside** the `act(state, lib)` body; do not reference or modify variables outside it – helpers must be called via `lib` or redeclared within `act`."
+  [gen 170] retry also crashed - proceeding with corpse (0 consecutive; source head: "// deterministic hash for tie‑breaking\nfunction hash(a,b,c){return ((a*73856093)")
+gen 170: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1026
+  [gen 185] child crashed in smoke test ("tick 182: wallSet.has is not a function") - retrying with error feedback
+  [gen 185] LESSON CANDIDATE (pattern seen 35x): "Never name an array “wallSet” or call `.has` on it—use a true Set (new Set) or rename the array, so `wallSet.has` is a Set method, not undefined." - running A/B trial
+  [gen 184] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 184] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 184: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 1027
+  [gen 186] child crashed in smoke test ("tick 226: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 186: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-16L-8D -> not inserted | apiCalls(cum) 1029
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 187] child crashed in smoke test ("tick 196: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 171] LESSON REJECTED by trial (15/20 with vs 17/20 without, p=0.3474) - helped but not significantly (p=0.3474 > 0.05): "Always guard against missing fields: use safe access (e.g., `const enemy = state.enemies?.[0] ?? null`) before any property read, and avoid assuming `state` has populated arrays."
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 171] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const my = state.you;\n  const enemy = state.enemy;\n")
+gen 171: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-11L-13D -> not inserted | apiCalls(cum) 1072
+  [gen 187] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash used for wandering\nfunction h(n) {\n  n = (n ^ 61) ^ (n >>>")
+gen 187: archive 80.6% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 1074
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 188] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 188] LESSON CANDIDATE (pattern seen 31x): "Always destructure and validate `arena` first—e.g., `const { arena } = state || {}; if (!arena) return;`—before any `arena.w` or `arena.h` accesses." - running A/B trial
+  [gen 189] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 189] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 189: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 4W-5L-15D -> INSERTED cell[3,4] | apiCalls(cum) 1075
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 190] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 190] LESSON CANDIDATE (pattern seen 38x): "Always declare act with two parameters and use only lib within act; never reference lib globally or in nested helper functions that don’t receive lib as an argument." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 182] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 182: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1076
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 191] child crashed in smoke test ("tick 39: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 191] retry also crashed - proceeding with corpse (3 consecutive; source head: "// New generation bot – “Space‑Guard”\nconst HASH = (a, b, c) => ((a * 15485863) ")
+gen 191: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1078
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 192] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 192: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 1080
+  [gen 185] LESSON REJECTED by trial (14/20 with vs 13/20 without, p=0.7497) - did not beat its control: "Never name an array “wallSet” or call `.has` on it—use a true Set (new Set) or rename the array, so `wallSet.has` is a Set method, not undefined."
+gen 193: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 1081
+  [gen 185] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: smart pathfinder with wall‑aware wandering\n\n// determinis")
+gen 185: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1124
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 194] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 195] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 194] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash from tick and position\nfunction hash(a, b, c) {\n  return (")
+gen 194: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1126
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 195] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // --- helpers ------------------------------------")
+gen 195: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1128
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 197] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 196] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 197] LESSON CANDIDATE (pattern seen 51x): "Always guard against undefined: `const wallSet = new Set(state.walls?.map?.(w=>\`\${w.x},\${w.y}\`)||[]);` so `wallSet.has()` never reads from an undefined set." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 196: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1130
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 198] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 198] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 198: archive 83.3% | bestElo 1099 | meanElo 978 | lib 4 | child 0W-18L-6D -> not inserted | apiCalls(cum) 1132
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 199] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 199: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 5W-10L-9D -> INSERTED cell[1,4] | apiCalls(cum) 1132
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 188] LESSON REJECTED by trial (16/20 with vs 16/20 without, p=0.6526) - did not beat its control: "Always destructure and validate `arena` first—e.g., `const { arena } = state || {}; if (!arena) return;`—before any `arena.w` or `arena.h` accesses."
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 200] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 188] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 188: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1175
+  [gen 200] LESSON CANDIDATE (pattern seen 40x): "Always guard against undefined nested properties (e.g., use `if (state.walls?.w)` or `const walls = state.walls || {};` before accessing `.w`) to avoid “reading 'w' of undefined”." - running A/B trial
+  [gen 201] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 201] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic pseudo‑random based on tick and position\nfunction h(a, b, c, d)")
+gen 201: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1177
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 202] child crashed in smoke test ("tick 234: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 202] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash for pseudo-random choices\nfunction h(a, b, c) {\n  return (")
+gen 202: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1179
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 203] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 203] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  // Helper: deterministic pseudo‑random direction fr")
+  [gen 203] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 203: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1181
+gen 204: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-17L-7D -> not inserted | apiCalls(cum) 1182
+  [gen 205] child crashed in smoke test ("tick 21: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 205] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Utility: wall set for quick lookup\nconst makeWallSet = walls => new Set(walls")
+gen 205: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 1184
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 206] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 190] LESSON REJECTED by trial (16/20 with vs 17/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always declare act with two parameters and use only lib within act; never reference lib globally or in nested helper functions that don’t receive lib as an argument."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 206] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction hash(a, b, c, d) {\n  re")
+gen 206: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1186
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 207] child crashed in smoke test ("tick 43: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 190] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash for deterministic pseudo‑randomness\nfunction hash(a, b, c)")
+gen 190: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 1229
+  [gen 207] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 207: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1231
+  [gen 208] child crashed in smoke test ("tick 39: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 208: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 1233
+  [gen 209] child crashed in smoke test ("tick 0: Cannot destructure property 'x' of 'end' as it is null.") - retrying with error feedback
+gen 209: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1235
+gen 210: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 1236
+  [gen 211] child crashed in smoke test ("tick 39: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 212] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 212] LESSON CANDIDATE (pattern seen 43x): "Declare helper functions outside act, but never use lib inside them; always pass lib as argument only within act’s body, avoiding direct references to lib in global scope." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 211] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---------- Helper utilities ----------\n  const d")
+gen 211: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1238
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 213] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 213] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 213: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1240
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 214] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 214] LESSON CANDIDATE (pattern seen 40x): "Always declare and use `lib.wallSet` as a `Set`; never reassign it to an array or other type, and guard calls with `typeof lib.wallSet.has === 'function'`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 197] LESSON REJECTED by trial (15/20 with vs 15/20 without, p=0.6418) - did not beat its control: "Always guard against undefined: `const wallSet = new Set(state.walls?.map?.(w=>\`\${w.x},\${w.y}\`)||[]);` so `wallSet.has()` never reads from an undefined set."
+  [gen 197] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Helper constants\nconst DIRS = ['N','S','E','W'];\nconst OPP = {N:'S',S:'N',E:'")
+gen 197: archive 83.3% | bestElo 1099 | meanElo 980 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1283
+  [gen 215] child crashed in smoke test ("tick 39: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 215] LESSON CANDIDATE (pattern seen 60x): "Always guard against undefined when using `Set.has`:  " - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 214] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 214: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 7W-0L-17D -> INSERTED cell[2,3] | apiCalls(cum) 1285
+  [gen 200] LESSON REJECTED by trial (16/20 with vs 18/20 without, p=0.3307) - helped but not significantly (p=0.3307 > 0.05): "Always guard against undefined nested properties (e.g., use `if (state.walls?.w)` or `const walls = state.walls || {};` before accessing `.w`) to avoid “reading 'w' of undefined”."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 200] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // safe shorthand\n  const you = state.you;\n  const ")
+gen 200: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-17L-7D -> not inserted | apiCalls(cum) 1328
+  [gen 217] child crashed in smoke test ("tick 22: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 216: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 1W-22L-1D -> not inserted | apiCalls(cum) 1329
+  [gen 217] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: always move in a deterministic clockwise spiral around the arena e")
+gen 217: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 1331
+  [gen 218] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 218] LESSON CANDIDATE (pattern seen 48x): "Always use `const walls = new Set(state.walls.map(w => `${w.x},${w.y}`));` and never reference `state.walls` inside helpers; pass walls as a parameter instead." - running A/B trial
+gen 219: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 1332
+  [gen 220] child crashed in smoke test ("tick 153: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 220] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: prioritizes wall cover, uses free space heuristic,\n// fires when ali")
+gen 220: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1334
+  [gen 221] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 221] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 221: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1336
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 222] child crashed in smoke test ("tick 153: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 222] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 222: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1338
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 223] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 223] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash for pseudo‑random directions\nfunction hash(a,b,c){return (")
+gen 223: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-15L-9D -> not inserted | apiCalls(cum) 1340
+gen 224: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1341
+  [gen 225] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 225] LESSON CANDIDATE (pattern seen 41x): "Do not treat `state.walls` as a Set; always convert it first, e.g., `const wallSet = new Set(state.walls || [])`, then call `wallSet.has(x)` on that Set." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 212] LESSON REJECTED by trial (16/20 with vs 18/20 without, p=0.3307) - helped but not significantly (p=0.3307 > 0.05): "Declare helper functions outside act, but never use lib inside them; always pass lib as argument only within act’s body, avoiding direct references to lib in global scope."
+  [gen 215] LESSON REJECTED by trial (16/20 with vs 19/20 without, p=0.1708) - helped but not significantly (p=0.1708 > 0.05): "Always guard against undefined when using `Set.has`:  "
+  [gen 212] LESSON CANDIDATE (pattern seen 66x): "Check every object from `state` before use; e.g., `const walls = state.walls ?? []; const wallSet = new Set(walls.map(w=>\`\${w.x},\${w.y}\`));` so `.has()` never receives undefined." - running A/B trial
+  [gen 215] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // small deterministic pseudo‑random hash\n  const h")
+gen 215: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1384
+  [gen 226] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 226] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Safeguard helper: check if a point is inside are")
+gen 226: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1386
+gen 227: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1387
+gen 228: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 1388
+gen 229: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 4W-7L-13D -> not inserted | apiCalls(cum) 1389
+gen 230: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1390
+  [gen 231] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 231] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 231: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1392
+  [gen 232] child crashed in smoke test ("tick 174: wallSet.has is not a function") - retrying with error feedback
+  [gen 232] retry also crashed - proceeding with corpse (2 consecutive; source head: "// deterministic hash for pseudo‑randomness\nconst hash = (x, y, z, w) => {\n  let")
+gen 232: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1394
+  [gen 233] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 233] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Helper: set of wall positions for quick lookup\nconst makeWallSet = walls => n")
+gen 233: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 1396
+  [gen 234] child crashed in smoke test ("tick 39: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 218] LESSON REJECTED by trial (12/20 with vs 17/20 without, p=0.0776) - helped but not significantly (p=0.0776 > 0.05): "Always use `const walls = new Set(state.walls.map(w => `${w.x},${w.y}`));` and never reference `state.walls` inside helpers; pass walls as a parameter instead."
+  [gen 234] LESSON CANDIDATE (pattern seen 58x): "Never read `state.arena.w` or `.h` inside helper functions without first verifying `state.arena` is defined, e.g. `if (!state.arena) return false;` or use optional chaining." - running A/B trial
+  [gen 218] retry also crashed - proceeding with corpse (5 consecutive; source head: "function hash(a, b, c) {\n  return ((a * 73856093) ^ (b * 19349663) ^ (c * 834927")
+  [gen 218] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 218: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1439
+  [gen 235] child crashed in smoke test ("tick 1: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 235] retry also crashed - proceeding with corpse (6 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+  [gen 235] WARNING: 6 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 235: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1441
+  [gen 236] child crashed in smoke test ("tick 153: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 236] retry also crashed - proceeding with corpse (7 consecutive; source head: "function act(state, lib) {\n  // deterministic hash from tick and position\n  cons")
+  [gen 236] WARNING: 7 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 236: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 1W-12L-11D -> not inserted | apiCalls(cum) 1443
+  [gen 237] child crashed in smoke test ("tick 235: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 237] retry also crashed - proceeding with corpse (8 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dirVec =")
+  [gen 237] WARNING: 8 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 237: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-12L-12D -> not inserted | apiCalls(cum) 1445
+gen 238: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-2L-22D -> INSERTED cell[5,5] | apiCalls(cum) 1446
+  [gen 239] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [gen 239] LESSON CANDIDATE (pattern seen 10x): "Always verify `Array.isArray(state.arena.walls)` before iterating; if not an array, fall back to `Object.values(state.arena.walls)` or skip that loop entirely." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 225] LESSON REJECTED by trial (12/20 with vs 16/20 without, p=0.1504) - helped but not significantly (p=0.1504 > 0.05): "Do not treat `state.walls` as a Set; always convert it first, e.g., `const wallSet = new Set(state.walls || [])`, then call `wallSet.has(x)` on that Set."
+  [gen 225] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // Safe extraction of state fields\n  const you = st")
+gen 225: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1489
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 240: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 1490
+  [gen 241] child crashed in smoke test ("tick 206: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 241: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 1492
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 242] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 242] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Utility: direction vectors\nconst dirVec = { N:[0,-1], S:[0,1], E:[1,0], W:[-1")
+gen 242: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1494
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 243] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 243: archive 83.3% | bestElo 1099 | meanElo 981 | lib 4 | child 1W-22L-1D -> not inserted | apiCalls(cum) 1496
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 244] child crashed in smoke test ("tick 38: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 244] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---------- SAFE EXTRACTION ----------\n  const yo")
+gen 244: archive 83.3% | bestElo 1099 | meanElo 982 | lib 4 | child 0W-14L-10D -> INSERTED cell[0,1] | apiCalls(cum) 1498
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 245] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 245: archive 83.3% | bestElo 1099 | meanElo 982 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 1500
+  [gen 246] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 246] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: always move to the direction with the most open space,\n// and fire")
+gen 246: archive 83.3% | bestElo 1099 | meanElo 982 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1502
+  [gen 247] child crashed in smoke test ("tick 0: Cannot destructure property 'x' of 'end' as it is null.") - retrying with error feedback
+gen 247: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-6L-18D -> INSERTED cell[0,1] | apiCalls(cum) 1504
+  [gen 248] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+gen 248: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 1506
+  [gen 212] LESSON REJECTED by trial (15/20 with vs 16/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Check every object from `state` before use; e.g., `const walls = state.walls ?? []; const wallSet = new Set(walls.map(w=>\`\${w.x},\${w.y}\`));` so `.has()` never receives undefined."
+  [gen 212] retry also crashed - proceeding with corpse (0 consecutive; source head: "// deterministic hash derived from tick and position\nfunction hash(a, b, c) {\n  ")
+gen 212: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-18L-6D -> not inserted | apiCalls(cum) 1590
+  [gen 249] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 250] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 250] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---- helpers -----------------------------------")
+gen 250: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1592
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 249] LESSON CANDIDATE (pattern seen 48x): "Do not reference lib outside act; only call helpers inside act, passing lib as a parameter. Avoid any global lib usage." - running A/B trial
+gen 251: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1593
+  [gen 252] child crashed in smoke test ("tick 226: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 252] LESSON CANDIDATE (pattern seen 74x): "Always guard map look‑ups: before `state.has(id)` use `if (state && state.has && state.has(id)) …`; never call `.has` on potentially undefined state or map." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 234] LESSON REJECTED by trial (19/20 with vs 18/20 without, p=0.8846) - did not beat its control: "Never read `state.arena.w` or `.h` inside helper functions without first verifying `state.arena` is defined, e.g. `if (!state.arena) return false;` or use optional chaining."
+  [gen 234] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // ---------- helpers ----------\n  // deterministic")
+gen 234: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1636
+  [gen 253] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 253] LESSON CANDIDATE (pattern seen 70x): "Always destructure needed state properties first: `const {w} = state; if (w === undefined) return;` or guard any `state.xxx` access with `if (state.xxx) {…}` to avoid undefined property errors." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 239] LESSON REJECTED by trial (18/20 with vs 20/20 without, p=0.2436) - helped but not significantly (p=0.2436 > 0.05): "Always verify `Array.isArray(state.arena.walls)` before iterating; if not an array, fall back to `Object.values(state.arena.walls)` or skip that loop entirely."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 239] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash for pseudo‑random decisions\nfunction hash(a, b, c, d) {\n  ")
+gen 239: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1679
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 254] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 254] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien strategy: Mirror with a 90° twist and defensive firing\n// Uses determin")
+gen 254: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1681
+  [gen 255] child crashed in smoke test ("tick 19: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 255] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Helper: set of wall positions for quick lookup\nconst makeWallSet = walls => n")
+gen 255: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1683
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 256] child crashed in smoke test ("tick 24: wallSet.has is not a function") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 256] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // quick wall lookup\n  const wallSet = {};\n  for (l")
+gen 256: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1685
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 257] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 257] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  const my = state.you;\n  const enemy = state.enemy; ")
+  [gen 257] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 257: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1687
+  [gen 258] child crashed in smoke test ("tick 182: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 258] retry also crashed - proceeding with corpse (6 consecutive; source head: "// Alien wandering bot: walks along walls, fires only when it can hit the enemy,")
+  [gen 258] WARNING: 6 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 258: archive 83.3% | bestElo 1099 | meanElo 983 | lib 4 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1689
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 259] child crashed in smoke test ("tick 0: Cannot destructure property 'x' of 'end' as it is null.") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 259] retry also crashed - proceeding with corpse (7 consecutive; source head: "// deterministic hash for pseudo‑random decisions\nfunction hash(a, b, c, d) {\n  ")
+  [gen 259] WARNING: 7 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 259: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-12L-12D -> INSERTED cell[5,2] | apiCalls(cum) 1691
+  [gen 260] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 260] retry also crashed - proceeding with corpse (8 consecutive; source head: "// Evolutionary successor: path‑guided hunter with space‑aware evasion\nfunction ")
+  [gen 260] WARNING: 8 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 260: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-22L-2D -> not inserted | apiCalls(cum) 1693
+  [gen 261] child crashed in smoke test ("tick 235: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 261] retry also crashed - proceeding with corpse (9 consecutive; source head: "function act(state, lib) {\n  // quick helpers\n  var wallSet = {};\n  for (var i =")
+  [gen 261] WARNING: 9 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 261: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1695
+  [gen 262] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [gen 252] LESSON REJECTED by trial (19/20 with vs 18/20 without, p=0.8846) - did not beat its control: "Always guard map look‑ups: before `state.has(id)` use `if (state && state.has && state.has(id)) …`; never call `.has` on potentially undefined state or map."
+  [gen 262] retry also crashed - proceeding with corpse (10 consecutive; source head: "// deterministic hash for pseudo‑random choices\nfunction hash(a, b, c, d) {\n  re")
+  [gen 262] WARNING: 10 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 262: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1697
+  [gen 252] retry also crashed - proceeding with corpse (11 consecutive; source head: "// deterministic hash for pseudo‑random decisions\nfunction hash(a, b, c, d) {\n  ")
+  [gen 252] WARNING: 11 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 252: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1740
+gen 263: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-8L-16D -> not inserted | apiCalls(cum) 1741
+  [gen 264] child crashed in smoke test ("tick 220: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 264] LESSON CANDIDATE (pattern seen 80x): "Always validate `walls` is an array before creating `wallSet`; use `if (!Array.isArray(walls)) walls = [];` to avoid `undefined.has` errors." - running A/B trial
+  [gen 265] child crashed in smoke test ("tick 56: wallSet.has is not a function") - retrying with error feedback
+  [gen 249] LESSON REJECTED by trial (18/20 with vs 15/20 without, p=0.9543) - did not beat its control: "Do not reference lib outside act; only call helpers inside act, passing lib as a parameter. Avoid any global lib usage."
+  [gen 249] retry also crashed - proceeding with corpse (0 consecutive; source head: "// Helper to build a quick set of walls for fast lookup\nfunction buildWallSet(wa")
+gen 249: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1784
+  [gen 265] LESSON CANDIDATE (pattern seen 46x): "Always build wallSet with `new Set()` and test with `wallSet.has('x,y')`; don’t use plain object literals, or `has` will be undefined." - running A/B trial
+  [gen 266] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 266] LESSON CANDIDATE (pattern seen 55x): "Never reference `lib` outside `act`; declare it only in `function act(state, lib){…}` and avoid any global or helper code that accesses `lib`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 253] LESSON REJECTED by trial (12/20 with vs 16/20 without, p=0.1504) - helped but not significantly (p=0.1504 > 0.05): "Always destructure needed state properties first: `const {w} = state; if (w === undefined) return;` or guard any `state.xxx` access with `if (state.xxx) {…}` to avoid undefined property errors."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 253] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard for missing data\n  const arenaW = s")
+gen 253: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 1827
+  [gen 267] child crashed in smoke test ("tick 51: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 267: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 1829
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 268: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 1830
+  [gen 269] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 269] LESSON CANDIDATE (pattern seen 77x): "Always destructure `arena` before accessing `arena.w` or `arena.h`; e.g., `const { w, h } = arena;` and then use `w`/`h`—don’t reference `arena.w` after redefining `arena` locally." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 265] LESSON REJECTED by trial (13/20 with vs 18/20 without, p=0.0637) - helped but not significantly (p=0.0637 > 0.05): "Always build wallSet with `new Set()` and test with `wallSet.has('x,y')`; don’t use plain object literals, or `has` will be undefined."
+  [gen 265] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 265: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-16L-8D -> not inserted | apiCalls(cum) 1873
+  [gen 270] child crashed in smoke test ("tick 39: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+gen 270: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 1875
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 271] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 271] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const arena = state.arena;\n  const walls = state.wa")
+gen 271: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-12L-12D -> not inserted | apiCalls(cum) 1877
+  [gen 272] child crashed in smoke test ("tick 293: wallSet.has is not a function") - retrying with error feedback
+  [gen 266] LESSON REJECTED by trial (18/20 with vs 18/20 without, p=0.6975) - did not beat its control: "Never reference `lib` outside `act`; declare it only in `function act(state, lib){…}` and avoid any global or helper code that accesses `lib`."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 264] LESSON REJECTED by trial (19/20 with vs 18/20 without, p=0.8846) - did not beat its control: "Always validate `walls` is an array before creating `wallSet`; use `if (!Array.isArray(walls)) walls = [];` to avoid `undefined.has` errors."
+  [gen 272] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safe extraction of state properties\n  const you ")
+gen 272: archive 83.3% | bestElo 1099 | meanElo 984 | lib 4 | child 0W-17L-7D -> not inserted | apiCalls(cum) 1879
+  [gen 264] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // Quick lookup for walls\n  const wallSet = new Set")
+  [gen 266] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash for deterministic pseudo‑random choices\nfunction hash(a, b")
+gen 266: archive 83.3% | bestElo 1099 | meanElo 985 | lib 4 | child 0W-23L-1D -> not inserted | apiCalls(cum) 1922
+gen 264: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-19L-5D -> INSERTED cell[5,1] (weird) | extracted tool "mirrorPosition" | apiCalls(cum) 1966
+  [gen 273] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 275] child crashed in smoke test ("tick 39: wallSet.has is not a function") - retrying with error feedback
+  [gen 275] LESSON CANDIDATE (pattern seen 51x): "Never replace a Set with `{}`; always use `const wallSet = new Set(); walls.forEach(w=>wallSet.add(`${w.x},${w.y}`));` to get a proper `has()` method." - running A/B trial
+  [gen 273] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  // ---------- safety wrappers ----------\n  const sa")
+  [gen 273] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 273: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1968
+  [gen 274] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 274] LESSON CANDIDATE (pattern seen 85x): "Always guard against undefined, e.g., `if(state.enemy && lib.clearLineOfSight(...))` instead of assuming `state.enemy` is defined." - running A/B trial
+  [gen 276] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 276: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-2L-22D -> not inserted | apiCalls(cum) 1970
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 277] child crashed in smoke test ("tick 16: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 277: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-13L-11D -> not inserted | apiCalls(cum) 1972
+  [groq] HTTP 429, backing off 2s (attempt 3/4)
+  [gen 278] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 278] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const {you, enemy, walls, tick, arena} = state;\n  c")
+gen 278: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1974
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 279] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 279: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-22L-2D -> not inserted | apiCalls(cum) 1976
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 280] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 280] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: uses mirror position to chase mirrored target and randomly oscilla")
+gen 280: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-19L-5D -> not inserted | apiCalls(cum) 1978
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 281] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 281] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Utility: key for wall set\n  const wallSet = new ")
+gen 281: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-7L-17D -> not inserted | apiCalls(cum) 1980
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 282] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 282] LESSON CANDIDATE (pattern seen 60x): "Always destructure lib inside act’s signature and never access lib outside that function; don’t declare “let lib” globally or refer to it outside act." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 269] LESSON REJECTED by trial (18/20 with vs 18/20 without, p=0.6975) - did not beat its control: "Always destructure `arena` before accessing `arena.w` or `arena.h`; e.g., `const { w, h } = arena;` and then use `w`/`h`—don’t reference `arena.w` after redefining `arena` locally."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 269] LESSON CANDIDATE (pattern seen 82x): "Always verify `state.arena` exists before destructuring; e.g., `const arena = state.arena || {w:0,h:0}; const { w, h } = arena;` to avoid undefined.w errors." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 274] LESSON REJECTED by trial (19/20 with vs 18/20 without, p=0.8846) - did not beat its control: "Always guard against undefined, e.g., `if(state.enemy && lib.clearLineOfSight(...))` instead of assuming `state.enemy` is defined."
+  [gen 274] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash from integers\nfunction hash4(a,b,c,d){return ((a*73856093)")
+gen 274: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-5L-19D -> not inserted | apiCalls(cum) 2023
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 283: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-7L-17D -> not inserted | apiCalls(cum) 2024
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 284] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 284] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // guard against null enemy\n  const enemy = state.e")
+gen 284: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 2026
+  [gen 285] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 275] LESSON REJECTED by trial (15/20 with vs 16/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Never replace a Set with `{}`; always use `const wallSet = new Set(); walls.forEach(w=>wallSet.add(`${w.x},${w.y}`));` to get a proper `has()` method."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 285: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-9L-15D -> not inserted | apiCalls(cum) 2028
+  [gen 275] LESSON CANDIDATE (pattern seen 56x): "Never use `wallSet.has`; instead build a simple lookup object or `Map` for walls, e.g., `const wallMap = {}; wallMap[`${x},${y}`] = true;` and test with `wallMap[key]`." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 286: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-17L-7D -> not inserted | apiCalls(cum) 2029
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 287] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+gen 287: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-15L-9D -> not inserted | apiCalls(cum) 2031
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 288] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 288] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 288: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-5L-19D -> not inserted | apiCalls(cum) 2032
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 289: archive 83.3% | bestElo 1099 | meanElo 985 | lib 5 | child 0W-1L-23D -> not inserted | apiCalls(cum) 2033
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 290] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 290: archive 83.3% | bestElo 1099 | meanElo 986 | lib 5 | child 0W-0L-24D -> INSERTED cell[1,4] | apiCalls(cum) 2035
+  [gen 291] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+gen 291: archive 83.3% | bestElo 1099 | meanElo 986 | lib 5 | child 0W-9L-15D -> not inserted | apiCalls(cum) 2037
+  [gen 292] child crashed in smoke test ("tick 91: Cannot read properties of undefined (reading 'has')") - retrying with error feedback
+  [gen 292] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien zigzag bot with deterministic pseudo‑random pattern\nconst dirs = ['N', ")
+gen 292: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-18L-6D -> INSERTED cell[3,1] (weird) | apiCalls(cum) 2039
+  [gen 293] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 293] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Deterministic pseudo‑random hash\nconst hash3 = (a,b,c)=>((a*15485863)^(b*1677")
+gen 293: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-20L-4D -> not inserted | apiCalls(cum) 2041
+gen 294: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-3L-21D -> not inserted | apiCalls(cum) 2042
+gen 295: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-5L-19D -> not inserted | apiCalls(cum) 2043
+  [gen 296] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [gen 296] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic pseudo‑random hash\nfunction hash(a,b,c){return ((a*15485863)^(b")
+gen 296: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 2045
+  [gen 282] LESSON REJECTED by trial (19/20 with vs 19/20 without, p=0.7564) - did not beat its control: "Always destructure lib inside act’s signature and never access lib outside that function; don’t declare “let lib” globally or refer to it outside act."
+  [gen 269] LESSON REJECTED by trial (16/20 with vs 16/20 without, p=0.6526) - did not beat its control: "Always verify `state.arena` exists before destructuring; e.g., `const arena = state.arena || {w:0,h:0}; const { w, h } = arena;` to avoid undefined.w errors."
+  [gen 269] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n ")
+gen 269: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-20L-4D -> not inserted | apiCalls(cum) 2129
+gen 297: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-8L-16D -> not inserted | apiCalls(cum) 2130
+  [gen 282] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper to safely get a property\nfunction get(o, k, d) { return o && o[k] !== ")
+gen 282: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-12L-12D -> not inserted | apiCalls(cum) 2173
+  [gen 298] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 299] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [gen 298] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safe extraction with defaults\n  const you = stat")
+gen 298: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 2175
+  [gen 299] LESSON CANDIDATE (pattern seen 87x): "Always guard against missing properties: `const { walls, arena } = state; if (!arena || typeof arena.w !== 'number') throw Error('arena.w missing'); const wallSet = new Set(walls?.map(w=>\`\${w.x},\${w.y}\`) || []);`" - running A/B trial
+  [gen 300] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [gen 300] LESSON CANDIDATE (pattern seen 15x): "Never iterate a property that may be undefined; always guard: `if (Array.isArray(state.walls)) { for (const w of state.walls) … }`. This prevents “walls is not iterable” crashes." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 275] LESSON REJECTED by trial (15/20 with vs 19/20 without, p=0.0909) - helped but not significantly (p=0.0909 > 0.05): "Never use `wallSet.has`; instead build a simple lookup object or `Map` for walls, e.g., `const wallMap = {}; wallMap[`${x},${y}`] = true;` and test with `wallMap[key]`."
+  [gen 275] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 275: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-14L-10D -> not inserted | apiCalls(cum) 2259
+  [gen 299] LESSON REJECTED by trial (14/20 with vs 12/20 without, p=0.8399) - did not beat its control: "Always guard against missing properties: `const { walls, arena } = state; if (!arena || typeof arena.w !== 'number') throw Error('arena.w missing'); const wallSet = new Set(walls?.map(w=>\`\${w.x},\${w.y}\`) || []);`"
+  [gen 299] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // deterministic pseudo‑random hash from tick and p")
+gen 299: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 2302
+  [gen 300] LESSON REJECTED by trial (20/20 with vs 19/20 without, p=1.0000) - did not beat its control: "Never iterate a property that may be undefined; always guard: `if (Array.isArray(state.walls)) { for (const w of state.walls) … }`. This prevents “walls is not iterable” crashes."
+  [gen 300] retry also crashed - proceeding with corpse (4 consecutive; source head: "// deterministic hash for pseudo‑random deterministic choices\nfunction hash(...n")
+gen 300: archive 86.1% | bestElo 1099 | meanElo 981 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 2345
+
+=== evolve summary ===
+{
+  "generationsRun": 300,
+  "coverage": 0.8611111111111112,
+  "bestElo": 1099.171893443194,
+  "meanElo": 981.4715365253498,
+  "libSize": 5,
+  "lessonsLedger": [],
+  "smokeCrashesThisSession": 346,
+  "apiCallsMade": 2345,
+  "matchesRun": 7200,
+  "spend": {
+    "engine": "groq",
+    "model": "openai/gpt-oss-20b",
+    "calls": 2481,
+    "promptTokens": 6004917,
+    "completionTokens": 2387709,
+    "totalTokens": 8392626,
+    "byKind": {
+      "mutate": {
+        "calls": 2425,
+        "promptTokens": 5981511,
+        "completionTokens": 2379165
+      },
+      "extract": {
+        "calls": 5,
+        "promptTokens": 6325,
+        "completionTokens": 1853
+      },
+      "lesson": {
+        "calls": 51,
+        "promptTokens": 17081,
+        "completionTokens": 6691
+      }
+    },
+    "rates": {
+      "inPerMTok": 0.075,
+      "outPerMTok": 0.3,
+      "cachedInputDiscount": 0.5
+    },
+    "costUpperBoundUSD": 1.1667,
+    "costLowerBoundUSD": 0.9415,
+    "note": "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
+  }
+}

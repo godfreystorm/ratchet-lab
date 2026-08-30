@@ -1,0 +1,114 @@
+{
+  "list": [],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 12,
+    "lib is not defined": 25,
+    "DIRS is not defined": 1,
+    "Cannot read properties of undefined (reading 'x')": 12,
+    "Cannot read properties of undefined (reading 'length')": 1,
+    "Cannot read properties of undefined (reading '0')": 9,
+    "Cannot access 'dirVec' before initialization": 1,
+    "arena is not defined": 1,
+    "Cannot read properties of undefined (reading '17')": 1,
+    "Cannot read properties of undefined (reading '6')": 1,
+    "directions is not iterable": 1
+  },
+  "rejected": {
+    "Cannot read properties of undefined (reading 'x')": 10,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "lib is not defined": 24,
+    "Cannot read properties of undefined (reading '0')": 5
+  },
+  "trials": [
+    {
+      "gen": 110,
+      "signature": "Cannot read properties of undefined (reading 'x')",
+      "text": "Destructure every property at act’s start (e.g., `const {arena, walls, you: me, enemy} = state;`) and always guard with `if (!arena) return;` before accessing sub‑fields to avoid undefined reads.",
+      "armSize": 20,
+      "withCrashes": 0,
+      "withoutCrashes": 4,
+      "p": 0.053015,
+      "canonized": false
+    },
+    {
+      "gen": 107,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always declare all helper functions and constants outside act, and call lib.isCellFree with defined arena and walls; never destructure undefined variables.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 0,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 131,
+      "signature": "lib is not defined",
+      "text": "Never refer to lib outside act; always pass lib as an argument to helper functions or use the act parameter directly.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 11,
+      "p": 0.376186,
+      "canonized": false
+    },
+    {
+      "gen": 179,
+      "signature": "lib is not defined",
+      "text": "Always declare helper functions inside the body of `act(state, lib)` or pass `lib` explicitly to them; never use `lib` outside that scope.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 5,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 183,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Always guard before property access: `if (state.enemy && state.you.cooldown === 0) { const dir = lib.dirIfAligned(state.you.x, state.enemy.x, …); }`—never call lib functions with `state.enemy` if undefined.",
+      "armSize": 20,
+      "withCrashes": 3,
+      "withoutCrashes": 2,
+      "p": 0.829175,
+      "canonized": false
+    },
+    {
+      "gen": 200,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always validate that `state.arena` (and other nested objects) exist before destructuring; guard with defaults or throw early if null/undefined to avoid iterable errors.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 8,
+      "p": 0.250302,
+      "canonized": false
+    },
+    {
+      "gen": 241,
+      "signature": "lib is not defined",
+      "text": "Never reference lib outside act; always access it through act's parameters, avoid global lib names, and ensure no helper functions use lib unless they receive it as an argument.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 2,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 245,
+      "signature": "Cannot read properties of undefined (reading 'x')",
+      "text": "Always destructure with default values (e.g., `const { x: enX, y: enY } = state.enemy || {}`) before accessing properties, ensuring no undefined values are read.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 13,
+      "p": 0.629473,
+      "canonized": false
+    },
+    {
+      "gen": 294,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; only use it inside `act(state, lib)`—declare helpers within `act` or pass `lib` explicitly, never rely on a global `lib`.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 7,
+      "p": 0.365547,
+      "canonized": false
+    }
+  ]
+}

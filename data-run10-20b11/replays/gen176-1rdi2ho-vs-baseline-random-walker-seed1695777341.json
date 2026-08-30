@@ -1,0 +1,3420 @@
+{
+  "seed": 1695777341,
+  "mapSeed": 3225634761,
+  "mapId": 1,
+  "w": 20,
+  "h": 20,
+  "walls": [
+    {
+      "x": 7,
+      "y": 16
+    },
+    {
+      "x": 8,
+      "y": 16
+    },
+    {
+      "x": 3,
+      "y": 13
+    },
+    {
+      "x": 3,
+      "y": 14
+    },
+    {
+      "x": 13,
+      "y": 9
+    },
+    {
+      "x": 13,
+      "y": 10
+    },
+    {
+      "x": 9,
+      "y": 11
+    },
+    {
+      "x": 10,
+      "y": 11
+    },
+    {
+      "x": 9,
+      "y": 4
+    },
+    {
+      "x": 10,
+      "y": 4
+    },
+    {
+      "x": 10,
+      "y": 9
+    },
+    {
+      "x": 11,
+      "y": 9
+    },
+    {
+      "x": 12,
+      "y": 9
+    },
+    {
+      "x": 4,
+      "y": 9
+    },
+    {
+      "x": 4,
+      "y": 10
+    },
+    {
+      "x": 11,
+      "y": 16
+    },
+    {
+      "x": 12,
+      "y": 16
+    },
+    {
+      "x": 13,
+      "y": 16
+    },
+    {
+      "x": 14,
+      "y": 16
+    }
+  ],
+  "spawnA": {
+    "x": 1,
+    "y": 1
+  },
+  "spawnB": {
+    "x": 18,
+    "y": 18
+  },
+  "ticks": [
+    {
+      "tick": 0,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 1,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 18,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 2,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 18,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 3,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 4,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 5,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 16,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 6,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 16,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 7,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 15,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 8,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 9,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 10,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 11,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 12,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 15,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 13,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 15,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 14,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 16,
+        "y": 17,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 15,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 15,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 16,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 17,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 18,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 19,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 20,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 21,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 22,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 23,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 24,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 25,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 26,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 27,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 28,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 29,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 30,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 31,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 17,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 32,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 33,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 34,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 35,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 36,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 37,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 38,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 39,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 40,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 41,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 42,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 43,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 44,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 45,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 46,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 47,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 48,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 49,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 17,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 50,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 51,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 52,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 53,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 17,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 54,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 55,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 56,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 57,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 58,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 59,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 60,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 61,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 62,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 63,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 64,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 65,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 66,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 67,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 68,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 69,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 70,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 71,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 72,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 73,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 74,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 75,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 76,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 77,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 78,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 79,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 80,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 81,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 82,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 83,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 84,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 5,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 85,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 5,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 86,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 87,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 88,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 89,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 90,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 91,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 92,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 93,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 94,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 5,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 95,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 96,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 5,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 97,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 4,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 98,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 99,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 100,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 101,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 4,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 102,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 103,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 104,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 105,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 106,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": "N",
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 107,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 108,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 109,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 110,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 3,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 111,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": "N",
+        "hit": true,
+        "impact": {
+          "x": 1,
+          "y": 1
+        }
+      }
+    },
+    {
+      "tick": 112,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 113,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 114,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 115,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 17,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 116,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 18,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 117,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 118,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 19,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 119,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 19,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 120,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 19,
+        "hp": 3,
+        "move": "E",
+        "fire": "N",
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 121,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 18,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 122,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 123,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 124,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 125,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 4,
+        "y": 18,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 126,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 127,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 128,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 16,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 129,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 3,
+        "y": 17,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 130,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 2,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 131,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 17,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 132,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 16,
+        "hp": 3,
+        "move": "N",
+        "fire": "N",
+        "hit": true,
+        "impact": {
+          "x": 1,
+          "y": 1
+        }
+      }
+    },
+    {
+      "tick": 133,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 134,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 17,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 135,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 136,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 137,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 138,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 139,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 140,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 141,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 142,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 143,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 144,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 145,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 146,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 147,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 148,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 14,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 149,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 14,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 150,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 14,
+        "hp": 3,
+        "move": "W",
+        "fire": "N",
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 151,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 15,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 152,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 153,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 16,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 154,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 0,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 155,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 1,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 16,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 156,
+      "b1": {
+        "x": 1,
+        "y": 1,
+        "hp": 0,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 1,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": "N",
+        "hit": true,
+        "impact": {
+          "x": 1,
+          "y": 1
+        }
+      }
+    }
+  ],
+  "result": {
+    "winner": 2,
+    "reason": "kill",
+    "ticksElapsed": 157,
+    "finalHp": {
+      "b1": 0,
+      "b2": 3
+    },
+    "shotsFired": {
+      "b1": 0,
+      "b2": 6
+    },
+    "tilesMoved": {
+      "b1": 0,
+      "b2": 142
+    }
+  },
+  "opponentId": "baseline-random-walker",
+  "childId": "gen176-1rdi2ho"
+}

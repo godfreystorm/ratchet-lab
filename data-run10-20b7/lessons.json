@@ -1,0 +1,149 @@
+{
+  "list": [],
+  "errorCounts": {
+    "unknown runtime error": 4,
+    "walls.map is not a function": 43,
+    "Cannot read properties of undefined (reading 'map')": 10,
+    "lib is not defined": 103,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 7,
+    "Cannot read properties of undefined (reading 'x')": 3,
+    "Script execution timed out after 10ms": 1,
+    "Cannot access 'move' before initialization": 1,
+    "Cannot read properties of null (reading 'x')": 2,
+    "Cannot read properties of null (reading 'score')": 1,
+    "state is not defined": 1,
+    "Cannot read properties of undefined (reading '0')": 1,
+    "(intermediate value)(intermediate value)(intermediate value) is not iterable": 1,
+    "d2d is not a function or its return value is not iterable": 1,
+    "function is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "wallSet is not defined": 1
+  },
+  "rejected": {
+    "walls.map is not a function": 39,
+    "Cannot read properties of undefined (reading 'map')": 10,
+    "lib is not defined": 98,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 5
+  },
+  "trials": [
+    {
+      "gen": 16,
+      "signature": "walls.map is not a function",
+      "text": "Always check `state.walls` is an array before calling `map`; if it isn’t, replace it with `[]` or guard with `Array.isArray` to avoid assuming walls is always an array.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 13,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 29,
+      "signature": "Cannot read properties of undefined (reading 'map')",
+      "text": "Always guard against undefined: `const arena = state.arena || {}; if (!arena.w || !arena.h) return; const dirs = [...]; // never call .map on a potentially undefined value.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 15,
+      "p": 0.095396,
+      "canonized": false
+    },
+    {
+      "gen": 77,
+      "signature": "walls.map is not a function",
+      "text": "Always treat `walls` as an array; if it might be an object, convert it with `Object.values(walls)` before calling `map`.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 5,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 77,
+      "signature": "walls.map is not a function",
+      "text": "Always destructure `walls` from `state` as an array: `const { walls = [] } = state;` then `walls.map(...)`; never call `.map` on a possibly undefined or non‑array value.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 6,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 115,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside of `act(state,lib)`; always wrap your logic inside `function act(state, lib){ … }` and avoid any top‑level `lib` usage.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 17,
+      "p": 0.136672,
+      "canonized": false
+    },
+    {
+      "gen": 187,
+      "signature": "walls.map is not a function",
+      "text": "Always destructure `walls` as an array: `const { walls = [] } = state;` and guard with `Array.isArray(walls)` before calling `.map`, or use `walls?.map?.(...)` to avoid “not a function”.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 8,
+      "p": 0.97192,
+      "canonized": false
+    },
+    {
+      "gen": 203,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always ensure any variable used in a for‑of loop is explicitly defined as an array (e.g., const arr = [...]; if (!Array.isArray(arr)) throw… to avoid “undefined is not iterable”.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 20,
+      "p": 0.115385,
+      "canonized": false
+    },
+    {
+      "gen": 209,
+      "signature": "Cannot read properties of undefined (reading 'map')",
+      "text": "Always verify that state.walls exists and is an array before calling .map—use Array.isArray(state.walls) and default to [] to avoid undefined map errors.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 13,
+      "p": 0.749698,
+      "canonized": false
+    },
+    {
+      "gen": 215,
+      "signature": "lib is not defined",
+      "text": "Define helper functions inside `act`, or explicitly pass `lib` to them; never reference `lib` in code outside the `act` function’s body.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 215,
+      "signature": "lib is not defined",
+      "text": "Always declare helper functions inside `act(state, lib)` or pass `lib` as an argument; do not reference `lib` outside that function scope.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 12,
+      "p": 0.839867,
+      "canonized": false
+    },
+    {
+      "gen": 236,
+      "signature": "walls.map is not a function",
+      "text": "Always reference walls via lib.walls inside act; never use a global or undeclared walls variable—e.g., write const walls = lib.walls; then use walls.map, not walls.map.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 6,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 280,
+      "signature": "lib is not defined",
+      "text": "Define helper functions **inside** `act(state, lib)` or pass `lib` as an argument; never refer to `lib` outside `act`’s scope, or you’ll get “lib is not defined”.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    }
+  ]
+}

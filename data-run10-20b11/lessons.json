@@ -1,0 +1,77 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Define helper functions inside act or pass lib explicitly; never reference lib in outer scope – e.g. `function act(state, lib){ function safeMove(s,d){…lib… } }`.",
+      "born_gen": 27,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "1/20 with vs 15/20 without, p=0.0000",
+      "p": 0.000005010572307568959,
+      "retired_gen": 90
+    }
+  ],
+  "errorCounts": {
+    "lib is not defined": 348,
+    "w is not defined": 1,
+    "Cannot read properties of undefined (reading 'dx')": 3,
+    "state is not defined": 2,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "unknown runtime error": 1
+  },
+  "rejected": {
+    "lib is not defined": 316
+  },
+  "trials": [
+    {
+      "gen": 27,
+      "signature": "lib is not defined",
+      "text": "Define helper functions inside act or pass lib explicitly; never reference lib in outer scope – e.g. `function act(state, lib){ function safeMove(s,d){…lib… } }`.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 15,
+      "p": 0.000005,
+      "canonized": true
+    },
+    {
+      "gen": 88,
+      "signature": "lib is not defined",
+      "text": "Do not reference `lib` outside `function act(state, lib){ ... }`; always keep any lib usage inside the act body or pass it as a parameter, never as a global variable.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 12,
+      "p": 0.958821,
+      "canonized": false
+    },
+    {
+      "gen": 151,
+      "signature": "lib is not defined",
+      "text": "Always declare helpers without a lib parameter, or call them with lib inside act: `nextMove(state, lib)`, never reference lib directly in a helper unless it receives lib.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 210,
+      "signature": "lib is not defined",
+      "text": "Always declare helpers inside act, or pass lib to them as an argument, never reference lib outside act’s parameter scope to avoid “lib is not defined” errors.",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 20,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 275,
+      "signature": "lib is not defined",
+      "text": "Never define helpers inside act that access lib; instead pass lib as a parameter to each helper or declare helpers outside act so they have lib in scope.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 10,
+      "p": 0.999927,
+      "canonized": false
+    }
+  ]
+}

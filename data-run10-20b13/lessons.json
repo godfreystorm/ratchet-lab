@@ -1,0 +1,95 @@
+{
+  "list": [],
+  "errorCounts": {
+    "Cannot read properties of null (reading 'x')": 7,
+    "Cannot mix BigInt and other types, use explicit conversions": 1,
+    "Cannot read properties of undefined (reading 'W')": 1,
+    "lib is not defined": 211,
+    "Cannot read properties of undefined (reading 'x')": 2,
+    "Cannot read properties of undefined (reading '1')": 4,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "state is not defined": 1,
+    "unknown runtime error": 2,
+    "Cannot destructure property 'x' of 'point' as it is undefined.": 1,
+    "rand01 is not a function": 2,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 5
+  },
+  "rejected": {
+    "lib is not defined": 183,
+    "Cannot read properties of null (reading 'x')": 5,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 5
+  },
+  "trials": [
+    {
+      "gen": 69,
+      "signature": "lib is not defined",
+      "text": "Never call lib from a helper that doesn’t receive it; declare helpers inside act with parameters (state, lib) or pass lib explicitly, avoiding references to lib outside act’s scope.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 15,
+      "p": 0.954262,
+      "canonized": false
+    },
+    {
+      "gen": 112,
+      "signature": "lib is not defined",
+      "text": "Define all helper functions inside `act` and never reference `lib` outside `act`; if a helper needs `lib`, pass it as a parameter (e.g., `const helper = (lib) => …`).",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 16,
+      "p": 1,
+      "canonized": false
+    },
+    {
+      "gen": 139,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard before accessing nested properties: `if (state?.you?.x != null) { /* safe to use state.you.x */ }`—never call `.x` on potentially null/undefined objects.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 8,
+      "p": 0.97192,
+      "canonized": false
+    },
+    {
+      "gen": 165,
+      "signature": "lib is not defined",
+      "text": "Always declare helpers inside `act` or use a separate module, but never reference `lib` outside of `act(state, lib)`’s body—avoid `const foo = lib.bar(state);` at top level.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 15,
+      "p": 0.989902,
+      "canonized": false
+    },
+    {
+      "gen": 207,
+      "signature": "lib is not defined",
+      "text": "Define helper functions inside act or pass lib explicitly; never invoke lib outside act—only use lib within act’s own scope.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 16,
+      "p": 0.240058,
+      "canonized": false
+    },
+    {
+      "gen": 207,
+      "signature": "lib is not defined",
+      "text": "Always define helper functions inside act or pass lib as a parameter; never reference lib outside act’s body, as it is undefined globally.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 10,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 295,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over `undefined`/`null`; always guard with `const { a, b } = obj || {};` or `for (const x of arr || [])` to avoid “object is not iterable” errors.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 17,
+      "p": 0.136672,
+      "canonized": false
+    }
+  ]
+}

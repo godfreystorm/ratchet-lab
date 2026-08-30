@@ -1,0 +1,329 @@
+{
+  "list": [],
+  "errorCounts": {
+    "state is not defined": 36,
+    "unknown runtime error": 7,
+    "Cannot read properties of undefined (reading 'length')": 2,
+    "Script execution timed out after 10ms": 32,
+    "canMove is not a function": 1,
+    "lib is not defined": 101,
+    "Cannot read properties of null (reading 'x')": 25,
+    "wallsSet.has is not a function": 23,
+    "Cannot mix BigInt and other types, use explicit conversions": 1,
+    "Cannot read properties of null (reading 'has')": 3,
+    "number -1 is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 3,
+    "Cannot read properties of undefined (reading 'x')": 2,
+    "Cannot read properties of undefined (reading '0')": 2
+  },
+  "rejected": {
+    "lib is not defined": 93,
+    "state is not defined": 32,
+    "Script execution timed out after 10ms": 30,
+    "wallsSet.has is not a function": 20,
+    "Cannot read properties of null (reading 'x')": 21,
+    "unknown runtime error": 5
+  },
+  "trials": [
+    {
+      "gen": 31,
+      "signature": "lib is not defined",
+      "text": "Define helpers inside act and always pass lib as a parameter; avoid referencing lib in global scope, since it only exists inside act.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 14,
+      "p": 0.936307,
+      "canonized": false
+    },
+    {
+      "gen": 32,
+      "signature": "state is not defined",
+      "text": "Never reference `state` outside the `act(state, lib)` body—keep all code in `act`; declare helpers inside `act` or use `lib.state` instead of global `state`.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 15,
+      "p": 0.160133,
+      "canonized": false
+    },
+    {
+      "gen": 47,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never write a loop that could iterate forever; replace `while (true)` or unbounded `for` with a fixed‑limit `for (let i=0; i<state.turns || i<100; i++)` or check a termination condition.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 14,
+      "p": 0.863328,
+      "canonized": false
+    },
+    {
+      "gen": 58,
+      "signature": "wallsSet.has is not a function",
+      "text": "Use a `const wallsSet = new Set();` outside any helper, never redeclare or reassign it inside other functions; always reference the original Set when checking tiles.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 13,
+      "p": 0.967583,
+      "canonized": false
+    },
+    {
+      "gen": 61,
+      "signature": "lib is not defined",
+      "text": "Never declare a local variable that shadows a function parameter; avoid `const stat =` or `state` reassignments—keep `state` and `lib` as parameters untouched throughout the function.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 14,
+      "p": 0.863328,
+      "canonized": false
+    },
+    {
+      "gen": 65,
+      "signature": "state is not defined",
+      "text": "Never define a helper inside `act` that references `state` unless you pass `state` as a parameter; otherwise `state` is undefined in that helper.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 15,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 79,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always pass state as a parameter to any helper that accesses it; never reference global state inside helpers—declare function helper(state, lib) and use that state exclusively.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 12,
+      "p": 0.742762,
+      "canonized": false
+    },
+    {
+      "gen": 78,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never build a Set from all walls each act; pre‑compute or use arrays, and always bound loops with a finite counter—avoid infinite or too‑long iterations to stay under the 10 ms limit.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 14,
+      "p": 0.257238,
+      "canonized": false
+    },
+    {
+      "gen": 80,
+      "signature": "lib is not defined",
+      "text": "Define helper functions before `act`, but never reference `lib` inside them; inside `act`, only use `lib` as passed—don’t use `lib` in global scope or nested functions.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 87,
+      "signature": "unknown runtime error",
+      "text": "Never let helpers outside `act` touch `state` or `lib`; always pass needed values as parameters or define helpers inside `act`. This prevents “unknown runtime error” caused by undefined closures.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 13,
+      "p": 0.373764,
+      "canonized": false
+    },
+    {
+      "gen": 91,
+      "signature": "state is not defined",
+      "text": "Never declare or call helpers that use `state` outside of `act`; define helpers inside `act` and pass `state` explicitly, keeping all state references within `act`’s scope.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 14,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 94,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never recompute expensive structures like WALL_SET inside act; compute once in init or first call, store globally, and use a guard flag to skip repeated calculations each tick.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 7,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 104,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare helpers inside `act` or use `var lib = arguments[1];` only inside `act` before any external calls.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 12,
+      "p": 0.958821,
+      "canonized": false
+    },
+    {
+      "gen": 124,
+      "signature": "wallsSet.has is not a function",
+      "text": "Always initialize `wallsSet` with `new Set()` (not an array); never reuse a local variable named `wallsSet` as an array or object inside another function.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 15,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 133,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Avoid unbounded loops or heavy recursion in `act`; always cap iteration counts (e.g., `for (let i=0;i<max;i++)`) and use efficient data structures like `Set` to stop early.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 137,
+      "signature": "lib is not defined",
+      "text": "Always call helpers inside `act(state, lib)`; never reference `lib` outside, e.g., `function foo() { lib.do(); }` – put the helper inside `act` or pass `lib` as argument.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 5,
+      "p": 0.912002,
+      "canonized": false
+    },
+    {
+      "gen": 148,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always verify objects are not null before accessing properties—e.g., replace `const {x, y} = obj || {}` or guard with `if (obj && obj.x)` to avoid null reads.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 10,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 170,
+      "signature": "state is not defined",
+      "text": "Never access a global `state`; always use the state parameter inside act or pass it explicitly to helper functions. Do not refer to `state` outside act’s body.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 16,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 173,
+      "signature": "lib is not defined",
+      "text": "Declare all helper functions inside act; never hoist them outside so lib remains in scope.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 10,
+      "p": 0.94733,
+      "canonized": false
+    },
+    {
+      "gen": 186,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against null before property access: `if (x !== null && y !== null) { … }` or use optional chaining `x?.y`—don’t assume `state` sub‑objects exist.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 14,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 196,
+      "signature": "wallsSet.has is not a function",
+      "text": "Never declare or reuse a variable named `wallsSet` outside `act`; always create a fresh `new Set(state.walls.map(w=>`${w.x},${w.y}`))` inside `act` and never overwrite it.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 13,
+      "p": 0.629473,
+      "canonized": false
+    },
+    {
+      "gen": 200,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never iterate over all walls in every act; cache the wall set once per match and reuse it—e.g., set `state.wallsSet` once and use it in act’s body.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 9,
+      "p": 0.828466,
+      "canonized": false
+    },
+    {
+      "gen": 199,
+      "signature": "lib is not defined",
+      "text": "Never declare or reference `lib` outside `function act(state, lib)`—keep all lib usage inside act’s body; don’t use global lib variable or helper accessing lib before act.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 15,
+      "p": 0.250302,
+      "canonized": false
+    },
+    {
+      "gen": 217,
+      "signature": "Cannot read properties of null (reading 'x')",
+      "text": "Always guard against `null` enemies before accessing properties: use `if (enemy && enemy.x !== undefined && enemy.y !== undefined)` or `const {x, y} = enemy || {};` before any reads.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 7,
+      "p": 0.944515,
+      "canonized": false
+    },
+    {
+      "gen": 216,
+      "signature": "state is not defined",
+      "text": "Never declare a global `state` variable; always reference `state` only as the function parameter in `act(state, lib)` and never in any outer scope.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 12,
+      "p": 0.995819,
+      "canonized": false
+    },
+    {
+      "gen": 241,
+      "signature": "lib is not defined",
+      "text": "Always declare and use `lib` only inside act; never reference it at top-level or in helper functions—move helpers inside act or pass lib explicitly.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 5,
+      "p": 0.952077,
+      "canonized": false
+    },
+    {
+      "gen": 260,
+      "signature": "wallsSet.has is not a function",
+      "text": "Always convert wall coordinates to strings before making a Set: `const wallsSet = new Set(state.walls.map(w => w[0] + ',' + w[1]));` so `has` works on string keys.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 12,
+      "p": 0.984525,
+      "canonized": false
+    },
+    {
+      "gen": 258,
+      "signature": "state is not defined",
+      "text": "Never declare helpers that use `state` inside `act`; define them outside or pass `state` as argument, so they cannot be called before `act` runs.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 15,
+      "p": 0.882442,
+      "canonized": false
+    },
+    {
+      "gen": 241,
+      "signature": "lib is not defined",
+      "text": "Always declare lib as a parameter of act; never reference lib outside act or in helpers, or pass it explicitly to helpers: `function helper(state, lib) { … }`",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 7,
+      "p": 0.240058,
+      "canonized": false
+    },
+    {
+      "gen": 294,
+      "signature": "Script execution timed out after 10ms",
+      "text": "Never iterate over the whole arena each tick; limit loops to a bounded number of iterations, use early returns, and avoid deep recursion so that act finishes well under 10 ms.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 6,
+      "p": 0.749698,
+      "canonized": false
+    }
+  ]
+}

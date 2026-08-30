@@ -1,0 +1,106 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Always declare `const lib = {...}` inside `act(state, lib)` or write `function act(state, lib){ … }` – never reference `lib` before `act` is defined.",
+      "born_gen": 113,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "1/20 with vs 7/20 without, p=0.0218",
+      "p": 0.021798021798021632,
+      "retired_gen": 175
+    }
+  ],
+  "errorCounts": {
+    "state is not defined": 2,
+    "lib is not defined": 49,
+    "Cannot read properties of undefined (reading 'x')": 7,
+    "unknown runtime error": 3,
+    "Cannot read properties of undefined (reading 'length')": 1,
+    "xy is not defined": 1,
+    "Cannot mix BigInt and other types, use explicit conversions": 2,
+    "nextCoord is not a function": 9,
+    "Cannot read properties of undefined (reading 'some')": 7,
+    "Cannot read properties of null (reading 'x')": 2,
+    "dist is not defined": 1,
+    "dirDelta is not a function or its return value is not iterable": 1
+  },
+  "rejected": {
+    "lib is not defined": 48,
+    "nextCoord is not a function": 5,
+    "Cannot read properties of undefined (reading 'some')": 5,
+    "Cannot read properties of undefined (reading 'x')": 5
+  },
+  "trials": [
+    {
+      "gen": 50,
+      "signature": "lib is not defined",
+      "text": "Never reference lib outside act; always call lib functions only inside act or pass lib as a parameter to helper functions.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 15,
+      "p": 0.095396,
+      "canonized": false
+    },
+    {
+      "gen": 62,
+      "signature": "nextCoord is not a function",
+      "text": "Never call `nextCoord()` before it’s defined in `act`; define `function nextCoord(...)` inside `act` (or import it) before any use, ensuring it exists in scope.",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 3,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 113,
+      "signature": "lib is not defined",
+      "text": "Always declare `const lib = {...}` inside `act(state, lib)` or write `function act(state, lib){ … }` – never reference `lib` before `act` is defined.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 7,
+      "p": 0.021798,
+      "canonized": true
+    },
+    {
+      "gen": 119,
+      "signature": "Cannot read properties of undefined (reading 'some')",
+      "text": "Always guard each state property before accessing nested fields: `const walls = state.walls?.length ? state.walls : [];` and use optional chaining for sub‑objects (`state.enemy?.x`).",
+      "armSize": 20,
+      "withCrashes": 4,
+      "withoutCrashes": 3,
+      "p": 0.796258,
+      "canonized": false
+    },
+    {
+      "gen": 147,
+      "signature": "Cannot read properties of undefined (reading 'x')",
+      "text": "Always guard against undefined: `const {x, y} = you ?? {}; if (you?.x===undefined) return;` (never assume `you`, `enemy`, etc. exist without nullish checks).",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 3,
+      "p": 0.993093,
+      "canonized": false
+    },
+    {
+      "gen": 186,
+      "signature": "lib is not defined",
+      "text": "Always define helpers inside act or pass lib explicitly; never reference lib outside act’s scope—for example, const isFree=(x,y)=>lib.isFree(x,y,walls,arena) must be inside act.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 12,
+      "p": 0.102464,
+      "canonized": false
+    },
+    {
+      "gen": 294,
+      "signature": "lib is not defined",
+      "text": "Define any helper that needs lib inside act or pass lib as an argument; never declare it globally so lib stays defined.",
+      "armSize": 20,
+      "withCrashes": 1,
+      "withoutCrashes": 0,
+      "p": 1,
+      "canonized": false
+    }
+  ]
+}

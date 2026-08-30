@@ -1,28 +1,64 @@
 # ratchet-lab
 
-An evolution lab for LLM-written arena bots: mutation, inherited tool libraries,
-and a **lessons ledger** where the colony A/B-tests its own beliefs before adopting
-them - and repeals the ones that fail. Built in a week on ~$1 of free models.
-One pre-trials colony canonized a false law about its own world and died obeying it.
-Later colonies retired two of their own laws with zero human votes.
+An evolution lab for LLM-written arena bots. It was built to test one thesis, which it
+disproved, and it ended up finding two things worth more than the thesis was.
 
-**Write-ups with graphs and honest nulls: https://godfreystorm.github.io/lab/**
+**Write-ups, graphs and honest nulls: https://godfreystorm.github.io/lab/**
 
 Every run's raw receipts are in this repo: `data-*/` holds the SQLite archives,
-`lessons.json` ledgers, `metrics.jsonl`, and full match replays. Nothing is cleaned up.
+`lessons.json` ledgers, `spend.json` bills, `metrics.jsonl` and full match replays.
+41 colonies, 10,810 generations, 30,287 API calls, 356 A/B trials, about $25-31 total.
+Nothing is cleaned up.
 
-An open-endedness / evolutionary-loop experiment testing the **ratchet-of-affordances
-thesis**: intelligence in an open-ended system doesn't just come from better individual
-agents, it comes from agents contributing *reusable affordances* (tools, helper
-functions, techniques) that every subsequent generation inherits for free. Here, LLM-
-mutated JavaScript bots duel head-to-head in a small deterministic grid arena; a
-MAP-Elites archive keeps the best bot found for each distinct fighting *style* (not just
-the single best fighter) so evolution explores breadth instead of collapsing onto one
-strategy; and periodically a winning bot's logic gets distilled into a small pure
-function that's added to a shared library every future bot is handed at birth. If the
-thesis holds, later generations should win with visibly less LLM-authored cleverness
-per bot, because more of the "smarts" now lives in the inherited library instead of
-having to be reinvented inside every mutation.
+## What it was built to test, and why that failed
+
+The **ratchet-of-affordances thesis**: that intelligence in an open-ended system comes not
+just from better individual agents but from agents contributing *reusable affordances* -
+tools every later generation inherits for free - so later generations should win with
+visibly less LLM-authored cleverness per bot.
+
+**The data does not support this.** Run 2's ablation ran the loop with and without the
+shared library from a cold start, holding everything else fixed: the no-library arm came
+out *ahead* on both axes (47.2% vs 44.4% coverage, best Elo 1081 vs 1070). Run 8 explains
+why - `manhattanDistance` alone accounted for **97%** of Run 4's 2.84 million inherited
+tool calls. The library was used constantly and bought nothing, because every extracted
+tool was a three-line function the model re-derives for free. **Adoption is not
+accumulation.** The mechanic below is real and it engages; it is not a ratchet.
+
+Two further measurement findings landed on the way, and both retract earlier claims made
+in this README:
+
+- **Archive coverage measures sampling, not descent.** A control arm with no parents, no
+  library and no lineage tied the all-time coverage record (94.4%) - so the metric the
+  build plan named as the thing to watch was counting how many times the loop sampled.
+  Descent does buy something, but it shows up in *peak Elo*, never in coverage. Any claim
+  about inheritance in this repo has to be argued on best-Elo, not on the coverage curve.
+- **The lessons A/B trial was, for Runs 5-7, statistically empty.** At four children per
+  arm every canonization and repeal in those runs sits at Fisher p = 1.0. It was rebuilt
+  with 20-child arms and a real significance gate; see `src/evolve.js`.
+
+## What it actually found
+
+- **Untested belief becomes superstition** (Run 5). The colony canonized a law about
+  `state.arena.walls` - a field that does not exist - and bots died obeying it.
+- **Lessons do work, on a capable enough model** (Run 9). 14 colonies, 174 trials, 3,480
+  children per arm: crash rate 59.7% without an injected lesson vs 53.8% with. -5.89
+  points, 95% CI [3.57, 8.21], p < 0.0001, 13 of 14 colonies positive.
+- **The colony rejected almost all of them anyway, and each rejection was correct.**
+  Resolving a six-point effect inside one trial needs ~1,200 children per arm.
+  Individually-rational skepticism discards collectively-true knowledge.
+- **None of it transfers to a weaker model** (Run 10). Identical protocol on
+  `gpt-oss-20b`: -0.30 points, 95% CI [-2.53, +1.93] - an interval that *excludes* Run 9's
+  effect, with no ceiling artifact. Transmitted knowledge is worth nothing to a receiver
+  that cannot act on it.
+
+**And the fix, which is the note the series ends on:** the loss is not in rejecting, it is
+in *forgetting*. This lab deleted rejected lessons, keeping only a signature and a counter.
+Run 9's finding was recoverable only because trial records started being persisted partway
+through - a change made for bookkeeping, not for this reason. Keep every verdict with the
+context it was reached in, gate *action* rather than memory, and the pooled truth
+reassembles itself for free. For anyone building agent memory: do not validate memories
+one at a time.
 
 ## Architecture
 
@@ -202,17 +238,14 @@ listing embedded in every mutation prompt gets longer.
 
 ## What graph to look for
 
-Open `out/report.html` after a run and look at the **archive coverage** and **library
-size** charts together. The signature of the ratchet-of-affordances thesis working is:
-coverage climbing in the usual noisy MAP-Elites staircase pattern *and* library size
-climbing in discrete steps, with `times_used` on the tool table (further down the page)
-racking up after each library step - i.e. later bots are visibly leaning on inherited
-helpers rather than each mutation reinventing the same logic from scratch. If library
-size stays flat while coverage keeps climbing, the ratchet isn't engaging - all the
-progress is coming from raw LLM mutation, not accumulated affordances. The archive
-heatmap tells you the complementary story: whether evolution is actually exploring
-distinct fighting styles (spread of filled, high-Elo cells) or collapsing onto one
-corner (a cluster of filled cells with everything else empty).
+Open `out/report.html` after a run. **Read best-Elo, not coverage** - Run 8 established
+that coverage tracks how many times the loop sampled rather than anything cumulative, and
+a no-descent control ties the record on it. Library size climbing in steps with
+`times_used` racking up tells you the mechanic is engaging; Run 2's ablation says that
+engagement does not translate into capability, so treat a rising library as evidence the
+code works, not as evidence the thesis does. The archive heatmap tells the complementary
+story of whether evolution is exploring distinct fighting styles or collapsing onto one
+corner.
 
 ## Replay viewer features
 

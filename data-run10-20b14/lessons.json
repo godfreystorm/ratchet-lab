@@ -1,0 +1,482 @@
+{
+  "list": [],
+  "errorCounts": {
+    "isFree is not defined": 1,
+    "lib is not defined": 64,
+    "walls is not iterable": 15,
+    "Cannot read properties of undefined (reading 'dx')": 1,
+    "state is not defined": 4,
+    "Cannot read properties of undefined (reading 'has')": 89,
+    "unknown runtime error": 9,
+    "h is not a function": 3,
+    "wallSet.has is not a function": 59,
+    "walls.has is not a function": 1,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "corners is not defined": 1,
+    "Script execution timed out after 10ms": 1,
+    "Cannot read properties of undefined (reading 'w')": 89,
+    "Cannot read properties of null (reading 'x')": 3,
+    "Cannot destructure property 'x' of 'end' as it is null.": 4,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1
+  },
+  "rejected": {
+    "lib is not defined": 60,
+    "Cannot read properties of undefined (reading 'has')": 85,
+    "walls is not iterable": 15,
+    "wallSet.has is not a function": 56,
+    "Cannot read properties of undefined (reading 'w')": 87,
+    "unknown runtime error": 6
+  },
+  "trials": [
+    {
+      "gen": 33,
+      "signature": "lib is not defined",
+      "text": "Always pass lib explicitly to any helper function and avoid free references to lib outside act; declare helpers that accept lib or reference it through act's closure.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 10,
+      "p": 0.261554,
+      "canonized": false
+    },
+    {
+      "gen": 72,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always test that the library object exists before using it: `if (!lib || typeof lib.has !== 'function') { /* handle or fallback */ }` and never call `lib.has` on an undefined variable.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 14,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 77,
+      "signature": "walls is not iterable",
+      "text": "Always check that `state.walls` is an array before mapping; use distinct names for dimensions, e.g., `const {w:arenaW,h:arenaH}=state.arena`, then `const ws=new Set(state.walls.map(w=>\\`${w.x},${w.y}\\`))`.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 12,
+      "p": 0.263627,
+      "canonized": false
+    },
+    {
+      "gen": 75,
+      "signature": "wallSet.has is not a function",
+      "text": "Never call `.has` on an array; always create a `Set` first, e.g., `const wallSet = new Set(state.walls)` before using `wallSet.has(x)`.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 12,
+      "p": 0.958821,
+      "canonized": false
+    },
+    {
+      "gen": 82,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Never use `obj.hasOwnProperty`; instead call `Object.prototype.hasOwnProperty.call(obj, prop)` or check with `obj != null && prop in obj` to avoid undefined `has`.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 12,
+      "p": 0.626236,
+      "canonized": false
+    },
+    {
+      "gen": 95,
+      "signature": "wallSet.has is not a function",
+      "text": "Always pass a proper Set instance to `wallSet.has`; never assign a plain array to `wallSet`—use `const wallSet = new Set(walls.map(w=>w.x+','+w.y))` before checking.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 15,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 99,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always initialize maps/sets before use and guard accesses: if (!wallSet) wallSet = new Map(); then use wallSet.has(key) or check `if (wallSet && wallSet.has(key))` to avoid undefined.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 12,
+      "p": 0.742762,
+      "canonized": false
+    },
+    {
+      "gen": 113,
+      "signature": "lib is not defined",
+      "text": "Always declare helpers to accept lib as a parameter and call them with lib, e.g., `function hasLOS(state, lib){ … }` to avoid “lib is not defined.”",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 19,
+      "p": 0.75641,
+      "canonized": false
+    },
+    {
+      "gen": 95,
+      "signature": "wallSet.has is not a function",
+      "text": "Always declare `const wallSet = new Set(state.walls)` before using `wallSet.has`; never reuse `state.walls` directly—`has` is only on Set objects.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    },
+    {
+      "gen": 131,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never redeclare a destructured property (e.g., `const {w, h} = arena`) with another variable of the same name inside the same function—use a unique name or delete the duplicate.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 12,
+      "p": 0.626236,
+      "canonized": false
+    },
+    {
+      "gen": 127,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always construct a wall set inside `act` using `state.walls`; avoid accessing `walls` from a variable that may be undefined, e.g., `const walls = state.walls || [];`.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 19,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 139,
+      "signature": "wallSet.has is not a function",
+      "text": "Always store walls as a Set by calling `new Set(state.walls || [])`; then use `wallSet.has(point)` instead of `state.walls.has`, guaranteeing `has` exists.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 15,
+      "p": 0.641787,
+      "canonized": false
+    },
+    {
+      "gen": 135,
+      "signature": "lib is not defined",
+      "text": "Always declare and use lib within act; never reference lib outside act—define lib in act's parameters and avoid any global references.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 16,
+      "p": 0.240058,
+      "canonized": false
+    },
+    {
+      "gen": 149,
+      "signature": "lib is not defined",
+      "text": "Always declare `act(state, lib)` at the top, use only `state` and `lib` inside act, and place any helper functions **after** act so they cannot reference lib.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 17,
+      "p": 0.946985,
+      "canonized": false
+    },
+    {
+      "gen": 152,
+      "signature": "wallSet.has is not a function",
+      "text": "Use `new Set()` or `new Map()` for collections; never treat plain objects as Sets—e.g., `const wallSet = new Set(state.walls.map(w => `${w.x},${w.y}`));`",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 15,
+      "p": 0.954262,
+      "canonized": false
+    },
+    {
+      "gen": 154,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always extract `const walls = state.walls;` and build `const wallSet = buildWallSet(walls);` at act’s start, then use `wallSet.has(x+','+y)`—never call `buildWallSet` with `state.walls` after a mutation.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 18,
+      "p": 0.117558,
+      "canonized": false
+    },
+    {
+      "gen": 164,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always guard property access: replace `obj.has(key)` with `obj && obj.has && obj.has(key)` or `obj?.has?.(key)` to avoid “Cannot read properties of undefined”.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 17,
+      "p": 0.66929,
+      "canonized": false
+    },
+    {
+      "gen": 170,
+      "signature": "unknown runtime error",
+      "text": "Always write your logic **inside** the `act(state, lib)` body; do not reference or modify variables outside it – helpers must be called via `lib` or redeclared within `act`.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 14,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 171,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard against missing fields: use safe access (e.g., `const enemy = state.enemies?.[0] ?? null`) before any property read, and avoid assuming `state` has populated arrays.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 17,
+      "p": 0.347382,
+      "canonized": false
+    },
+    {
+      "gen": 185,
+      "signature": "wallSet.has is not a function",
+      "text": "Never name an array “wallSet” or call `.has` on it—use a true Set (new Set) or rename the array, so `wallSet.has` is a Set method, not undefined.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 13,
+      "p": 0.749698,
+      "canonized": false
+    },
+    {
+      "gen": 188,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always destructure and validate `arena` first—e.g., `const { arena } = state || {}; if (!arena) return;`—before any `arena.w` or `arena.h` accesses.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 16,
+      "p": 0.652618,
+      "canonized": false
+    },
+    {
+      "gen": 190,
+      "signature": "lib is not defined",
+      "text": "Always declare act with two parameters and use only lib within act; never reference lib globally or in nested helper functions that don’t receive lib as an argument.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 17,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 197,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always guard against undefined: `const wallSet = new Set(state.walls?.map?.(w=>\\`\\${w.x},\\${w.y}\\`)||[]);` so `wallSet.has()` never reads from an undefined set.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 15,
+      "p": 0.641787,
+      "canonized": false
+    },
+    {
+      "gen": 200,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard against undefined nested properties (e.g., use `if (state.walls?.w)` or `const walls = state.walls || {};` before accessing `.w`) to avoid “reading 'w' of undefined”.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 18,
+      "p": 0.33071,
+      "canonized": false
+    },
+    {
+      "gen": 212,
+      "signature": "lib is not defined",
+      "text": "Declare helper functions outside act, but never use lib inside them; always pass lib as argument only within act’s body, avoiding direct references to lib in global scope.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 18,
+      "p": 0.33071,
+      "canonized": false
+    },
+    {
+      "gen": 215,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always guard against undefined when using `Set.has`:  ",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 19,
+      "p": 0.170825,
+      "canonized": false
+    },
+    {
+      "gen": 218,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always use `const walls = new Set(state.walls.map(w => `${w.x},${w.y}`));` and never reference `state.walls` inside helpers; pass walls as a parameter instead.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 17,
+      "p": 0.077594,
+      "canonized": false
+    },
+    {
+      "gen": 225,
+      "signature": "wallSet.has is not a function",
+      "text": "Do not treat `state.walls` as a Set; always convert it first, e.g., `const wallSet = new Set(state.walls || [])`, then call `wallSet.has(x)` on that Set.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 16,
+      "p": 0.150422,
+      "canonized": false
+    },
+    {
+      "gen": 212,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Check every object from `state` before use; e.g., `const walls = state.walls ?? []; const wallSet = new Set(walls.map(w=>\\`\\${w.x},\\${w.y}\\`));` so `.has()` never receives undefined.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 16,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 234,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never read `state.arena.w` or `.h` inside helper functions without first verifying `state.arena` is defined, e.g. `if (!state.arena) return false;` or use optional chaining.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 239,
+      "signature": "walls is not iterable",
+      "text": "Always verify `Array.isArray(state.arena.walls)` before iterating; if not an array, fall back to `Object.values(state.arena.walls)` or skip that loop entirely.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 20,
+      "p": 0.24359,
+      "canonized": false
+    },
+    {
+      "gen": 252,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always guard map look‑ups: before `state.has(id)` use `if (state && state.has && state.has(id)) …`; never call `.has` on potentially undefined state or map.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 249,
+      "signature": "lib is not defined",
+      "text": "Do not reference lib outside act; only call helpers inside act, passing lib as a parameter. Avoid any global lib usage.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 15,
+      "p": 0.954262,
+      "canonized": false
+    },
+    {
+      "gen": 253,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always destructure needed state properties first: `const {w} = state; if (w === undefined) return;` or guard any `state.xxx` access with `if (state.xxx) {…}` to avoid undefined property errors.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 16,
+      "p": 0.150422,
+      "canonized": false
+    },
+    {
+      "gen": 265,
+      "signature": "wallSet.has is not a function",
+      "text": "Always build wallSet with `new Set()` and test with `wallSet.has('x,y')`; don’t use plain object literals, or `has` will be undefined.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 18,
+      "p": 0.063693,
+      "canonized": false
+    },
+    {
+      "gen": 266,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare it only in `function act(state, lib){…}` and avoid any global or helper code that accesses `lib`.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 264,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always validate `walls` is an array before creating `wallSet`; use `if (!Array.isArray(walls)) walls = [];` to avoid `undefined.has` errors.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 269,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always destructure `arena` before accessing `arena.w` or `arena.h`; e.g., `const { w, h } = arena;` and then use `w`/`h`—don’t reference `arena.w` after redefining `arena` locally.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 18,
+      "p": 0.697505,
+      "canonized": false
+    },
+    {
+      "gen": 274,
+      "signature": "Cannot read properties of undefined (reading 'has')",
+      "text": "Always guard against undefined, e.g., `if(state.enemy && lib.clearLineOfSight(...))` instead of assuming `state.enemy` is defined.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 275,
+      "signature": "wallSet.has is not a function",
+      "text": "Never replace a Set with `{}`; always use `const wallSet = new Set(); walls.forEach(w=>wallSet.add(`${w.x},${w.y}`));` to get a proper `has()` method.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 16,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 282,
+      "signature": "lib is not defined",
+      "text": "Always destructure lib inside act’s signature and never access lib outside that function; don’t declare “let lib” globally or refer to it outside act.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 19,
+      "p": 0.75641,
+      "canonized": false
+    },
+    {
+      "gen": 269,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always verify `state.arena` exists before destructuring; e.g., `const arena = state.arena || {w:0,h:0}; const { w, h } = arena;` to avoid undefined.w errors.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 16,
+      "p": 0.652618,
+      "canonized": false
+    },
+    {
+      "gen": 275,
+      "signature": "wallSet.has is not a function",
+      "text": "Never use `wallSet.has`; instead build a simple lookup object or `Map` for walls, e.g., `const wallMap = {}; wallMap[`${x},${y}`] = true;` and test with `wallMap[key]`.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 19,
+      "p": 0.090882,
+      "canonized": false
+    },
+    {
+      "gen": 299,
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Always guard against missing properties: `const { walls, arena } = state; if (!arena || typeof arena.w !== 'number') throw Error('arena.w missing'); const wallSet = new Set(walls?.map(w=>\\`\\${w.x},\\${w.y}\\`) || []);`",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 12,
+      "p": 0.839867,
+      "canonized": false
+    },
+    {
+      "gen": 300,
+      "signature": "walls is not iterable",
+      "text": "Never iterate a property that may be undefined; always guard: `if (Array.isArray(state.walls)) { for (const w of state.walls) … }`. This prevents “walls is not iterable” crashes.",
+      "armSize": 20,
+      "withCrashes": 20,
+      "withoutCrashes": 19,
+      "p": 1,
+      "canonized": false
+    }
+  ]
+}

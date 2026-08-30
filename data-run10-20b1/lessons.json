@@ -1,0 +1,148 @@
+{
+  "list": [],
+  "errorCounts": {
+    "isFree is not a function": 7,
+    "lib is not defined": 139,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 30,
+    "Cannot read properties of undefined (reading 'w')": 2,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "delta is not a function or its return value is not iterable": 15,
+    "Cannot read properties of undefined (reading '0')": 1,
+    "{(intermediate value)}.slice is not a function": 1,
+    "dirs is not defined": 1,
+    "delta is not a function": 1,
+    "Cannot read properties of null (reading 'x')": 3,
+    "findDirectionToward is not defined": 33,
+    "unknown runtime error": 1,
+    "coridor is not defined": 1
+  },
+  "rejected": {
+    "isFree is not a function": 5,
+    "lib is not defined": 137,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 25,
+    "delta is not a function or its return value is not iterable": 7,
+    "findDirectionToward is not defined": 27
+  },
+  "trials": [
+    {
+      "gen": 39,
+      "signature": "isFree is not a function",
+      "text": "Never declare helper functions like `isFree` inside `act` and then reference them outside of `act`; always define such helpers at top level or within the same function block.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 18,
+      "p": 0.884615,
+      "canonized": false
+    },
+    {
+      "gen": 29,
+      "signature": "lib is not defined",
+      "text": "Always declare `function act(state, lib)` and use `lib` only inside that function; never reference `lib` outside its scope or before the function is defined.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 19,
+      "p": 0.090882,
+      "canonized": false
+    },
+    {
+      "gen": 42,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or spread a value that may be null or undefined; always default to an empty array or guard with a null check before iterating.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 18,
+      "p": 0.203742,
+      "canonized": false
+    },
+    {
+      "gen": 66,
+      "signature": "lib is not defined",
+      "text": "Always refer to lib only inside act; declare helper functions outside act and pass lib explicitly as a parameter, never use lib globally.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 17,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 64,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never iterate over possibly undefined values; always ensure the iterable exists, e.g., `const walls = state.walls ?? [];` then use `for (const w of walls)`.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 18,
+      "p": 0.063693,
+      "canonized": false
+    },
+    {
+      "gen": 102,
+      "signature": "lib is not defined",
+      "text": "Never define a helper outside `act`; if it must use `lib`, pass `lib` as a parameter or create it inside `act`; otherwise `lib` will be undefined.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 8,
+      "p": 0.897536,
+      "canonized": false
+    },
+    {
+      "gen": 144,
+      "signature": "delta is not a function or its return value is not iterable",
+      "text": "Never call `lib.delta` without passing `state`; always do `const delta = lib.delta(state);` and then destructure `const [dx, dy] = delta;` before using.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 15,
+      "p": 0.954262,
+      "canonized": false
+    },
+    {
+      "gen": 146,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always convert potentially null values to arrays before iterating: e.g., `const enemies = Array.isArray(state.enemy) ? state.enemy : [state.enemy].filter(Boolean);` and use `for (const e of enemies)` safely.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 17,
+      "p": 0.946985,
+      "canonized": false
+    },
+    {
+      "gen": 211,
+      "signature": "lib is not defined",
+      "text": "Always declare helper functions inside `act(state, lib)` or pass `lib` explicitly; never refer to `lib` from outer scope—use `lib` only within `act`’s body.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 16,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 232,
+      "signature": "findDirectionToward is not defined",
+      "text": "Always call helper functions through the `lib` object (e.g., `lib.findDirectionToward`) or declare them inside the same source; never reference them directly.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 14,
+      "p": 0.100144,
+      "canonized": false
+    },
+    {
+      "gen": 232,
+      "signature": "findDirectionToward is not defined",
+      "text": "Always declare helper functions inside act or pass them via lib; never call undefined globals like findDirectionToward—include its definition or import it before use.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 9,
+      "p": 0.988761,
+      "canonized": false
+    },
+    {
+      "gen": 284,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; only use it inside `act(state, lib)` or pass `lib` into any helper called by `act`. Define helpers after act or pass `lib` explicitly.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 8,
+      "p": 0.250302,
+      "canonized": false
+    }
+  ]
+}

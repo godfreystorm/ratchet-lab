@@ -1,0 +1,684 @@
+{
+  "seed": 1230682402,
+  "mapSeed": 3208857142,
+  "mapId": 0,
+  "w": 20,
+  "h": 20,
+  "walls": [
+    {
+      "x": 13,
+      "y": 6
+    },
+    {
+      "x": 14,
+      "y": 6
+    },
+    {
+      "x": 15,
+      "y": 6
+    },
+    {
+      "x": 4,
+      "y": 16
+    },
+    {
+      "x": 4,
+      "y": 17
+    },
+    {
+      "x": 4,
+      "y": 18
+    },
+    {
+      "x": 12,
+      "y": 15
+    },
+    {
+      "x": 12,
+      "y": 16
+    },
+    {
+      "x": 12,
+      "y": 3
+    },
+    {
+      "x": 12,
+      "y": 4
+    },
+    {
+      "x": 12,
+      "y": 5
+    },
+    {
+      "x": 7,
+      "y": 15
+    },
+    {
+      "x": 8,
+      "y": 15
+    },
+    {
+      "x": 16,
+      "y": 6
+    },
+    {
+      "x": 17,
+      "y": 6
+    },
+    {
+      "x": 18,
+      "y": 6
+    }
+  ],
+  "spawnA": {
+    "x": 1,
+    "y": 1
+  },
+  "spawnB": {
+    "x": 18,
+    "y": 18
+  },
+  "ticks": [
+    {
+      "tick": 0,
+      "b1": {
+        "x": 1,
+        "y": 2,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 18,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 1,
+      "b1": {
+        "x": 1,
+        "y": 3,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 17,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 2,
+      "b1": {
+        "x": 1,
+        "y": 4,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 17,
+        "y": 16,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 3,
+      "b1": {
+        "x": 1,
+        "y": 5,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 16,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 4,
+      "b1": {
+        "x": 1,
+        "y": 6,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 15,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 5,
+      "b1": {
+        "x": 1,
+        "y": 7,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 16,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 6,
+      "b1": {
+        "x": 1,
+        "y": 8,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 15,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 7,
+      "b1": {
+        "x": 1,
+        "y": 9,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 14,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 8,
+      "b1": {
+        "x": 1,
+        "y": 10,
+        "hp": 3,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 14,
+        "y": 13,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 9,
+      "b1": {
+        "x": 2,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 13,
+        "y": 13,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 10,
+      "b1": {
+        "x": 3,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 12,
+        "y": 13,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 11,
+      "b1": {
+        "x": 4,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 13,
+        "hp": 3,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 12,
+      "b1": {
+        "x": 5,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 12,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 13,
+      "b1": {
+        "x": 6,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 11,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 14,
+      "b1": {
+        "x": 7,
+        "y": 10,
+        "hp": 3,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 10,
+        "hp": 3,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 15,
+      "b1": {
+        "x": 7,
+        "y": 10,
+        "hp": 2,
+        "move": "stay",
+        "fire": "E",
+        "hit": true,
+        "impact": {
+          "x": 10,
+          "y": 10
+        }
+      },
+      "b2": {
+        "x": 10,
+        "y": 10,
+        "hp": 2,
+        "move": "W",
+        "fire": "W",
+        "hit": true,
+        "impact": {
+          "x": 7,
+          "y": 10
+        }
+      }
+    },
+    {
+      "tick": 16,
+      "b1": {
+        "x": 7,
+        "y": 11,
+        "hp": 2,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 10,
+        "hp": 2,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 17,
+      "b1": {
+        "x": 7,
+        "y": 10,
+        "hp": 2,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 11,
+        "hp": 2,
+        "move": "S",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 18,
+      "b1": {
+        "x": 8,
+        "y": 10,
+        "hp": 2,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 10,
+        "y": 11,
+        "hp": 2,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 19,
+      "b1": {
+        "x": 8,
+        "y": 10,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 11,
+        "hp": 2,
+        "move": "E",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 20,
+      "b1": {
+        "x": 8,
+        "y": 10,
+        "hp": 2,
+        "move": "stay",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 11,
+        "y": 10,
+        "hp": 2,
+        "move": "N",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 21,
+      "b1": {
+        "x": 8,
+        "y": 10,
+        "hp": 1,
+        "move": "stay",
+        "fire": "E",
+        "hit": true,
+        "impact": {
+          "x": 10,
+          "y": 10
+        }
+      },
+      "b2": {
+        "x": 10,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": "W",
+        "hit": true,
+        "impact": {
+          "x": 8,
+          "y": 10
+        }
+      }
+    },
+    {
+      "tick": 22,
+      "b1": {
+        "x": 7,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 9,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 23,
+      "b1": {
+        "x": 6,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 8,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 24,
+      "b1": {
+        "x": 5,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 7,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 25,
+      "b1": {
+        "x": 4,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 6,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      }
+    },
+    {
+      "tick": 26,
+      "b1": {
+        "x": 3,
+        "y": 10,
+        "hp": 0,
+        "move": "W",
+        "fire": null,
+        "hit": false,
+        "impact": null
+      },
+      "b2": {
+        "x": 5,
+        "y": 10,
+        "hp": 1,
+        "move": "W",
+        "fire": "W",
+        "hit": true,
+        "impact": {
+          "x": 3,
+          "y": 10
+        }
+      }
+    }
+  ],
+  "result": {
+    "winner": 2,
+    "reason": "kill",
+    "ticksElapsed": 27,
+    "finalHp": {
+      "b1": 0,
+      "b2": 1
+    },
+    "shotsFired": {
+      "b1": 2,
+      "b2": 3
+    },
+    "tilesMoved": {
+      "b1": 23,
+      "b2": 27
+    }
+  },
+  "opponentId": "baseline-rusher",
+  "childId": "gen196-wfk5fk"
+}

@@ -1,0 +1,943 @@
+ratchet-lab evolve: generations 1-300 (engine=groq), concurrency=4, maps=3, runDir=/Users/godfrey/Documents/ratchet-lab/data-run10-20b12
+  [gen 2] child crashed in smoke test ("tick 189: d is not defined") - retrying with error feedback
+  [gen 4] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 1: archive 16.7% | bestElo 1021 | meanElo 1003 | lib 0 | child 2W-0L-22D -> INSERTED cell[1,4] | apiCalls(cum) 1
+gen 2: archive 22.2% | bestElo 1021 | meanElo 995 | lib 0 | child 0W-3L-21D -> INSERTED cell[4,3] (weird) | apiCalls(cum) 3
+gen 4: archive 22.2% | bestElo 1021 | meanElo 995 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 5
+gen 5: archive 22.2% | bestElo 1021 | meanElo 995 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 6
+gen 3: archive 22.2% | bestElo 1021 | meanElo 995 | lib 1 | child 0W-4L-20D -> INSERTED cell[0,4] | extracted tool "manhattanDistance" | apiCalls(cum) 8
+gen 7: archive 25.0% | bestElo 1021 | meanElo 993 | lib 1 | child 0W-2L-22D -> INSERTED cell[0,3] | apiCalls(cum) 9
+gen 9: archive 25.0% | bestElo 1021 | meanElo 993 | lib 1 | child 0W-0L-24D -> not inserted | apiCalls(cum) 10
+gen 6: archive 27.8% | bestElo 1021 | meanElo 993 | lib 1 | child 0W-0L-24D -> INSERTED cell[1,0] | apiCalls(cum) 11
+gen 8: archive 27.8% | bestElo 1027 | meanElo 994 | lib 1 | child 3W-0L-21D -> INSERTED cell[1,4] | apiCalls(cum) 12
+gen 11: archive 27.8% | bestElo 1027 | meanElo 994 | lib 1 | child 0W-15L-9D -> not inserted | apiCalls(cum) 13
+gen 10: archive 30.6% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-0L-24D -> INSERTED cell[1,3] | extracted tool "isValidMove" | apiCalls(cum) 15
+gen 13: archive 30.6% | bestElo 1027 | meanElo 995 | lib 2 | child 1W-1L-22D -> INSERTED cell[0,0] | apiCalls(cum) 16
+gen 12: archive 30.6% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-2L-22D -> not inserted | apiCalls(cum) 17
+  [gen 14] child crashed in smoke test ("tick 19: lib is not defined") - retrying with error feedback
+gen 15: archive 30.6% | bestElo 1027 | meanElo 996 | lib 2 | child 0W-0L-24D -> INSERTED cell[1,0] | apiCalls(cum) 18
+gen 16: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-1L-23D -> INSERTED cell[1,1] | apiCalls(cum) 19
+gen 18: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-4L-20D -> not inserted | apiCalls(cum) 20
+  [gen 17] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 14] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: check if a cell is occupied by a wall\nfunction isWall(x, y, walls) {\n")
+gen 14: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-24L-0D -> not inserted | apiCalls(cum) 22
+gen 19: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 23
+gen 17: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 25
+gen 20: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-2L-22D -> not inserted | apiCalls(cum) 26
+gen 21: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 27
+gen 22: archive 33.3% | bestElo 1027 | meanElo 995 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 28
+gen 25: archive 36.1% | bestElo 1027 | meanElo 992 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 29
+  [gen 24] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 23: archive 36.1% | bestElo 1027 | meanElo 992 | lib 3 | child 0W-4L-20D -> INSERTED cell[0,2] | extracted tool "getBestDirection" | apiCalls(cum) 31
+gen 26: archive 36.1% | bestElo 1027 | meanElo 995 | lib 3 | child 0W-0L-24D -> INSERTED cell[0,4] | apiCalls(cum) 32
+  [gen 28] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 24: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 4W-0L-20D -> INSERTED cell[1,4] | apiCalls(cum) 34
+gen 27: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 1W-3L-20D -> not inserted | apiCalls(cum) 35
+  [gen 28] LESSON CANDIDATE (pattern seen 5x): "Never declare helpers inside `act`; write helper functions **outside** the act body and call them with `lib` passed in, not accessed globally." - running A/B trial
+  [gen 30] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 31] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 29] child crashed in smoke test ("tick 0: Assignment to constant variable.") - retrying with error feedback
+  [gen 30] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safe guard for lib\n  if (!lib) lib = {};\n\n  var ")
+gen 30: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 37
+  [gen 31] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Helper: deterministic pseudo-random from tick\n  ")
+gen 31: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 39
+gen 29: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 0W-9L-15D -> not inserted | apiCalls(cum) 41
+gen 32: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 0W-1L-23D -> not inserted | apiCalls(cum) 42
+  [gen 33] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 34: archive 36.1% | bestElo 1034 | meanElo 996 | lib 3 | child 0W-0L-24D -> INSERTED cell[0,5] (weird) | apiCalls(cum) 43
+  [gen 35] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 36] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 33: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 4W-1L-19D -> INSERTED cell[1,0] | apiCalls(cum) 45
+  [gen 35] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: aggressive but cautious, uses lib tools, deterministic, safe\nfunctio")
+gen 35: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 47
+  [gen 36] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Helper: hash based pseudo-random deterministic value from state\nfunction hash")
+gen 36: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 49
+  [gen 37] child crashed in smoke test ("tick 9: lib is not defined") - retrying with error feedback
+  [gen 39] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 38] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 37] retry also crashed - proceeding with corpse (3 consecutive; source head: "// A compact, deterministic bot that alternates between hunting and wandering.\n/")
+gen 37: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 51
+  [gen 39] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Guard against undefined state\n  if (!state) retu")
+gen 39: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 53
+  [gen 38] retry also crashed - proceeding with corpse (5 consecutive; source head: "// Helper: deterministic hash\nfunction hash(n) {\n  n = (n ^ 61) ^ (n >>> 16);\n  ")
+  [gen 38] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 38: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 55
+  [gen 40] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 41] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 42: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-0L-24D -> not inserted | apiCalls(cum) 56
+  [gen 41] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: safe property access\n  const enemy = sta")
+gen 41: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 58
+  [gen 40] retry also crashed - proceeding with corpse (2 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1], E:[1,0], S:[0,1], W:[")
+gen 40: archive 36.1% | bestElo 1034 | meanElo 997 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 60
+  [gen 43] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 44: archive 36.1% | bestElo 1034 | meanElo 998 | lib 3 | child 2W-1L-21D -> INSERTED cell[2,4] | apiCalls(cum) 61
+  [gen 43] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Derived bot: spiral pursuit with safe distance and wall‑aware pathing\nconst D")
+gen 43: archive 38.9% | bestElo 1035 | meanElo 1000 | lib 3 | child 0W-24L-0D -> not inserted | apiCalls(cum) 63
+gen 45: archive 38.9% | bestElo 1035 | meanElo 1000 | lib 4 | child 4W-0L-20D -> INSERTED cell[5,4] | extracted tool "isLineClear" | apiCalls(cum) 65
+  [gen 46] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 47] child crashed in smoke test ("tick 188: lib is not defined") - retrying with error feedback
+  [gen 46] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safety checks\n  if (!state) return { move: 'stay")
+gen 46: archive 38.9% | bestElo 1035 | meanElo 1000 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 67
+  [gen 47] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Utility: wall lookup\n  var wallSet = {};\n  for (")
+gen 47: archive 41.7% | bestElo 1035 | meanElo 1000 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 69
+gen 48: archive 41.7% | bestElo 1042 | meanElo 1003 | lib 5 | child 0W-0L-24D -> INSERTED cell[2,1] | extracted tool "wallDistance" | apiCalls(cum) 71
+gen 49: archive 41.7% | bestElo 1042 | meanElo 1003 | lib 6 | child 4W-0L-20D -> INSERTED cell[0,4] (weird) | extracted tool "goalPointOnCircle" | apiCalls(cum) 73
+  [gen 50] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 51] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 52] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 51] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien deterministic bot with zigzag escape and opportunistic shooting\n\n// Sma")
+gen 51: archive 41.7% | bestElo 1042 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 75
+  [gen 50] retry also crashed - proceeding with corpse (2 consecutive; source head: "// New bot: “LineGuard” – aggressively positions to block the enemy’s line of fi")
+gen 50: archive 41.7% | bestElo 1042 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 77
+  [gen 52] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Deterministic hash for direction choice\nfunction hash32(tick, x, y) {\n  const")
+gen 52: archive 41.7% | bestElo 1042 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 79
+gen 54: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 6 | child 0W-0L-24D -> INSERTED cell[3,4] (weird) | apiCalls(cum) 80
+  [gen 53] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 55] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 56] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 53: archive 44.4% | bestElo 1042 | meanElo 1004 | lib 6 | child 4W-1L-19D -> INSERTED cell[1,3] (weird) | apiCalls(cum) 82
+  [gen 55] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash from tick and coordinates\nfunction hash(tick, x, y")
+gen 55: archive 44.4% | bestElo 1042 | meanElo 1004 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 84
+  [gen 56] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Utility: deterministic hash for tie‑breaking\n  f")
+gen 56: archive 44.4% | bestElo 1042 | meanElo 1004 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 86
+gen 57: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 6 | child 0W-0L-24D -> INSERTED cell[4,5] | apiCalls(cum) 87
+gen 58: archive 50.0% | bestElo 1042 | meanElo 1005 | lib 6 | child 0W-0L-24D -> INSERTED cell[1,5] | apiCalls(cum) 88
+  [gen 59] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 59: archive 50.0% | bestElo 1042 | meanElo 1005 | lib 6 | child 0W-7L-17D -> not inserted | apiCalls(cum) 90
+  [gen 60] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 61: archive 50.0% | bestElo 1042 | meanElo 1005 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 91
+  [gen 62] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 60: archive 50.0% | bestElo 1042 | meanElo 1005 | lib 6 | child 0W-0L-24D -> INSERTED cell[0,5] | apiCalls(cum) 93
+  [gen 63] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 62: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 4W-0L-20D -> INSERTED cell[3,4] | apiCalls(cum) 95
+  [gen 63] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bold hybrid bot: wall‑buffered circle chase with opportunistic shooting\nconst")
+gen 63: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 97
+gen 64: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-4L-20D -> not inserted | apiCalls(cum) 98
+  [gen 65] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 66] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 65] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: oscillates between two preset waypoints, fires only when aligned a")
+gen 65: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 100
+gen 67: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 101
+  [gen 66] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash for selection\nfunction hash(tick, x, y) {\n  let h ")
+gen 66: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 103
+  [gen 68] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 70] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 68] retry also crashed - proceeding with corpse (2 consecutive; source head: "// New bot: Circle‑Shielder\n// Strategy: maintain a 3‑cell “shell” around the en")
+gen 68: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-3L-21D -> not inserted | apiCalls(cum) 105
+  [gen 69] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 70] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 70: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 107
+  [gen 71] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 69: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-3L-21D -> not inserted | apiCalls(cum) 109
+gen 72: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 110
+  [gen 71] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state) return { move: 'stay'")
+gen 71: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 112
+  [gen 73] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 75] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 74] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 75] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien bot: zig‑zag wandering, always keeps a wall on its right, fires only wh")
+gen 75: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-16L-8D -> not inserted | apiCalls(cum) 114
+gen 73: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-1L-23D -> not inserted | apiCalls(cum) 116
+gen 74: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 0W-3L-21D -> not inserted | apiCalls(cum) 118
+gen 76: archive 50.0% | bestElo 1042 | meanElo 1006 | lib 6 | child 4W-0L-20D -> not inserted | apiCalls(cum) 119
+  [gen 78] child crashed in smoke test ("tick 0: Assignment to constant variable.") - retrying with error feedback
+gen 77: archive 50.0% | bestElo 1042 | meanElo 1008 | lib 6 | child 4W-0L-20D -> INSERTED cell[0,0] (weird) | apiCalls(cum) 120
+  [gen 79] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 78] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const you = state.you;\n  const enemy = state.enemy ")
+gen 78: archive 50.0% | bestElo 1042 | meanElo 1008 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 122
+gen 80: archive 50.0% | bestElo 1042 | meanElo 1008 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 123
+  [gen 79] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: combines shrinking‑square wandering with opportunistic\n//")
+gen 79: archive 52.8% | bestElo 1042 | meanElo 999 | lib 6 | child 0W-20L-4D -> INSERTED cell[0,1] | apiCalls(cum) 125
+  [gen 81] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 83: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 8W-0L-16D -> INSERTED cell[0,0] (weird) | apiCalls(cum) 126
+  [gen 82] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 28] LESSON REJECTED by trial (18/20 with vs 17/20 without, p=0.8292) - did not beat its control: "Never declare helpers inside `act`; write helper functions **outside** the act body and call them with `lib` passed in, not accessed globally."
+  [gen 28] retry also crashed - proceeding with corpse (0 consecutive; source head: "// Bot that alternates between tactical pursuit and defensive retreat,\n// using ")
+gen 28: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-9L-15D -> not inserted | apiCalls(cum) 169
+  [gen 81] LESSON CANDIDATE (pattern seen 65x): "Always declare and use `lib` only inside the `act(state, lib)` function—do not reference `lib` in any helper or outside act, and pass it explicitly when calling helpers." - running A/B trial
+  [gen 82] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Hybrid evasive wall‑following bot with cooldown‑aware shooting\nfunction act(s")
+gen 82: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 171
+  [gen 84] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 85: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 172
+  [gen 86] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 87] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 84] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper constants\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = {N:[0,-1],E:[")
+gen 84: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 174
+  [gen 86] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien evasive zig‑zag bot with wall‑hiding bursts\n\nconst DIRS = ['N','E','S',")
+gen 86: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 176
+  [gen 87] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Helper: deterministic hash based on tick and position\nfunction hash(tick, x, ")
+gen 87: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 178
+  [gen 88] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 89] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 90] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 88: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-1L-23D -> not inserted | apiCalls(cum) 180
+  [gen 89] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 89: archive 52.8% | bestElo 1076 | meanElo 1001 | lib 6 | child 0W-7L-17D -> not inserted | apiCalls(cum) 182
+gen 91: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 4W-0L-20D -> INSERTED cell[4,4] | apiCalls(cum) 183
+gen 90: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-0L-24D -> INSERTED cell[1,5] | apiCalls(cum) 186
+gen 92: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-1L-23D -> not inserted | apiCalls(cum) 187
+  [gen 94] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 93] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 95] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 94] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: combines circular patrol with opportunistic fire\n// and d")
+gen 94: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 189
+  [gen 93] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const arena = state.arena;\n")
+gen 93: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 191
+  [gen 96] child crashed in smoke test ("tick 14: lib is not defined") - retrying with error feedback
+  [gen 97] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 95] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash based on tick, x, y\nfunction hash(tick, x, y) {\n  let h = ")
+gen 95: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 193
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 96] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 96: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 195
+gen 97: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-0L-24D -> INSERTED cell[0,5] | apiCalls(cum) 197
+  [gen 98] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 99] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'w')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 100] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 98] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bot that patrols in a dynamic circle around the arena center,\n// but switches")
+gen 98: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-12L-12D -> not inserted | apiCalls(cum) 199
+  [gen 100] retry also crashed - proceeding with corpse (2 consecutive; source head: "// New bot: \"Wall‑Guard Hunter\"\n//  - If enemy visible: move toward enemy using ")
+gen 100: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 201
+  [gen 99] retry also crashed - proceeding with corpse (3 consecutive; source head: "// deterministic hash for tie breaking\nfunction hash(a,b,c){let h=a;h=((h<<5)-h)")
+gen 99: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 203
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 101] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 101] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const me = state.you || {};\n  const enemy = state.e")
+gen 101: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-4L-20D -> INSERTED cell[0,2] | apiCalls(cum) 205
+  [gen 102] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+gen 104: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 206
+  [gen 102] retry also crashed - proceeding with corpse (1 consecutive; source head: "// deterministic hash based on tick and position\nfunction hash(tick, x, y) {\n  l")
+gen 102: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 208
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 105] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 103] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 106] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 105] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // safety: if lib missing, fallback to minimal stra")
+gen 105: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 210
+gen 103: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 212
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 106] retry also crashed - proceeding with corpse (1 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = {N:[0,-1],E:[1,0],S:[0,1],W:[-1,0")
+gen 106: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 214
+gen 107: archive 55.6% | bestElo 1076 | meanElo 1003 | lib 6 | child 0W-2L-22D -> not inserted | apiCalls(cum) 215
+gen 108: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 216
+gen 109: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 4W-2L-18D -> INSERTED cell[1,2] | extracted tool "deterministicDir" | apiCalls(cum) 218
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 110] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 111: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 219
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 110] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash from tick and position\nfunction hash(tick, x, y) {")
+gen 110: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-20L-4D -> not inserted | apiCalls(cum) 221
+gen 112: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-5L-19D -> not inserted | apiCalls(cum) 222
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 114] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 115: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 223
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 113] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 116: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 4W-0L-20D -> INSERTED cell[0,4] | apiCalls(cum) 224
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 114] retry also crashed - proceeding with corpse (1 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = {N:[0,-1],E:[1,0],S:[0,1],W:[-1,0")
+gen 114: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 226
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 117] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 118: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-0L-24D -> INSERTED cell[4,5] | apiCalls(cum) 227
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 117] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Minimal deterministic hash for tie breaking\nfunction hash(t, x, y) {\n  return")
+gen 117: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 229
+  [gen 113] retry also crashed - proceeding with corpse (2 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = {N:[0,-1],E:[1,0],S:[0,1],W:[-1,0")
+gen 113: archive 55.6% | bestElo 1076 | meanElo 1005 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 231
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 120: archive 55.6% | bestElo 1076 | meanElo 1006 | lib 7 | child 4W-0L-20D -> INSERTED cell[3,4] | apiCalls(cum) 232
+gen 119: archive 55.6% | bestElo 1076 | meanElo 1006 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 233
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 123] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 122: archive 55.6% | bestElo 1076 | meanElo 1007 | lib 7 | child 1W-0L-23D -> INSERTED cell[4,5] | apiCalls(cum) 234
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 121: archive 55.6% | bestElo 1076 | meanElo 1007 | lib 8 | child 0W-0L-24D -> INSERTED cell[0,5] | extracted tool "isSafeMove" | apiCalls(cum) 236
+gen 124: archive 55.6% | bestElo 1076 | meanElo 1007 | lib 8 | child 4W-3L-17D -> not inserted | apiCalls(cum) 237
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 126] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 125] child crashed in smoke test ("tick 40: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 126: archive 58.3% | bestElo 1076 | meanElo 1007 | lib 8 | child 0W-0L-24D -> INSERTED cell[5,3] (weird) | apiCalls(cum) 239
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 125] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 125: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 241
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 123: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 4W-0L-20D -> INSERTED cell[4,0] | extracted tool "shootDirIfLos" | apiCalls(cum) 244
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 127] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 129] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 127: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 246
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 129: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 248
+  [gen 128] child crashed in smoke test ("tick 19: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 131] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+gen 128: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 250
+  [gen 130] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 131] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard for missing objects\n  if (!state ||")
+gen 131: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-9L-15D -> not inserted | apiCalls(cum) 252
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 132: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-5L-19D -> not inserted | apiCalls(cum) 253
+gen 133: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 254
+  [gen 134] child crashed in smoke test ("tick 1: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 135] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 130] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: “Wall‑Dancer” – combines deterministic wandering, wall‑hugging,\n// a")
+gen 130: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-9L-15D -> not inserted | apiCalls(cum) 256
+  [gen 134] retry also crashed - proceeding with corpse (2 consecutive; source head: "const DIRS = ['N', 'E', 'S', 'W', 'stay'];\nconst DELTAS = { N: [0, -1], E: [1, 0")
+gen 134: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-24L-0D -> not inserted | apiCalls(cum) 258
+gen 135: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 260
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 136] child crashed in smoke test ("tick 65: Cannot access 'best' before initialization") - retrying with error feedback
+  [gen 137] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 137] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib) return { move")
+gen 137: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-24L-0D -> not inserted | apiCalls(cum) 262
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 138: archive 61.1% | bestElo 1076 | meanElo 1008 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 263
+  [gen 139] child crashed in smoke test ("tick 205: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 140] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 136: archive 63.9% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-2L-22D -> INSERTED cell[2,5] | extracted tool "bestMoveAwayFromEnemy" | apiCalls(cum) 266
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 139] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot – combines parent shooting logic, safe movement and\n// det")
+gen 139: archive 63.9% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 268
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 140] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien bot: deterministic zig‑zag with occasional defensive fire\nconst DIRS = ")
+gen 140: archive 63.9% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 270
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 143: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 4W-0L-20D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 271
+  [gen 141] child crashed in smoke test ("tick 224: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 141: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 273
+gen 144: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 274
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 145] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 81] LESSON REJECTED by trial (11/20 with vs 10/20 without, p=0.7364) - did not beat its control: "Always declare and use `lib` only inside the `act(state, lib)` function—do not reference `lib` in any helper or outside act, and pass it explicitly when calling helpers."
+  [gen 81] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // Basic safety guard\n  if (!state) return { move: ")
+gen 81: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 317
+  [gen 142] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 145: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 319
+  [gen 142] LESSON CANDIDATE (pattern seen 128x): "Always declare and use lib only inside act; never reference lib outside act’s function body or in global scope—e.g., use `const { lib } = arguments` inside act." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 146: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-8L-16D -> not inserted | apiCalls(cum) 320
+  [gen 148] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 147: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-2L-22D -> not inserted | apiCalls(cum) 321
+gen 149: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 322
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 150: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-1L-23D -> not inserted | apiCalls(cum) 323
+  [gen 151] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 151] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Direction utilities\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1]")
+gen 151: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 325
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 152] child crashed in smoke test ("tick 0: N is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 148: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 4W-0L-20D -> not inserted | apiCalls(cum) 327
+  [gen 152] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: convert dir to dx/dy\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = {")
+gen 152: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 329
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 153] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 154] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 153] retry also crashed - proceeding with corpse (2 consecutive; source head: "// A bot that prefers to stay out of the enemy's line of sight, moves\n// determi")
+gen 153: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 331
+  [gen 155] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 142] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 142: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 4W-4L-16D -> not inserted | apiCalls(cum) 332
+  [gen 156] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 156] LESSON CANDIDATE (pattern seen 135x): "Always declare and use lib strictly within act, never in global helpers; pass lib via act’s parameters and avoid referencing lib outside act’s function body." - running A/B trial
+  [gen 155] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Utility constants\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1], ")
+gen 155: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 334
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 157] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 157] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 157: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 336
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 154] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  // Guard against missing inputs\n  if (!state || !li")
+  [gen 154] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 154: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 338
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 159] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 160] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 158] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [gen 160] retry also crashed - proceeding with corpse (6 consecutive; source head: "// Helper: hash for deterministic tie‑breaks\nfunction hash(t, x, y) { return ((t")
+  [gen 160] WARNING: 6 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 160: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 340
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 158: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-3L-21D -> not inserted | apiCalls(cum) 342
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 159] retry also crashed - proceeding with corpse (1 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = {N:[0,-1],E:[1,0],S:[0,1],W:[-1,0")
+gen 159: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 344
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 162] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 163: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 345
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+gen 164: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 346
+  [gen 162] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: circular patrol with opportunistic engagement and safe re")
+gen 162: archive 63.9% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 348
+  [gen 161] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 161: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-2L-22D -> INSERTED cell[3,3] | apiCalls(cum) 348
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 165] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 167] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 166: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 349
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 165] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard for missing state/lib\n  if (!state ")
+gen 165: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 351
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 169] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 167: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 2W-0L-22D -> INSERTED cell[1,3] | apiCalls(cum) 353
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 168] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 170] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 169] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: “Wall‑Warden” – combines aggressive shooting with wall‑aware evasion")
+gen 169: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-17L-7D -> not inserted | apiCalls(cum) 355
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 170] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls |")
+gen 170: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-11L-13D -> not inserted | apiCalls(cum) 357
+gen 168: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 359
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 172] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 172] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien bot: circles enemy with shrinking radius and shoots when aligned\nfuncti")
+gen 172: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 361
+gen 171: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 362
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 174] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 175] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 173] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 173] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 173: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 364
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 175] retry also crashed - proceeding with corpse (2 consecutive; source head: "// New bot: combines deterministic wandering, tactical shooting, and wall‑aware ")
+gen 175: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 366
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 174: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 368
+  [gen 176] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 176] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // direction vectors\n  const dirs = ['N', 'E', 'S',")
+gen 176: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 370
+  [gen 178] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 179] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 177: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-7L-17D -> not inserted | apiCalls(cum) 371
+  [gen 179] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // guard nulls\n  if (!state) return { move: 'stay',")
+gen 179: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 373
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 178] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Basic safety checks\n  if (!state || !lib) return")
+gen 178: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 375
+gen 180: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 376
+  [groq] HTTP 429, backing off 2s (attempt 2/4)
+gen 182: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 377
+  [gen 183] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 184: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 378
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 181] child crashed in smoke test ("tick 1: lib is not defined") - retrying with error feedback
+gen 183: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-8L-16D -> not inserted | apiCalls(cum) 380
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 181: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 382
+  [gen 186] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 185] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 186] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 186: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 384
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 185: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 386
+  [gen 187] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 188] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 189: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-1L-23D -> not inserted | apiCalls(cum) 387
+gen 187: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-11L-13D -> not inserted | apiCalls(cum) 389
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 188] retry also crashed - proceeding with corpse (1 consecutive; source head: "/* Alien bot: zig‑zag patrol with opportunistic firing.\n   It moves in a fixed s")
+gen 188: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 391
+  [gen 190] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 191] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 191] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 191: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 393
+  [gen 192] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 192: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 395
+  [gen 193] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 194: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 396
+  [gen 190] retry also crashed - proceeding with corpse (1 consecutive; source head: "// A hybrid bot that prefers to stay out of line‑of‑fire, keeps a wall buffer,\n/")
+gen 190: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 398
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 193] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Child bot – combines safety, line‑of‑sight shooting and wall‑aware evasion\nfu")
+gen 193: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 400
+  [gen 195] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 196] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 197] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 196] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Alien zig‑zag spiral bot\nfunction act(state, lib) {\n  const you = state.you |")
+gen 196: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 402
+  [gen 197] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Safe extraction of state parts\n  const you = sta")
+gen 197: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 404
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 198: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 405
+  [gen 199] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 195] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic direction fallback\nfunction deterministicFallback(tick,")
+gen 195: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 407
+  [gen 200] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 201] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [gen 199] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien deterministic wanderer with opportunistic shooting\nconst DIRS = ['N','E")
+gen 199: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-16L-8D -> not inserted | apiCalls(cum) 409
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 156] LESSON REJECTED by trial (17/20 with vs 15/20 without, p=0.8824) - did not beat its control: "Always declare and use lib strictly within act, never in global helpers; pass lib via act’s parameters and avoid referencing lib outside act’s function body."
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 156] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 156: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 452
+  [gen 200] LESSON CANDIDATE (pattern seen 189x): "Always declare act as `function(state, lib){…}` and never access lib outside act; do not hoist it—move helpers inside act or pass lib explicitly." - running A/B trial
+  [gen 201] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+  [gen 201] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 201: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 454
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 203: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 455
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 202] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 205] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 204] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 205: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 457
+  [gen 202] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: aggressively pursues when enemy visible, otherwise\n// follows a w")
+gen 202: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 459
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 204] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safety guard: if missing state or lib, stay stil")
+gen 204: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 461
+  [gen 206] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 207] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 208: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 462
+gen 207: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-3L-21D -> not inserted | apiCalls(cum) 464
+  [gen 206] retry also crashed - proceeding with corpse (1 consecutive; source head: "const DIRS = ['N', 'E', 'S', 'W'];\nconst DELTAS = { N: [0, -1], E: [1, 0], S: [0")
+gen 206: archive 66.7% | bestElo 1076 | meanElo 1007 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 466
+  [gen 209] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 210] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [gen 211] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 210: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 5W-0L-19D -> INSERTED cell[2,4] (weird) | apiCalls(cum) 468
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 211] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safe guard for lib\n  const safeLib = lib || {};\n")
+gen 211: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 470
+  [gen 212] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 213] child crashed in smoke test ("tick 213: lib is not defined") - retrying with error feedback
+  [gen 212] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Direction utilities\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1]")
+gen 212: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 472
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 213] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 213: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 474
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 209: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 476
+gen 215: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-7L-17D -> not inserted | apiCalls(cum) 477
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 216] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 217] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 214] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 214] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard: if lib missing, stay\n  if (!lib) r")
+gen 214: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 479
+  [gen 217] retry also crashed - proceeding with corpse (2 consecutive; source head: "// A hybrid bot that aggressively keeps distance while firing opportunistically.")
+gen 217: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 481
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 218] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 216] retry also crashed - proceeding with corpse (3 consecutive; source head: "// New bot: combines parent wall‑hugging, inspiration shrinking pattern, and lib")
+gen 216: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 483
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 218: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 485
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 220: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 486
+  [gen 221] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 219] child crashed in smoke test ("tick 205: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 222] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 221] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me   = state.you   || {x:0,y:0,hp:3,cooldown:")
+gen 221: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 488
+  [gen 222] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 222: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 490
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 223] child crashed in smoke test ("tick 153: lib is not defined") - retrying with error feedback
+gen 224: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 4W-0L-20D -> not inserted | apiCalls(cum) 491
+gen 223: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-14L-10D -> not inserted | apiCalls(cum) 493
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 219] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const you = state.you || {x:0,y:0,hp:3,cooldown:0};")
+gen 219: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-17L-7D -> not inserted | apiCalls(cum) 495
+  [gen 225] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 226] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 227] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 225] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safety: default enemy to null if undefined\n  var")
+gen 225: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 497
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 226: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 499
+  [gen 228] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 229] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 228] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety\n  if (!state || !lib) return { move: 'sta")
+gen 228: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 501
+gen 227: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 503
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 229] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: fallback to stay if move not possible\nfunction safeMove(pos, dir, wal")
+gen 229: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 505
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 230] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 231] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 230] retry also crashed - proceeding with corpse (2 consecutive; source head: "const DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1], E:[1,0], S:[0,1], W:[")
+gen 230: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 507
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 233] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 233] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 233: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 509
+  [gen 232] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 231: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 511
+  [gen 232] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 232: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 513
+gen 234: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 2W-0L-22D -> not inserted | apiCalls(cum) 514
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 237] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 235] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 236] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 237] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: aggressively seeks the enemy while always keeping a safe corridor")
+gen 237: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 516
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 235] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Directions and deltas\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-")
+gen 235: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 518
+gen 238: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 4W-0L-20D -> not inserted | apiCalls(cum) 519
+  [gen 236] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib) return { move")
+gen 236: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-16L-8D -> not inserted | apiCalls(cum) 521
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 239] child crashed in smoke test ("tick 29: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 240] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 239: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 523
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 242] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+gen 240: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> INSERTED cell[0,5] | apiCalls(cum) 525
+  [gen 241] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 241: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 525
+  [gen 242] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Direction utilities\nconst DIRS = ['N','E','S','W'];\nconst DELTAS = { N:[0,-1]")
+gen 242: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 527
+  [gen 243] child crashed in smoke test ("tick 73: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 243] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien bot: uses a deterministic spiral pattern that reverses when enemy appea")
+gen 243: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 529
+gen 244: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-8L-16D -> not inserted | apiCalls(cum) 530
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 245] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 245] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien evasive-orbit bot: oscillates around arena center, only fires when alig")
+gen 245: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 532
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 248] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 246] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 247] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [gen 248] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 248: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 534
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 249] child crashed in smoke test ("tick 69: lib is not defined") - retrying with error feedback
+  [gen 247] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 247: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 536
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 249] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const walls = state.walls;\n")
+gen 249: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 538
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 251] child crashed in smoke test ("tick 0: Cannot access 'dx' before initialization") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 246: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 540
+  [gen 251] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib || !state.you)")
+gen 251: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 542
+  [gen 250] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 252: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 543
+  [gen 253] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 250] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic random direction based on tick and position\nconst randD")
+gen 250: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 545
+  [gen 253] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib || !state.you)")
+gen 253: archive 66.7% | bestElo 1076 | meanElo 1008 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 547
+gen 254: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-0L-24D -> INSERTED cell[2,5] | apiCalls(cum) 548
+  [gen 255] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 256] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 257] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 256] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety defaults\n  const arena = state.arena || {")
+gen 256: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 550
+  [gen 257] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Guard against undefined state\n  if (!state) retu")
+gen 257: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 552
+  [gen 258] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 255] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 255: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-7L-17D -> not inserted | apiCalls(cum) 554
+  [gen 258] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Basic safety\n  if (!state || !lib) return { move")
+gen 258: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 556
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 260] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 261] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 200] LESSON REJECTED by trial (18/20 with vs 13/20 without, p=0.9902) - did not beat its control: "Always declare act as `function(state, lib){…}` and never access lib outside act; do not hoist it—move helpers inside act or pass lib explicitly."
+  [gen 200] retry also crashed - proceeding with corpse (4 consecutive; source head: "// Combined strategy bot – aggressive shooting + dynamic circling + wall‑hug wan")
+gen 200: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-17L-7D -> not inserted | apiCalls(cum) 599
+gen 260: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-4L-20D -> not inserted | apiCalls(cum) 601
+  [gen 261] LESSON CANDIDATE (pattern seen 271x): "Always declare helper functions inside `act`, and pass `lib` as a parameter (or reference it via a closure) – never rely on a global `lib` variable." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 262] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 263: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 602
+  [gen 259] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 262: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 604
+  [gen 264] child crashed in smoke test ("tick 222: lib is not defined") - retrying with error feedback
+  [gen 259] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bot that blends aggressive pursuit with wall-aware retreat and deterministic ")
+gen 259: archive 66.7% | bestElo 1076 | meanElo 1009 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 606
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 266] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 265] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 264: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 2W-4L-18D -> INSERTED cell[4,3] | extracted tool "scoreMovePure" | apiCalls(cum) 609
+  [gen 266] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Guard against missing state fields\n  const you =")
+gen 266: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-24L-0D -> not inserted | apiCalls(cum) 611
+  [gen 265] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien bot: moves in a zig‑zag that depends on tick parity, fires only when\n//")
+gen 265: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-24L-0D -> not inserted | apiCalls(cum) 613
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 267: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-0L-24D -> not inserted | apiCalls(cum) 614
+  [gen 269] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [gen 268] child crashed in smoke test ("tick 1: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 270] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 268] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash\nfunction hash(a,b,c){let h=a;h=((h<<5)-h)+b;h=((h<")
+gen 268: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-20L-4D -> not inserted | apiCalls(cum) 616
+gen 269: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-3L-21D -> not inserted | apiCalls(cum) 618
+gen 271: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-0L-24D -> not inserted | apiCalls(cum) 619
+  [gen 270] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard: ensure inputs exist\n  if (!state |")
+gen 270: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-16L-8D -> not inserted | apiCalls(cum) 621
+  [gen 272] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 273] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 274] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 273] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Bot that patrols a shrinking circle around the arena center.  \n// When the en")
+gen 273: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-24L-0D -> not inserted | apiCalls(cum) 623
+  [gen 274] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const me = state.you || {};\n  const walls = state.w")
+gen 274: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-5L-19D -> not inserted | apiCalls(cum) 625
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 272] retry also crashed - proceeding with corpse (4 consecutive; source head: "// Bot that alternates between staying near the center, firing when in line,\n// ")
+gen 272: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-24L-0D -> not inserted | apiCalls(cum) 627
+  [gen 275] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 277: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-3L-21D -> not inserted | apiCalls(cum) 628
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 278] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 275] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: direction deltas\n  const DELTAS = { N: [")
+gen 275: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-24L-0D -> not inserted | apiCalls(cum) 630
+  [gen 276] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [gen 279] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 276] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Aggressive wall‑aware orbit bot with safe fallback\nconst DIRS = ['N', 'E', 'S")
+gen 276: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 11 | child 0W-13L-11D -> not inserted | apiCalls(cum) 632
+gen 278: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-2L-22D -> INSERTED cell[3,3] | extracted tool "deterministicHash" | apiCalls(cum) 635
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 280: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-0L-24D -> not inserted | apiCalls(cum) 636
+  [gen 279] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safe defaults\n  const you = state.you || {x:0,y:")
+gen 279: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-9L-15D -> not inserted | apiCalls(cum) 638
+  [gen 281] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 283: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-2L-22D -> not inserted | apiCalls(cum) 639
+gen 282: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-0L-24D -> not inserted | apiCalls(cum) 640
+  [gen 281] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib) return { move")
+gen 281: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-24L-0D -> not inserted | apiCalls(cum) 642
+gen 284: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-0L-24D -> not inserted | apiCalls(cum) 643
+  [gen 285] child crashed in smoke test ("tick 36: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 286: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 4W-9L-11D -> not inserted | apiCalls(cum) 644
+  [gen 287] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 288] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 287: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-4L-20D -> not inserted | apiCalls(cum) 646
+gen 288: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-4L-20D -> not inserted | apiCalls(cum) 648
+  [gen 289] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+gen 285: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-4L-20D -> not inserted | apiCalls(cum) 650
+  [gen 290] child crashed in smoke test ("tick 1: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 289] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard for undefined state\n  if (!state) r")
+gen 289: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-24L-0D -> not inserted | apiCalls(cum) 652
+gen 290: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-0L-24D -> not inserted | apiCalls(cum) 654
+  [gen 291] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 292] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [gen 292] LESSON CANDIDATE (pattern seen 5x): "Never access `state.enemy.x` or similar without a null check – guard with `if (!state.enemy) return;` or use optional chaining (`state.enemy?.x`) to avoid “Cannot read properties of null”." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 291] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safety guard\n  if (!state || !lib) return { move")
+gen 291: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-9L-15D -> not inserted | apiCalls(cum) 656
+gen 293: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-5L-19D -> not inserted | apiCalls(cum) 657
+  [gen 294] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 294] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien spiral bot – deterministic, safe, minimal per‑tick work\nconst DIRS = ['")
+gen 294: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-24L-0D -> not inserted | apiCalls(cum) 659
+  [gen 295] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 296: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-4L-20D -> not inserted | apiCalls(cum) 660
+  [gen 295] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: orbiting hunter with timed firing bursts\nconst DIRS = ['N','E','S','")
+gen 295: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-24L-0D -> not inserted | apiCalls(cum) 662
+  [gen 297] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 298] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 297] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  if (!state || !lib) return { move: 'stay', fire: nu")
+gen 297: archive 66.7% | bestElo 1076 | meanElo 1010 | lib 12 | child 0W-8L-16D -> not inserted | apiCalls(cum) 664
+gen 298: archive 69.4% | bestElo 1076 | meanElo 1008 | lib 12 | child 0W-7L-17D -> INSERTED cell[2,3] | apiCalls(cum) 666
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 299] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 300] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 300] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Guard for missing state or lib\n  if (!state || !")
+gen 300: archive 69.4% | bestElo 1076 | meanElo 1008 | lib 12 | child 0W-9L-15D -> not inserted | apiCalls(cum) 668
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 299: archive 69.4% | bestElo 1076 | meanElo 1008 | lib 12 | child 0W-4L-20D -> not inserted | apiCalls(cum) 670
+  [gen 261] LESSON REJECTED by trial (17/20 with vs 14/20 without, p=0.9363) - did not beat its control: "Always declare helper functions inside `act`, and pass `lib` as a parameter (or reference it via a closure) – never rely on a global `lib` variable."
+  [gen 261] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // Safety guard\n  if (!state || !lib) return { move")
+gen 261: archive 69.4% | bestElo 1076 | meanElo 1008 | lib 12 | child 0W-0L-24D -> not inserted | apiCalls(cum) 713
+  [gen 292] LESSON REJECTED by trial (12/20 with vs 12/20 without, p=0.6262) - did not beat its control: "Never access `state.enemy.x` or similar without a null check – guard with `if (!state.enemy) return;` or use optional chaining (`state.enemy?.x`) to avoid “Cannot read properties of null”."
+  [gen 292] LESSON CANDIDATE (pattern seen 317x): "Always declare and use helper functions inside act’s body, not outside; if you need lib, reference it as lib.whatever or pass it as a parameter to any nested helper." - running A/B trial
+  [gen 292] LESSON REJECTED by trial (9/20 with vs 12/20 without, p=0.2636) - helped but not significantly (p=0.2636 > 0.05): "Always declare and use helper functions inside act’s body, not outside; if you need lib, reference it as lib.whatever or pass it as a parameter to any nested helper."
+  [gen 292] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me = state.you || {};\n  const walls = state.w")
+gen 292: archive 69.4% | bestElo 1076 | meanElo 1008 | lib 12 | child 0W-24L-0D -> not inserted | apiCalls(cum) 797
+
+=== evolve summary ===
+{
+  "generationsRun": 300,
+  "coverage": 0.6944444444444444,
+  "bestElo": 1075.5241555786827,
+  "meanElo": 1007.7655586309412,
+  "libSize": 12,
+  "lessonsLedger": [],
+  "smokeCrashesThisSession": 340,
+  "apiCallsMade": 797,
+  "matchesRun": 7200,
+  "spend": {
+    "engine": "groq",
+    "model": "openai/gpt-oss-20b",
+    "calls": 799,
+    "promptTokens": 2127983,
+    "completionTokens": 645748,
+    "totalTokens": 2773731,
+    "byKind": {
+      "mutate": {
+        "calls": 778,
+        "promptTokens": 2107427,
+        "completionTokens": 640880
+      },
+      "extract": {
+        "calls": 13,
+        "promptTokens": 17953,
+        "completionTokens": 3879
+      },
+      "lesson": {
+        "calls": 8,
+        "promptTokens": 2603,
+        "completionTokens": 989
+      }
+    },
+    "rates": {
+      "inPerMTok": 0.075,
+      "outPerMTok": 0.3,
+      "cachedInputDiscount": 0.5
+    },
+    "costUpperBoundUSD": 0.3533,
+    "costLowerBoundUSD": 0.2735,
+    "note": "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
+  }
+}

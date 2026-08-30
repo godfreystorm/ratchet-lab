@@ -1,0 +1,207 @@
+{
+  "list": [],
+  "errorCounts": {
+    "unknown runtime error": 2,
+    "targets.some is not a function": 1,
+    "lib is not defined": 107,
+    "Cannot read properties of undefined (reading '0')": 6,
+    "Cannot read properties of null (reading 'x')": 2,
+    "Script execution timed out after 10ms": 3,
+    "Cannot read properties of null (reading 'dir')": 1,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 22,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "isFree is not defined": 1,
+    "Cannot mix BigInt and other types, use explicit conversions": 124,
+    "Cannot read properties of undefined (reading 'd')": 1,
+    "best is not defined": 1,
+    "Cannot access 'dxy' before initialization": 1
+  },
+  "rejected": {
+    "lib is not defined": 103,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 20,
+    "Cannot mix BigInt and other types, use explicit conversions": 110,
+    "Cannot read properties of undefined (reading '0')": 5
+  },
+  "trials": [
+    {
+      "gen": 42,
+      "signature": "lib is not defined",
+      "text": "Define all helper functions inside act or pass lib as an argument to nested functions; never reference lib outside act’s scope.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 8,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 97,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always initialize array variables before iterating; never destructure or spread an undefined value—check existence or provide a default empty array before using for…of or [...].",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 17,
+      "p": 0.347382,
+      "canonized": false
+    },
+    {
+      "gen": 109,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Never mix `BigInt` with `Number`; convert all BigInt values to Number before arithmetic or use only BigInt constants (`0n, 1n`) and cast with `BigInt()` where needed.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 14,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 42,
+      "signature": "lib is not defined",
+      "text": "Avoid declaring or accessing `lib` outside of `function act(state, lib)`; always keep `lib` local to act’s body and never refer to it globally or before act’s definition.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 6,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 124,
+      "signature": "Cannot read properties of undefined (reading '0')",
+      "text": "Never close over `state` in helper functions: define them as `const helper = (x,y)=> lib.isCellFree(x,y,arena,walls);` and pass `arena`/`walls` explicitly, not via state.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 12,
+      "p": 0.958821,
+      "canonized": false
+    },
+    {
+      "gen": 126,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard array operations: if (Array.isArray(arr)) { for (const x of arr) … } else { … } or default to []—never iterate over potentially undefined values.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 19,
+      "p": 0.75641,
+      "canonized": false
+    },
+    {
+      "gen": 127,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Always cast BigInt values to Number before arithmetic or array indexing: use `const x = Number(aBigInt)` and never mix `BigInt` with `Number` in the same expression.",
+      "armSize": 20,
+      "withCrashes": 17,
+      "withoutCrashes": 18,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 140,
+      "signature": "lib is not defined",
+      "text": "Never use `lib` outside `function act`; pass it as a parameter to any helper or nest helpers inside `act` to keep `lib` in scope.",
+      "armSize": 20,
+      "withCrashes": 18,
+      "withoutCrashes": 17,
+      "p": 0.829175,
+      "canonized": false
+    },
+    {
+      "gen": 147,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Never mix BigInt and Number arithmetic—use `const tick = BigInt(state.tick)` and convert all values with `BigInt()` before adding/subtracting.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 12,
+      "p": 0.839867,
+      "canonized": false
+    },
+    {
+      "gen": 175,
+      "signature": "lib is not defined",
+      "text": "Declare every helper function inside `act` or pass `lib` as an argument—never call `lib` outside of `act`’s body. Use `function helper(lib){ … }` and call it as `helper(lib)` from `act`.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 14,
+      "p": 0.634453,
+      "canonized": false
+    },
+    {
+      "gen": 189,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always return a value from helper functions and guard iterables with explicit checks; avoid using undefined variables in for‑of loops by validating before iteration.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 19,
+      "p": 0.75641,
+      "canonized": false
+    },
+    {
+      "gen": 191,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Never mix Number and BigInt in arithmetic; cast BigInt to Number with Number() or use only Number, and avoid literals ending with n in expressions that involve Numbers.",
+      "armSize": 20,
+      "withCrashes": 9,
+      "withoutCrashes": 10,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 206,
+      "signature": "lib is not defined",
+      "text": "Always use lib only via the act(state, lib) parameters inside act’s body—don’t hoist helpers that reference lib or create a global lib variable.",
+      "armSize": 20,
+      "withCrashes": 15,
+      "withoutCrashes": 9,
+      "p": 0.988761,
+      "canonized": false
+    },
+    {
+      "gen": 216,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Always cast BigInt operands to Number before arithmetic: `const val = Number(bigInt) + Number(other);` never mix BigInt and Number directly in calculations.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 10,
+      "p": 0.623814,
+      "canonized": false
+    },
+    {
+      "gen": 206,
+      "signature": "lib is not defined",
+      "text": "Always declare `const lib = {};` or pass it via `module.exports = { act, lib };`—don’t reference a global `lib` inside `act`; keep it scoped or imported explicitly.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    },
+    {
+      "gen": 260,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always declare constants before use and never destructure or iterate over a variable that may be undefined—use `for (const d of DIRS) { … }` after explicitly defining `DIRS` in act’s scope.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 11,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 266,
+      "signature": "Cannot mix BigInt and other types, use explicit conversions",
+      "text": "Always cast numbers to Number before arithmetic with BigInt: use `Number(a) + Number(b)` or `BigInt(a) + BigInt(b)`, never mix types in a single expression.",
+      "armSize": 20,
+      "withCrashes": 14,
+      "withoutCrashes": 15,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 288,
+      "signature": "lib is not defined",
+      "text": "Declare helpers inside `act` or pass `lib` to them; never reference `lib` outside `act`’s body, else it will be undefined on subsequent calls.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 5,
+      "p": 0.759942,
+      "canonized": false
+    }
+  ]
+}

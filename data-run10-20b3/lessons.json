@@ -1,0 +1,154 @@
+{
+  "list": [],
+  "errorCounts": {
+    "Cannot set properties of undefined (setting '10')": 1,
+    "Cannot read properties of undefined (reading '0')": 3,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 34,
+    "Cannot set properties of undefined (setting '-1')": 18,
+    "Assignment to constant variable.": 1,
+    "unknown runtime error": 10,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 14,
+    "Cannot read properties of null (reading 'x')": 1,
+    "dirs is not iterable": 1,
+    "Cannot read properties of undefined (reading 'length')": 4,
+    "Cannot read properties of undefined (reading '9.5')": 1,
+    "lib.getDirectionVector is not a function or its return value is not iterable": 1,
+    "lib is not defined": 4,
+    "Script execution timed out after 10ms": 1,
+    "Cannot set properties of undefined (setting 'null')": 3,
+    "Cannot read properties of undefined (reading '9')": 1,
+    "Cannot read properties of undefined (reading 'NaN')": 9,
+    "Cannot set properties of undefined (setting '18')": 4,
+    "Cannot set properties of undefined (setting '0')": 1,
+    "Cannot set properties of undefined (setting 'undefined')": 2
+  },
+  "rejected": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 32,
+    "unknown runtime error": 10,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 10,
+    "Cannot set properties of undefined (setting '-1')": 16,
+    "Cannot read properties of undefined (reading 'NaN')": 5
+  },
+  "trials": [
+    {
+      "gen": 46,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard against undefined before iterating: use `const {you, enemy, walls, arena, tick} = state ?? {};` and `walls?.forEach?` or `Array.isArray(walls) && walls.some(...)` to avoid iterable errors.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 11,
+      "p": 0.738446,
+      "canonized": false
+    },
+    {
+      "gen": 155,
+      "signature": "unknown runtime error",
+      "text": "Always supply all required arguments to lib functions and close parentheses; verify signatures against lib docs before calling.",
+      "armSize": 20,
+      "withCrashes": 5,
+      "withoutCrashes": 4,
+      "p": 0.774712,
+      "canonized": false
+    },
+    {
+      "gen": 192,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never bind lib functions with null placeholders; instead call lib.isCellWalkable directly or correctly bind all required arguments.",
+      "armSize": 20,
+      "withCrashes": 6,
+      "withoutCrashes": 5,
+      "p": 0.759942,
+      "canonized": false
+    },
+    {
+      "gen": 197,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always guard destructuring and loop‑targets against undefined: e.g., `const {you, enemy = {}, walls, arena, tick} = state;` and check `if (!enemy || !Array.isArray(enemy.moves)) return;` before iterating.",
+      "armSize": 20,
+      "withCrashes": 2,
+      "withoutCrashes": 5,
+      "p": 0.203742,
+      "canonized": false
+    },
+    {
+      "gen": 229,
+      "signature": "Cannot set properties of undefined (setting '-1')",
+      "text": "Always validate that `state.walls` (or any array you’ll map) is defined and non‑empty before calling `.map`; otherwise guard with `if (!state.walls) state.walls = [];`.",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 5,
+      "p": 0.849578,
+      "canonized": false
+    },
+    {
+      "gen": 230,
+      "signature": "object is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Never destructure or iterate over values that may be `undefined`; always verify an array (e.g., `Array.isArray(x)`) before using `[a,b] = x` or a `for…of` loop.",
+      "armSize": 20,
+      "withCrashes": 10,
+      "withoutCrashes": 11,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 231,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always confirm `state.walls` is an array before mapping; if falsy or not an array, set `walls = []` to prevent `for‑of` on undefined.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 10,
+      "p": 0.829678,
+      "canonized": false
+    },
+    {
+      "gen": 263,
+      "signature": "Cannot set properties of undefined (setting '-1')",
+      "text": "Check that any variable you’ll set (like `state.someArray`) exists before using it—e.g., `if (!state.someArray) state.someArray = [];`—instead of assuming it’s already defined.",
+      "armSize": 20,
+      "withCrashes": 16,
+      "withoutCrashes": 18,
+      "p": 0.33071,
+      "canonized": false
+    },
+    {
+      "gen": 267,
+      "signature": "Cannot read properties of undefined (reading 'NaN')",
+      "text": "Always validate any numeric input before arithmetic: e.g., `if (!Number.isFinite(value)) value = 0;`—never call `Math.floor` or array indices on `undefined` or `NaN`.",
+      "armSize": 20,
+      "withCrashes": 8,
+      "withoutCrashes": 9,
+      "p": 0.5,
+      "canonized": false
+    },
+    {
+      "gen": 283,
+      "signature": "undefined is not iterable (cannot read property Symbol(Symbol.iterator))",
+      "text": "Always destructure with defaults and guard before iterating:  ",
+      "armSize": 20,
+      "withCrashes": 7,
+      "withoutCrashes": 9,
+      "p": 0.373764,
+      "canonized": false
+    },
+    {
+      "gen": 293,
+      "signature": "unknown runtime error",
+      "text": "Always close every function call and statement with a matching parenthesis/bracket before adding a line break; otherwise JavaScript’s parser will throw a “unknown runtime error.”",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 10,
+      "p": 0.736373,
+      "canonized": false
+    },
+    {
+      "gen": 294,
+      "signature": "Cannot set properties of undefined (setting '-1')",
+      "text": "Always guard against undefined by using optional chaining (`state.enemy?.x`) before accessing nested properties to prevent “Cannot set properties of undefined” errors.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 13,
+      "p": 0.5,
+      "canonized": false
+    }
+  ]
+}

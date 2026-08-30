@@ -1,0 +1,73 @@
+{
+  "list": [],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 1,
+    "Cannot read properties of undefined (reading '0')": 3,
+    "lib is not defined": 195,
+    "state is not defined": 2,
+    "lib.lineOfSight is not a function": 1,
+    "w is not defined": 1,
+    "you.walls is not iterable": 1,
+    "Cannot read properties of null (reading 'x')": 2,
+    "unknown runtime error": 4,
+    "deltaDir is not a function or its return value is not iterable": 2,
+    "Cannot read properties of undefined (reading 'S')": 2,
+    "Cannot read properties of undefined (reading 'N')": 3,
+    "Cannot read properties of undefined (reading 'E')": 1,
+    "Cannot access 'best' before initialization": 1,
+    "isLineOfSight is not defined": 4,
+    "lib.deltaDir is not a function": 1,
+    "walls.some is not a function": 2,
+    "Cannot read properties of null (reading 'w')": 1,
+    "Cannot read properties of null (reading 'some')": 1,
+    "Script execution timed out after 10ms": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 3,
+    "isCellFree is not defined": 1,
+    "isMoveLegal is not defined": 1
+  },
+  "rejected": {
+    "lib is not defined": 167
+  },
+  "trials": [
+    {
+      "gen": 45,
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare helper functions inside the same file, but always call them from within `act(state, lib)` so `lib` is in scope.",
+      "armSize": 20,
+      "withCrashes": 11,
+      "withoutCrashes": 13,
+      "p": 0.373764,
+      "canonized": false
+    },
+    {
+      "gen": 45,
+      "signature": "lib is not defined",
+      "text": "Declare helpers before act, but use lib only inside act’s body; never reference lib outside act, including at global level or in helper definitions.",
+      "armSize": 20,
+      "withCrashes": 19,
+      "withoutCrashes": 16,
+      "p": 0.976438,
+      "canonized": false
+    },
+    {
+      "gen": 163,
+      "signature": "lib is not defined",
+      "text": "Always write the top‑level function as `function act(state, lib) { … }` and use `lib` only inside its body; never call `lib` from helpers or global scope.",
+      "armSize": 20,
+      "withCrashes": 13,
+      "withoutCrashes": 17,
+      "p": 0.136672,
+      "canonized": false
+    },
+    {
+      "gen": 238,
+      "signature": "lib is not defined",
+      "text": "Never access `lib` outside `act`; declare helper functions inside `act` or pass `lib` explicitly, ensuring all lib references are scoped to act's parameters.",
+      "armSize": 20,
+      "withCrashes": 12,
+      "withoutCrashes": 14,
+      "p": 0.370527,
+      "canonized": false
+    }
+  ]
+}

@@ -1,0 +1,1052 @@
+ratchet-lab evolve: generations 1-300 (engine=groq), concurrency=4, maps=3, runDir=/Users/godfrey/Documents/ratchet-lab/data-run10-20b10
+gen 4: archive 16.7% | bestElo 1023 | meanElo 1004 | lib 0 | child 2W-0L-22D -> INSERTED cell[1,3] | apiCalls(cum) 1
+gen 3: archive 16.7% | bestElo 1023 | meanElo 1004 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 2
+gen 2: archive 16.7% | bestElo 1023 | meanElo 1004 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 3
+gen 1: archive 19.4% | bestElo 1023 | meanElo 1002 | lib 0 | child 9W-11L-4D -> INSERTED cell[2,3] | apiCalls(cum) 4
+  [gen 6] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+gen 5: archive 19.4% | bestElo 1023 | meanElo 1002 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 5
+gen 7: archive 19.4% | bestElo 1023 | meanElo 1002 | lib 0 | child 4W-12L-8D -> not inserted | apiCalls(cum) 6
+gen 6: archive 19.4% | bestElo 1023 | meanElo 1002 | lib 0 | child 0W-4L-20D -> not inserted | apiCalls(cum) 8
+gen 8: archive 22.2% | bestElo 1023 | meanElo 997 | lib 0 | child 0W-6L-18D -> INSERTED cell[1,4] | apiCalls(cum) 9
+gen 9: archive 22.2% | bestElo 1023 | meanElo 1000 | lib 0 | child 3W-6L-15D -> INSERTED cell[1,4] | apiCalls(cum) 10
+gen 10: archive 22.2% | bestElo 1055 | meanElo 1006 | lib 0 | child 8W-1L-15D -> INSERTED cell[1,2] | apiCalls(cum) 11
+gen 12: archive 25.0% | bestElo 1055 | meanElo 991 | lib 0 | child 0W-15L-9D -> INSERTED cell[0,1] | apiCalls(cum) 12
+  [gen 11] child crashed in smoke test ("tick 228: targets.some is not a function") - retrying with error feedback
+gen 13: archive 25.0% | bestElo 1055 | meanElo 991 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 13
+gen 14: archive 27.8% | bestElo 1055 | meanElo 991 | lib 0 | child 2W-5L-17D -> INSERTED cell[4,4] (weird) | apiCalls(cum) 14
+gen 11: archive 30.6% | bestElo 1055 | meanElo 986 | lib 0 | child 3W-0L-21D -> not inserted | apiCalls(cum) 16
+gen 15: archive 33.3% | bestElo 1055 | meanElo 976 | lib 0 | child 0W-14L-10D -> INSERTED cell[0,3] | apiCalls(cum) 17
+gen 17: archive 33.3% | bestElo 1055 | meanElo 976 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 18
+gen 16: archive 33.3% | bestElo 1055 | meanElo 976 | lib 1 | child 0W-8L-16D -> INSERTED cell[3,3] (weird) | extracted tool "isCellFree" | apiCalls(cum) 20
+gen 18: archive 33.3% | bestElo 1055 | meanElo 977 | lib 1 | child 0W-1L-23D -> INSERTED cell[4,4] | apiCalls(cum) 21
+  [gen 21] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 20: archive 33.3% | bestElo 1055 | meanElo 977 | lib 1 | child 0W-7L-17D -> not inserted | apiCalls(cum) 22
+gen 19: archive 36.1% | bestElo 1055 | meanElo 973 | lib 1 | child 0W-6L-18D -> INSERTED cell[0,4] | apiCalls(cum) 23
+gen 22: archive 36.1% | bestElo 1055 | meanElo 976 | lib 1 | child 3W-7L-14D -> INSERTED cell[3,3] (weird) | apiCalls(cum) 24
+gen 21: archive 36.1% | bestElo 1055 | meanElo 976 | lib 1 | child 0W-0L-24D -> not inserted | apiCalls(cum) 26
+gen 23: archive 36.1% | bestElo 1055 | meanElo 977 | lib 1 | child 9W-4L-11D -> INSERTED cell[1,3] | apiCalls(cum) 27
+gen 24: archive 38.9% | bestElo 1055 | meanElo 979 | lib 1 | child 3W-4L-17D -> INSERTED cell[3,4] | apiCalls(cum) 28
+gen 27: archive 38.9% | bestElo 1055 | meanElo 991 | lib 1 | child 3W-0L-21D -> INSERTED cell[0,3] | apiCalls(cum) 29
+  [gen 26] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 25] child crashed in smoke test ("tick 2: Cannot read properties of undefined (reading '0')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 25: archive 41.7% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-4L-20D -> INSERTED cell[1,0] (weird) | apiCalls(cum) 31
+gen 28: archive 41.7% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-7L-17D -> not inserted | apiCalls(cum) 32
+  [gen 29] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 30: archive 41.7% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-0L-24D -> INSERTED cell[0,0] | apiCalls(cum) 33
+  [gen 26] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper: deterministic hash\nfunction hash(v){v=((v^61)^(v>>>16));v+=v<<3;v^=v>")
+gen 26: archive 41.7% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-24L-0D -> not inserted | apiCalls(cum) 35
+gen 29: archive 41.7% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-0L-24D -> not inserted | apiCalls(cum) 37
+gen 31: archive 44.4% | bestElo 1055 | meanElo 989 | lib 1 | child 0W-0L-24D -> INSERTED cell[5,0] | apiCalls(cum) 38
+gen 33: archive 44.4% | bestElo 1055 | meanElo 991 | lib 1 | child 0W-5L-19D -> INSERTED cell[0,4] (weird) | apiCalls(cum) 39
+  [gen 32] child crashed in smoke test ("tick 0: Script execution timed out after 10ms") - retrying with error feedback
+gen 34: archive 47.2% | bestElo 1055 | meanElo 992 | lib 1 | child 0W-0L-24D -> INSERTED cell[5,4] | apiCalls(cum) 40
+gen 32: archive 50.0% | bestElo 1055 | meanElo 991 | lib 1 | child 0W-4L-20D -> INSERTED cell[1,1] | apiCalls(cum) 42
+gen 36: archive 50.0% | bestElo 1055 | meanElo 996 | lib 1 | child 4W-0L-20D -> INSERTED cell[1,1] | apiCalls(cum) 43
+gen 37: archive 50.0% | bestElo 1055 | meanElo 997 | lib 1 | child 0W-0L-24D -> not inserted | apiCalls(cum) 44
+gen 35: archive 50.0% | bestElo 1055 | meanElo 997 | lib 2 | child 0W-0L-24D -> INSERTED cell[1,0] | extracted tool "isLineOfSight" | apiCalls(cum) 46
+gen 39: archive 50.0% | bestElo 1055 | meanElo 998 | lib 2 | child 2W-0L-22D -> INSERTED cell[4,4] | apiCalls(cum) 47
+gen 38: archive 50.0% | bestElo 1055 | meanElo 998 | lib 3 | child 5W-7L-12D -> INSERTED cell[3,3] | extracted tool "manhattanDist" | apiCalls(cum) 49
+  [gen 41] child crashed in smoke test ("tick 214: lib is not defined") - retrying with error feedback
+gen 41: archive 52.8% | bestElo 1055 | meanElo 997 | lib 3 | child 3W-7L-14D -> INSERTED cell[3,1] (weird) | apiCalls(cum) 51
+  [gen 40] child crashed in smoke test ("tick 17: Cannot read properties of null (reading 'dir')") - retrying with error feedback
+  [gen 42] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [gen 42] LESSON CANDIDATE (pattern seen 5x): "Define all helper functions inside act or pass lib as an argument to nested functions; never reference lib outside act’s scope." - running A/B trial
+gen 44: archive 55.6% | bestElo 1055 | meanElo 997 | lib 3 | child 0W-0L-24D -> not inserted | apiCalls(cum) 52
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 43: archive 55.6% | bestElo 1055 | meanElo 997 | lib 4 | child 1W-2L-21D -> INSERTED cell[5,3] (weird) | extracted tool "chooseBestEscapeDirection" | apiCalls(cum) 54
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 45: archive 55.6% | bestElo 1055 | meanElo 997 | lib 4 | child 0W-0L-24D -> INSERTED cell[0,0] | apiCalls(cum) 55
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 46] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 47] child crashed in smoke test ("tick 188: lib is not defined") - retrying with error feedback
+  [gen 46] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 46: archive 55.6% | bestElo 1055 | meanElo 997 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 57
+  [gen 40] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 40: archive 55.6% | bestElo 1055 | meanElo 997 | lib 4 | child 1W-9L-14D -> not inserted | apiCalls(cum) 58
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 47] retry also crashed - proceeding with corpse (2 consecutive; source head: "// A hybrid bot: aggressive pursuit + deterministic wandering + escape logic\nfun")
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 47: archive 58.3% | bestElo 1055 | meanElo 995 | lib 5 | child 0W-4L-20D -> INSERTED cell[0,2] | extracted tool "getPrimaryDirection" | apiCalls(cum) 61
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 49: archive 58.3% | bestElo 1055 | meanElo 995 | lib 5 | child 1W-23L-0D -> not inserted | apiCalls(cum) 62
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 51] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 50] child crashed in smoke test ("tick 224: lib is not defined") - retrying with error feedback
+  [gen 48] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 48: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 6W-0L-18D -> INSERTED cell[5,3] | apiCalls(cum) 62
+gen 51: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-17L-7D -> not inserted | apiCalls(cum) 64
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 50: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 66
+gen 52: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-13L-11D -> not inserted | apiCalls(cum) 67
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 53] child crashed in smoke test ("tick 36: lib is not defined") - retrying with error feedback
+gen 54: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 68
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 53] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safety: ensure lib exists\n  lib = lib && typeof ")
+gen 53: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 70
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 57] child crashed in smoke test ("tick 178: lib is not defined") - retrying with error feedback
+gen 55: archive 58.3% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 71
+  [gen 56] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+gen 57: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-10L-14D -> INSERTED cell[4,3] | apiCalls(cum) 73
+  [gen 58] child crashed in smoke test ("tick 2: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 56: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 2W-1L-21D -> INSERTED cell[5,4] | apiCalls(cum) 75
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 59] child crashed in smoke test ("tick 2: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 60: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-7L-17D -> not inserted | apiCalls(cum) 76
+  [gen 59] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: aggressive patrol with smart shooting, distance maintenance,\n// and ")
+gen 59: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 78
+gen 61: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-0L-24D -> INSERTED cell[0,5] | apiCalls(cum) 79
+gen 58: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 81
+  [gen 62] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [gen 64] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading 'x')") - retrying with error feedback
+  [gen 62] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Direction vectors\n  const dirs = {\n    N: {dx: 0")
+gen 62: archive 61.1% | bestElo 1059 | meanElo 996 | lib 5 | child 0W-23L-1D -> not inserted | apiCalls(cum) 83
+  [gen 63] child crashed in smoke test ("tick 2: Cannot read properties of undefined (reading '0')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 64: archive 61.1% | bestElo 1059 | meanElo 998 | lib 5 | child 4W-4L-16D -> INSERTED cell[0,4] | apiCalls(cum) 85
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 65: archive 61.1% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-4L-20D -> not inserted | apiCalls(cum) 86
+gen 66: archive 61.1% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-12L-12D -> not inserted | apiCalls(cum) 87
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 67] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 63: archive 61.1% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 89
+  [gen 68] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 69: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 2W-0L-22D -> INSERTED cell[4,5] (weird) | apiCalls(cum) 90
+  [gen 68] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bot that alternates between aggressive pursuit and defensive escape\n// depend")
+gen 68: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 92
+gen 70: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> INSERTED cell[0,0] | apiCalls(cum) 93
+gen 67: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-19L-5D -> not inserted | apiCalls(cum) 95
+  [gen 71] child crashed in smoke test ("tick 36: lib is not defined") - retrying with error feedback
+gen 72: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-12L-12D -> not inserted | apiCalls(cum) 96
+gen 71: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-7L-17D -> not inserted | apiCalls(cum) 98
+gen 73: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 99
+gen 74: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-4L-20D -> not inserted | apiCalls(cum) 100
+gen 75: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-16L-8D -> not inserted | apiCalls(cum) 101
+  [gen 76] child crashed in smoke test ("tick 182: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 77] child crashed in smoke test ("tick 184: lib is not defined") - retrying with error feedback
+  [gen 78] child crashed in smoke test ("tick 18: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 76] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Aggressive retreat + fire bot with deterministic tie breaking.\n// Uses librar")
+gen 76: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 103
+gen 77: archive 63.9% | bestElo 1059 | meanElo 998 | lib 5 | child 0W-13L-11D -> not inserted | apiCalls(cum) 105
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 80: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 4W-3L-17D -> INSERTED cell[1,0] (weird) | apiCalls(cum) 106
+  [gen 79] child crashed in smoke test ("tick 204: lib is not defined") - retrying with error feedback
+  [gen 78] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 78: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-20L-4D -> not inserted | apiCalls(cum) 108
+gen 81: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 109
+  [gen 79] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: patrol around arena centre, shoot when line‑of‑sight, and retreat wh")
+gen 79: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 111
+gen 82: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-11L-13D -> not inserted | apiCalls(cum) 112
+  [gen 83] child crashed in smoke test ("tick 241: lib is not defined") - retrying with error feedback
+gen 84: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 113
+  [gen 85] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 83] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Aggressive pursuit with wall‑aware pathing and adaptive shooting\nfunction act")
+gen 83: archive 63.9% | bestElo 1059 | meanElo 999 | lib 5 | child 0W-14L-10D -> not inserted | apiCalls(cum) 115
+gen 86: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 2W-4L-18D -> INSERTED cell[3,3] | apiCalls(cum) 116
+gen 87: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 117
+gen 85: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-4L-20D -> not inserted | apiCalls(cum) 119
+  [gen 88] child crashed in smoke test ("tick 8: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 89: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 4W-0L-20D -> not inserted | apiCalls(cum) 120
+  [gen 90] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+gen 88: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 3W-6L-15D -> not inserted | apiCalls(cum) 122
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 90: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 2W-1L-21D -> not inserted | apiCalls(cum) 124
+  [gen 91] child crashed in smoke test ("tick 224: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 93] child crashed in smoke test ("tick 223: lib is not defined") - retrying with error feedback
+gen 91: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 126
+gen 93: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-3L-21D -> not inserted | apiCalls(cum) 128
+gen 92: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-1L-23D -> not inserted | apiCalls(cum) 129
+  [gen 94] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 95: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-10L-14D -> not inserted | apiCalls(cum) 130
+  [gen 96] child crashed in smoke test ("tick 222: lib is not defined") - retrying with error feedback
+  [gen 94] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // small deterministic hash for pseudo‑randomness\n ")
+gen 94: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 132
+  [gen 97] child crashed in smoke test ("tick 24: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 97] LESSON CANDIDATE (pattern seen 5x): "Always initialize array variables before iterating; never destructure or spread an undefined value—check existence or provide a default empty array before using for…of or [...]." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 96: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 134
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 99] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 99] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dirVec = {N")
+gen 99: archive 63.9% | bestElo 1059 | meanElo 1000 | lib 5 | child 0W-24L-0D -> not inserted | apiCalls(cum) 136
+gen 98: archive 63.9% | bestElo 1059 | meanElo 1001 | lib 5 | child 3W-0L-21D -> INSERTED cell[2,4] | apiCalls(cum) 137
+gen 100: archive 66.7% | bestElo 1059 | meanElo 1001 | lib 6 | child 0W-0L-24D -> INSERTED cell[1,5] (weird) | extracted tool "shuffleDirections" | apiCalls(cum) 139
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 101: archive 66.7% | bestElo 1059 | meanElo 1001 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 140
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 102] child crashed in smoke test ("tick 0: isFree is not defined") - retrying with error feedback
+  [gen 103] child crashed in smoke test ("tick 18: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 102] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Safe property access\n  const me = state.you || {")
+gen 102: archive 66.7% | bestElo 1059 | meanElo 1001 | lib 6 | child 0W-13L-11D -> not inserted | apiCalls(cum) 142
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 104: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 3W-0L-21D -> INSERTED cell[0,4] (weird) | apiCalls(cum) 143
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 103] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // helper: deterministic seed from tick & position\n")
+gen 103: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-18L-6D -> not inserted | apiCalls(cum) 145
+  [gen 105] child crashed in smoke test ("tick 2: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 106] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 105: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 147
+  [gen 106] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: aggressively shoots when visible, otherwise wanders with\n")
+gen 106: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 149
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 107] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 108] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 108] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 108: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 151
+  [gen 109] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 109] LESSON CANDIDATE (pattern seen 5x): "Never mix `BigInt` with `Number`; convert all BigInt values to Number before arithmetic or use only BigInt constants (`0n, 1n`) and cast with `BigInt()` where needed." - running A/B trial
+  [gen 107] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  // Direction helpers\n  const dirs = ['N', 'E', 'S',")
+gen 107: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-17L-7D -> not inserted | apiCalls(cum) 153
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 110] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 42] LESSON REJECTED by trial (7/20 with vs 8/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Define all helper functions inside act or pass lib as an argument to nested functions; never reference lib outside act’s scope."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 42] LESSON CANDIDATE (pattern seen 42x): "Avoid declaring or accessing `lib` outside of `function act(state, lib)`; always keep `lib` local to act’s body and never refer to it globally or before act’s definition." - running A/B trial
+  [gen 110] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  // Directions and vectors\n  const dirs = ['N','E','")
+  [gen 110] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 110: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-22L-2D -> not inserted | apiCalls(cum) 155
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 111] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 111] retry also crashed - proceeding with corpse (6 consecutive; source head: "function act(state, lib) {\n  // deterministic hash for pseudo‑randomness\n  funct")
+  [gen 111] WARNING: 6 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 111: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 157
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 112] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 112] retry also crashed - proceeding with corpse (7 consecutive; source head: "// Hybrid bot: aggressive line‑of‑sight shooting + wall‑following patrol with\n//")
+  [gen 112] WARNING: 7 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 112: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 159
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 113] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 113] retry also crashed - proceeding with corpse (8 consecutive; source head: "function act(state, lib) {\n  // helpers\n  const dirs = ['N','E','S','W'];\n  cons")
+  [gen 113] WARNING: 8 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 113: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-17L-7D -> not inserted | apiCalls(cum) 161
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 114] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 114] retry also crashed - proceeding with corpse (9 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+  [gen 114] WARNING: 9 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 114: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 163
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 115] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 115] retry also crashed - proceeding with corpse (10 consecutive; source head: "function act(state, lib) {\n  // ----- helpers ----------------------------------")
+  [gen 115] WARNING: 10 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 115: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 165
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 116: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 166
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 117: archive 66.7% | bestElo 1059 | meanElo 1003 | lib 6 | child 4W-8L-12D -> not inserted | apiCalls(cum) 167
+  [gen 97] LESSON REJECTED by trial (15/20 with vs 17/20 without, p=0.3474) - helped but not significantly (p=0.3474 > 0.05): "Always initialize array variables before iterating; never destructure or spread an undefined value—check existence or provide a default empty array before using for…of or [...]."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 118] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 97: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-8L-16D -> INSERTED cell[0,1] | apiCalls(cum) 210
+  [gen 118] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = { N: ")
+gen 118: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 212
+  [gen 119] child crashed in smoke test ("tick 18: Cannot read properties of undefined (reading '0')") - retrying with error feedback
+  [gen 120] child crashed in smoke test ("tick 33: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 119] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // small helpers\n  const dirs = ['N', 'E', 'S', 'W'")
+gen 119: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 214
+  [gen 120] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 120: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 216
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 121] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 122] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 121: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-10L-14D -> not inserted | apiCalls(cum) 218
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 122] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const me = state.you;\n  const arena = state.arena;\n")
+gen 122: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-21L-3D -> not inserted | apiCalls(cum) 220
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 124] child crashed in smoke test ("tick 239: Cannot read properties of undefined (reading '0')") - retrying with error feedback
+  [gen 124] LESSON CANDIDATE (pattern seen 5x): "Never close over `state` in helper functions: define them as `const helper = (x,y)=> lib.isCellFree(x,y,arena,walls);` and pass `arena`/`walls` explicitly, not via state." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 123: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-4L-20D -> not inserted | apiCalls(cum) 221
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 125] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 125] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: check cell free using lib\n  const free =")
+gen 125: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-20L-4D -> not inserted | apiCalls(cum) 223
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 126] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 126] LESSON CANDIDATE (pattern seen 10x): "Always guard array operations: if (Array.isArray(arr)) { for (const x of arr) … } else { … } or default to []—never iterate over potentially undefined values." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 109] LESSON REJECTED by trial (13/20 with vs 14/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Never mix `BigInt` with `Number`; convert all BigInt values to Number before arithmetic or use only BigInt constants (`0n, 1n`) and cast with `BigInt()` where needed."
+  [gen 42] LESSON REJECTED by trial (6/20 with vs 6/20 without, p=0.6345) - did not beat its control: "Avoid declaring or accessing `lib` outside of `function act(state, lib)`; always keep `lib` local to act’s body and never refer to it globally or before act’s definition."
+  [gen 42] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Aggressive line‑of‑sight seeker with smart wall‑shielding\nfunction act(state,")
+gen 42: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 307
+gen 109: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-21L-3D -> not inserted | apiCalls(cum) 350
+  [gen 127] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 128] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 127] LESSON CANDIDATE (pattern seen 23x): "Always cast BigInt values to Number before arithmetic or array indexing: use `const x = Number(aBigInt)` and never mix `BigInt` with `Number` in the same expression." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 128] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // constants and helpers\n  const dirs = ['N', 'E', ")
+gen 128: archive 66.7% | bestElo 1059 | meanElo 1005 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 352
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 129] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+gen 129: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 4W-2L-18D -> INSERTED cell[4,3] | apiCalls(cum) 354
+  [gen 130] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 130] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic hash based on tick and position\n  ")
+gen 130: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 356
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 131] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 131: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 358
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 132: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 359
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 133: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-3L-21D -> not inserted | apiCalls(cum) 360
+  [gen 134] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 134] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, arena, tick } = state;\n\n")
+gen 134: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 362
+  [gen 135] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 124] LESSON REJECTED by trial (16/20 with vs 12/20 without, p=0.9588) - did not beat its control: "Never close over `state` in helper functions: define them as `const helper = (x,y)=> lib.isCellFree(x,y,arena,walls);` and pass `arena`/`walls` explicitly, not via state."
+  [gen 135] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Directions and helper deltas\n  const dirs = ['N'")
+gen 135: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-24L-0D -> not inserted | apiCalls(cum) 364
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 124: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 0W-0L-24D -> not inserted | apiCalls(cum) 407
+  [gen 126] LESSON REJECTED by trial (19/20 with vs 19/20 without, p=0.7564) - did not beat its control: "Always guard array operations: if (Array.isArray(arr)) { for (const x of arr) … } else { … } or default to []—never iterate over potentially undefined values."
+  [gen 126] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // deterministic 32‑bit hash\n  function hash(v) {\n ")
+gen 126: archive 66.7% | bestElo 1059 | meanElo 1008 | lib 6 | child 3W-21L-0D -> not inserted | apiCalls(cum) 450
+gen 137: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 6 | child 6W-6L-12D -> INSERTED cell[2,3] (weird) | apiCalls(cum) 451
+gen 136: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-0L-24D -> INSERTED cell[0,0] | extracted tool "getAdjOrNextLosDirection" | apiCalls(cum) 453
+  [gen 140] child crashed in smoke test ("tick 131: lib is not defined") - retrying with error feedback
+  [gen 138] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 140] LESSON CANDIDATE (pattern seen 47x): "Never use `lib` outside `function act`; pass it as a parameter to any helper or nest helpers inside `act` to keep `lib` in scope." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 139] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 139] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 139: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-20L-4D -> not inserted | apiCalls(cum) 455
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 138] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Helper: safe access to enemy\n  const enemy = sta")
+gen 138: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 457
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 142] child crashed in smoke test ("tick 2: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 141] child crashed in smoke test ("tick 206: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 142] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 142: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-14L-10D -> not inserted | apiCalls(cum) 459
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 143] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 141] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 141: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-18L-6D -> not inserted | apiCalls(cum) 461
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 143] retry also crashed - proceeding with corpse (5 consecutive; source head: "function act(state, lib) {\n  // Directions\n  const DIRS = ['N','E','S','W'];\n  c")
+  [gen 143] WARNING: 5 consecutive invalid children - the mutator is in a death spiral; consider stopping and inspecting.
+gen 143: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 463
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 144] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 145] child crashed in smoke test ("tick 291: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 145: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 5W-3L-16D -> not inserted | apiCalls(cum) 465
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 144] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot – distance‑maintaining shooter + wall‑following patrol\nfun")
+gen 144: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 467
+  [gen 146] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 146] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Direction helpers\n  const dirs = ['N','E','S','W")
+gen 146: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 469
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 148] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 148: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 4W-4L-16D -> not inserted | apiCalls(cum) 471
+  [gen 147] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 127] LESSON REJECTED by trial (17/20 with vs 18/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always cast BigInt values to Number before arithmetic or array indexing: use `const x = Number(aBigInt)` and never mix `BigInt` with `Number` in the same expression."
+  [gen 147] LESSON CANDIDATE (pattern seen 43x): "Never mix BigInt and Number arithmetic—use `const tick = BigInt(state.tick)` and convert all values with `BigInt()` before adding/subtracting." - running A/B trial
+  [gen 149] child crashed in smoke test ("tick 55: lib is not defined") - retrying with error feedback
+gen 127: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 514
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 149] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: A* pursuit with defensive escape and deterministic wandering\nfunc")
+gen 149: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 516
+  [gen 150] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 150] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 150: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 518
+  [gen 151] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 152] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+gen 151: archive 66.7% | bestElo 1059 | meanElo 1009 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 520
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 152: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-1L-23D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 522
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 154] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 154] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 154: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 524
+  [gen 153] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 155] child crashed in smoke test ("tick 18: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 153] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 153: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-20L-4D -> not inserted | apiCalls(cum) 526
+  [gen 155] retry also crashed - proceeding with corpse (3 consecutive; source head: "// Evolutionary child bot – “Wall‑Shadow”\nfunction act(state, lib) {\n  // Destru")
+gen 155: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 528
+  [gen 156] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+gen 157: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 529
+  [gen 156] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 156: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-20L-4D -> not inserted | apiCalls(cum) 531
+  [gen 158] child crashed in smoke test ("tick 18: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 159: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-18L-6D -> not inserted | apiCalls(cum) 532
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 158: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 534
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 160] child crashed in smoke test ("tick 18: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 161] child crashed in smoke test ("tick 225: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 161] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic pseudo‑random from tick and positi")
+gen 161: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 536
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 162] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 160: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-13L-11D -> not inserted | apiCalls(cum) 538
+  [gen 162] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Ensure safe property access\n  const you = state.")
+gen 162: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 540
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 163] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+gen 164: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 541
+  [gen 163] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: aggressive chase with wall‑following fallback and smart escapes\nf")
+gen 163: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> INSERTED cell[0,5] | apiCalls(cum) 543
+gen 165: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 544
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 166] child crashed in smoke test ("tick 0: Script execution timed out after 10ms") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 167] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 166] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 166: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-20L-4D -> not inserted | apiCalls(cum) 546
+gen 167: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 548
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 169: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 549
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 170] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 170] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New Bot – “Wall‑Sculptor”\nfunction act(state, lib) {\n  const { you, enemy, wa")
+gen 170: archive 66.7% | bestElo 1059 | meanElo 1010 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 551
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 168] child crashed in smoke test ("tick 0: best is not defined") - retrying with error feedback
+gen 171: archive 69.4% | bestElo 1059 | meanElo 1006 | lib 7 | child 2W-14L-8D -> INSERTED cell[2,2] (weird) | apiCalls(cum) 552
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 168] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: uses walls for cover, flees when close, otherwise pursues.\n// Fol")
+gen 168: archive 69.4% | bestElo 1059 | meanElo 1006 | lib 7 | child 0W-18L-6D -> not inserted | apiCalls(cum) 554
+  [gen 172] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 173] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 173] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n ")
+gen 173: archive 69.4% | bestElo 1059 | meanElo 1006 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 556
+gen 172: archive 69.4% | bestElo 1059 | meanElo 1006 | lib 7 | child 0W-8L-16D -> not inserted | apiCalls(cum) 558
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 174] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 174] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Alien mirror bot: always move opposite of enemy, wander to a random corner wh")
+gen 174: archive 69.4% | bestElo 1059 | meanElo 1006 | lib 7 | child 3W-9L-12D -> not inserted | apiCalls(cum) 560
+  [gen 140] LESSON REJECTED by trial (18/20 with vs 17/20 without, p=0.8292) - did not beat its control: "Never use `lib` outside `function act`; pass it as a parameter to any helper or nest helpers inside `act` to keep `lib` in scope."
+  [gen 175] child crashed in smoke test ("tick 34: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 140] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Alien bot: mirror‑corner pursuit with defensive escape\nfunction act(state, li")
+  [gen 176] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 175] LESSON CANDIDATE (pattern seen 63x): "Declare every helper function inside `act` or pass `lib` as an argument—never call `lib` outside of `act`’s body. Use `function helper(lib){ … }` and call it as `helper(lib)` from `act`." - running A/B trial
+gen 140: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-19L-5D -> INSERTED cell[4,2] (weird) | extracted tool "getMirrorCorner" | apiCalls(cum) 604
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 176: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-3L-21D -> not inserted | apiCalls(cum) 606
+gen 177: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-1L-23D -> not inserted | apiCalls(cum) 607
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 179] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+gen 178: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-14L-10D -> not inserted | apiCalls(cum) 608
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 179] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bold hybrid: Mirror‑guided pursuit with defensive escape circles\nfunction act")
+gen 179: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 610
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 180] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 180] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // safe guards\n  const me = state.you;\n  const aren")
+gen 180: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 612
+gen 181: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 613
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 183] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 182: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-12L-12D -> not inserted | apiCalls(cum) 614
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 183] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 183: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 616
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 184] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 185] child crashed in smoke test ("tick 183: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 185: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> not inserted | apiCalls(cum) 618
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 184: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 620
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 186] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 187] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 187: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-7L-17D -> not inserted | apiCalls(cum) 622
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 186] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid: aggressive pursuit + corner lure + wall‑aware escape\nfunction act(sta")
+gen 186: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 624
+  [gen 188] child crashed in smoke test ("tick 114: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 189] child crashed in smoke test ("tick 18: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 188: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 626
+  [gen 189] LESSON CANDIDATE (pattern seen 15x): "Always return a value from helper functions and guard iterables with explicit checks; avoid using undefined variables in for‑of loops by validating before iteration." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 190] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 147] LESSON REJECTED by trial (14/20 with vs 12/20 without, p=0.8399) - did not beat its control: "Never mix BigInt and Number arithmetic—use `const tick = BigInt(state.tick)` and convert all values with `BigInt()` before adding/subtracting."
+  [gen 147] retry also crashed - proceeding with corpse (0 consecutive; source head: "// Alien reflex bot: uses mirrored moves and deterministic wander\nfunction act(s")
+gen 147: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 669
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 191] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 191] LESSON CANDIDATE (pattern seen 71x): "Never mix Number and BigInt in arithmetic; cast BigInt to Number with Number() or use only Number, and avoid literals ending with n in expressions that involve Numbers." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 190] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // constants\n  const DIRS = ['N', 'E', 'S', 'W'];\n ")
+gen 190: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-7L-17D -> not inserted | apiCalls(cum) 671
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 192] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 192] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // small deterministic hash (no Math.random)\n  func")
+gen 192: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 673
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 193: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-22L-2D -> not inserted | apiCalls(cum) 674
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 194] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 194: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 676
+  [gen 195] child crashed in smoke test ("tick 16: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 195] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 195: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 678
+  [gen 196] child crashed in smoke test ("tick 105: lib is not defined") - retrying with error feedback
+gen 196: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> INSERTED cell[0,5] (weird) | apiCalls(cum) 680
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 197] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 197] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 197: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-9L-15D -> not inserted | apiCalls(cum) 682
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 198] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 198] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Bot that keeps a safe distance by mirroring the enemy across the arena and\n//")
+gen 198: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-14L-10D -> not inserted | apiCalls(cum) 684
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 199: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-3L-21D -> not inserted | apiCalls(cum) 685
+  [gen 200] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 200] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helper: directional delta\n  const delta = { N: {")
+gen 200: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-20L-4D -> not inserted | apiCalls(cum) 687
+  [gen 201] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+gen 201: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 689
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 202] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 202: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 691
+gen 203: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-14L-10D -> not inserted | apiCalls(cum) 692
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 175] LESSON REJECTED by trial (14/20 with vs 14/20 without, p=0.6345) - did not beat its control: "Declare every helper function inside `act` or pass `lib` as an argument—never call `lib` outside of `act`’s body. Use `function helper(lib){ … }` and call it as `helper(lib)` from `act`."
+gen 204: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-18L-6D -> not inserted | apiCalls(cum) 693
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 175: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 2W-0L-22D -> not inserted | apiCalls(cum) 736
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 206] child crashed in smoke test ("tick 268: lib is not defined") - retrying with error feedback
+  [gen 206] LESSON CANDIDATE (pattern seen 80x): "Always use lib only via the act(state, lib) parameters inside act’s body—don’t hoist helpers that reference lib or create a global lib variable." - running A/B trial
+  [gen 205] child crashed in smoke test ("tick 18: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 189] LESSON REJECTED by trial (19/20 with vs 19/20 without, p=0.7564) - did not beat its control: "Always return a value from helper functions and guard iterables with explicit checks; avoid using undefined variables in for‑of loops by validating before iteration."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 189] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bold hybrid bot: Mirror‑corner pursuit + opportunistic firing + wall‑aware es")
+gen 189: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 779
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 205] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 205: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 781
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 208: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 2W-3L-19D -> not inserted | apiCalls(cum) 782
+  [gen 207] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 207] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // helper: deterministic hash for optional shufflin")
+gen 207: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 784
+  [gen 209] child crashed in smoke test ("tick 17: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 210: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-21L-3D -> not inserted | apiCalls(cum) 785
+gen 209: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-18L-6D -> not inserted | apiCalls(cum) 787
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 211: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 788
+  [gen 212] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 213] child crashed in smoke test ("tick 16: Cannot read properties of undefined (reading '0')") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 212: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 6W-6L-12D -> not inserted | apiCalls(cum) 790
+  [gen 213] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New generation bot: uses walls for cover, keeps safe distance, and mirrors\n//")
+gen 213: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 792
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 214] child crashed in smoke test ("tick 18: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 191] LESSON REJECTED by trial (9/20 with vs 10/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Never mix Number and BigInt in arithmetic; cast BigInt to Number with Number() or use only Number, and avoid literals ending with n in expressions that involve Numbers."
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 214] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const you = state.you;\n  const enemy = state.enemy;")
+gen 214: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 794
+  [gen 215] child crashed in smoke test ("tick 160: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 215: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> not inserted | apiCalls(cum) 796
+  [gen 216] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 216] LESSON CANDIDATE (pattern seen 85x): "Always cast BigInt operands to Number before arithmetic: `const val = Number(bigInt) + Number(other);` never mix BigInt and Number directly in calculations." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 191] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid Wall‑Aware / Mirror Bot – “Mirror Lattice”\nfunction act(state, lib) {\n")
+gen 191: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 839
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 217: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 4W-6L-14D -> not inserted | apiCalls(cum) 840
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 219] child crashed in smoke test ("tick 258: lib is not defined") - retrying with error feedback
+gen 218: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> not inserted | apiCalls(cum) 841
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 219: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 843
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 221: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-3L-21D -> not inserted | apiCalls(cum) 844
+gen 220: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 3W-10L-11D -> not inserted | apiCalls(cum) 845
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 222: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-3L-21D -> not inserted | apiCalls(cum) 846
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 223: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 847
+  [gen 224] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 225: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> not inserted | apiCalls(cum) 848
+gen 224: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 850
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 226: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 851
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 227: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 852
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 228: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 853
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 229] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+gen 230: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 4W-7L-13D -> not inserted | apiCalls(cum) 854
+  [gen 229] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 229: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-22L-2D -> not inserted | apiCalls(cum) 856
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 231] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 232] child crashed in smoke test ("tick 2: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 231] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Safe helpers\n  const isFree = (x, y) => lib.isCe")
+gen 231: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 858
+gen 232: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 860
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 233] child crashed in smoke test ("tick 245: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 234] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+gen 233: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-0L-24D -> not inserted | apiCalls(cum) 862
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 234: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 864
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 236] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 235] child crashed in smoke test ("tick 14: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 235] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Bot: Lurker‑Scout\n// Combines aggressive fire with evasive movement, using li")
+gen 235: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-20L-4D -> not inserted | apiCalls(cum) 866
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 237: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-12L-12D -> not inserted | apiCalls(cum) 867
+gen 236: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-16L-8D -> not inserted | apiCalls(cum) 869
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 238: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 870
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 240] child crashed in smoke test ("tick 10: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 239] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 240: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 872
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 241] child crashed in smoke test ("tick 12: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 239] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // basic constants\n  const dirs = ['N', 'E', 'S', '")
+gen 239: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 874
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 241] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // helpers ----------------------------------------")
+gen 241: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 876
+gen 242: archive 72.2% | bestElo 1059 | meanElo 999 | lib 8 | child 0W-11L-13D -> not inserted | apiCalls(cum) 877
+  [gen 243] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 244: archive 75.0% | bestElo 1059 | meanElo 999 | lib 9 | child 1W-0L-23D -> INSERTED cell[5,5] | extracted tool "getFreeDirection" | apiCalls(cum) 879
+  [gen 243] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Hybrid bot: Mirror‑corner pursuit + wall corridor roaming, defensive fire\nfun")
+gen 243: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-17L-7D -> INSERTED cell[4,2] | apiCalls(cum) 881
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 245] child crashed in smoke test ("tick 19: lib is not defined") - retrying with error feedback
+  [gen 246] child crashed in smoke test ("tick 12: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 245: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-15L-9D -> not inserted | apiCalls(cum) 883
+  [gen 246] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const you = state.you;\n  const enemy = state.enemy;")
+gen 246: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-20L-4D -> not inserted | apiCalls(cum) 885
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 247] child crashed in smoke test ("tick 18: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 248: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-11L-13D -> not inserted | apiCalls(cum) 886
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 247] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic 32‑bit hash based on tick and posi")
+gen 247: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-24L-0D -> not inserted | apiCalls(cum) 888
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 249] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 250: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-4L-20D -> not inserted | apiCalls(cum) 889
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 206] LESSON REJECTED by trial (15/20 with vs 9/20 without, p=0.9888) - did not beat its control: "Always use lib only via the act(state, lib) parameters inside act’s body—don’t hoist helpers that reference lib or create a global lib variable."
+gen 251: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-14L-10D -> not inserted | apiCalls(cum) 890
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 249] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N','E','S','W'];\n  const dxy = {N:[0")
+gen 249: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-7L-17D -> not inserted | apiCalls(cum) 892
+  [gen 252] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 206] LESSON CANDIDATE (pattern seen 92x): "Always declare `const lib = {};` or pass it via `module.exports = { act, lib };`—don’t reference a global `lib` inside `act`; keep it scoped or imported explicitly." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 253: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-11L-13D -> not inserted | apiCalls(cum) 893
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 254: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 1W-7L-16D -> not inserted | apiCalls(cum) 894
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 252] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Aggressive mirror‑retreat bot with deterministic “random” wandering\nfunction ")
+gen 252: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-24L-0D -> not inserted | apiCalls(cum) 896
+  [gen 255] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 256] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [gen 256] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // Guard against missing properties\n  const you = s")
+gen 256: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-24L-0D -> not inserted | apiCalls(cum) 898
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 257: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 4W-0L-20D -> INSERTED cell[0,5] | apiCalls(cum) 899
+  [gen 255] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // constants\n  const dirs = ['N','E','S','W'];\n  co")
+gen 255: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-7L-17D -> not inserted | apiCalls(cum) 901
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 258] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+  [gen 259] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 259: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-9L-15D -> not inserted | apiCalls(cum) 903
+  [gen 258] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // constants\n  const DIRS = ['N', 'E', 'S', 'W'];\n ")
+gen 258: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-0L-24D -> not inserted | apiCalls(cum) 905
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [gen 260] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 216] LESSON REJECTED by trial (10/20 with vs 10/20 without, p=0.6238) - did not beat its control: "Always cast BigInt operands to Number before arithmetic: `const val = Number(bigInt) + Number(other);` never mix BigInt and Number directly in calculations."
+gen 261: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-1L-23D -> not inserted | apiCalls(cum) 906
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 216] LESSON CANDIDATE (pattern seen 107x): "Always keep numeric calculations in plain Number, not BigInt; never write literals like 1n, or use BigInt arithmetic with Numbers – convert with Number() first." - running A/B trial
+  [gen 260] LESSON CANDIDATE (pattern seen 20x): "Always declare constants before use and never destructure or iterate over a variable that may be undefined—use `for (const d of DIRS) { … }` after explicitly defining `DIRS` in act’s scope." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 262: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-1L-23D -> not inserted | apiCalls(cum) 907
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 263] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 263] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  const { you, enemy, walls, tick, arena } = state;\n\n")
+gen 263: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-13L-11D -> not inserted | apiCalls(cum) 909
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 264] child crashed in smoke test ("tick 209: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 264: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 2W-9L-13D -> not inserted | apiCalls(cum) 911
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 265] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+gen 265: archive 75.0% | bestElo 1059 | meanElo 1001 | lib 9 | child 0W-1L-23D -> not inserted | apiCalls(cum) 913
+  [gen 216] mutate call failed (groq openai/gpt-oss-20b HTTP 429 after 4 retries (rate limit or outage)); falling back to mock for this generation (1/3 consecutive failures)
+gen 216: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 9 | child 4W-7L-13D -> INSERTED cell[4,0] (weird) | apiCalls(cum) 956
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 266] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 266] LESSON CANDIDATE (pattern seen 110x): "Always cast numbers to Number before arithmetic with BigInt: use `Number(a) + Number(b)` or `BigInt(a) + BigInt(b)`, never mix types in a single expression." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 267: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 9 | child 0W-7L-17D -> not inserted | apiCalls(cum) 957
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 268: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 9 | child 0W-15L-9D -> not inserted | apiCalls(cum) 958
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 269: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 1W-1L-22D -> INSERTED cell[5,5] (weird) | extracted tool "bestMoveTowards" | apiCalls(cum) 960
+  [gen 270] child crashed in smoke test ("tick 18: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 270] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic hash from numbers\n  function hash3")
+gen 270: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 962
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 271] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 271] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // constants\n  const dirs = ['N','E','S','W'];\n  co")
+gen 271: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 964
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 272: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 4W-7L-13D -> not inserted | apiCalls(cum) 965
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+gen 273: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-7L-17D -> not inserted | apiCalls(cum) 966
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 274] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 274] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---------- Safety helpers ----------\n  const isF")
+gen 274: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 968
+  [gen 275] child crashed in smoke test ("tick 222: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 275: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 970
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 276] child crashed in smoke test ("tick 295: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 276] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Enhanced bot: aggressive with line‑of‑sight shooting, wall‑aware pathing,\n// ")
+gen 276: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-10L-14D -> not inserted | apiCalls(cum) 972
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 277: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 973
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 278] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 278: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-10L-14D -> not inserted | apiCalls(cum) 975
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 279] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 206] LESSON REJECTED by trial (12/20 with vs 14/20 without, p=0.3705) - helped but not significantly (p=0.3705 > 0.05): "Always declare `const lib = {};` or pass it via `module.exports = { act, lib };`—don’t reference a global `lib` inside `act`; keep it scoped or imported explicitly."
+  [gen 206] retry also crashed - proceeding with corpse (0 consecutive; source head: "// Hybrid escape‑shoot bot with mirror corner strategy\nfunction act(state, lib) ")
+gen 206: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-14L-10D -> not inserted | apiCalls(cum) 1059
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 279] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // helper: check cell free\n  function free(x, y) {\n")
+gen 279: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-21L-3D -> not inserted | apiCalls(cum) 1061
+gen 281: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 1062
+gen 280: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-10L-14D -> not inserted | apiCalls(cum) 1063
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 282: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-17L-7D -> not inserted | apiCalls(cum) 1064
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+gen 284: archive 77.8% | bestElo 1059 | meanElo 1000 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 1065
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 283] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 285] child crashed in smoke test ("tick 18: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 285] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // basic helpers\n  const dirs = ['N','E','S','W'];\n")
+gen 285: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-18L-6D -> INSERTED cell[3,2] | apiCalls(cum) 1067
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 283: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 1069
+  [gen 260] LESSON REJECTED by trial (10/20 with vs 11/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always declare constants before use and never destructure or iterate over a variable that may be undefined—use `for (const d of DIRS) { … }` after explicitly defining `DIRS` in act’s scope."
+  [gen 260] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // Direction deltas\n  const DIRS = [\n    { name: 'N")
+gen 260: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1112
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 286: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-9L-15D -> not inserted | apiCalls(cum) 1113
+  [gen 288] child crashed in smoke test ("tick 278: lib is not defined") - retrying with error feedback
+gen 287: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-12L-12D -> not inserted | apiCalls(cum) 1114
+  [gen 288] LESSON CANDIDATE (pattern seen 103x): "Declare helpers inside `act` or pass `lib` to them; never reference `lib` outside `act`’s body, else it will be undefined on subsequent calls." - running A/B trial
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 289: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 4W-12L-8D -> not inserted | apiCalls(cum) 1115
+  [gen 290] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 291: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-2L-22D -> not inserted | apiCalls(cum) 1116
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 290: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 4W-6L-14D -> not inserted | apiCalls(cum) 1118
+gen 292: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-7L-17D -> not inserted | apiCalls(cum) 1119
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 293] child crashed in smoke test ("tick 206: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 294] child crashed in smoke test ("tick 29: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 293] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // defensive defaults\n  const you = state.you || {x")
+gen 293: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1121
+  [groq] HTTP 429, backing off 1s (attempt 2/4)
+  [gen 295] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+  [gen 294] retry also crashed - proceeding with corpse (2 consecutive; source head: "// Evolutionary hybrid bot: mirror‑crawling and opportunistic shooting\nfunction ")
+gen 294: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-20L-4D -> not inserted | apiCalls(cum) 1123
+  [groq] HTTP 429, backing off 1s (attempt 3/4)
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+  [gen 295] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const dirs = ['N', 'E', 'S', 'W'];\n  const dxy = { ")
+gen 295: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-6L-18D -> not inserted | apiCalls(cum) 1125
+  [gen 296] child crashed in smoke test ("tick 230: lib is not defined") - retrying with error feedback
+  [groq] HTTP 429, backing off 1s (attempt 4/4)
+  [gen 296] retry also crashed - proceeding with corpse (4 consecutive; source head: "function act(state, lib) {\n  // Direction helpers\n  const DIRS = [\n    { name: '")
+gen 296: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-24L-0D -> not inserted | apiCalls(cum) 1127
+gen 297: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 1128
+  [groq] HTTP 429, backing off 1s (attempt 1/4)
+gen 298: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 1W-9L-14D -> not inserted | apiCalls(cum) 1129
+gen 299: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 1W-10L-13D -> not inserted | apiCalls(cum) 1130
+gen 300: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-0L-24D -> not inserted | apiCalls(cum) 1131
+  [gen 266] LESSON REJECTED by trial (14/20 with vs 15/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always cast numbers to Number before arithmetic with BigInt: use `Number(a) + Number(b)` or `BigInt(a) + BigInt(b)`, never mix types in a single expression."
+  [gen 266] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Helpers\n  const isFree = (x, y) => lib.isCellFre")
+gen 266: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-13L-11D -> not inserted | apiCalls(cum) 1174
+  [gen 288] LESSON REJECTED by trial (6/20 with vs 5/20 without, p=0.7599) - did not beat its control: "Declare helpers inside `act` or pass `lib` to them; never reference `lib` outside `act`’s body, else it will be undefined on subsequent calls."
+gen 288: archive 80.6% | bestElo 1059 | meanElo 995 | lib 10 | child 0W-1L-23D -> not inserted | apiCalls(cum) 1217
+
+=== evolve summary ===
+{
+  "generationsRun": 300,
+  "coverage": 0.8055555555555556,
+  "bestElo": 1059.3322258900096,
+  "meanElo": 994.5589377175072,
+  "libSize": 10,
+  "lessonsLedger": [],
+  "smokeCrashesThisSession": 273,
+  "apiCallsMade": 1217,
+  "matchesRun": 7200,
+  "spend": {
+    "engine": "groq",
+    "model": "openai/gpt-oss-20b",
+    "calls": 1223,
+    "promptTokens": 3132256,
+    "completionTokens": 1130896,
+    "totalTokens": 4263152,
+    "byKind": {
+      "mutate": {
+        "calls": 1194,
+        "promptTokens": 3113903,
+        "completionTokens": 1125160
+      },
+      "extract": {
+        "calls": 10,
+        "promptTokens": 11830,
+        "completionTokens": 3062
+      },
+      "lesson": {
+        "calls": 19,
+        "promptTokens": 6523,
+        "completionTokens": 2674
+      }
+    },
+    "rates": {
+      "inPerMTok": 0.075,
+      "outPerMTok": 0.3,
+      "cachedInputDiscount": 0.5
+    },
+    "costUpperBoundUSD": 0.5742,
+    "costLowerBoundUSD": 0.4567,
+    "note": "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
+  }
+}

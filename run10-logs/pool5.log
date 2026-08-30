@@ -1,0 +1,463 @@
+ratchet-lab evolve: generations 1-300 (engine=groq), concurrency=4, maps=3, runDir=/Users/godfrey/Documents/ratchet-lab/data-run10-20b5
+gen 2: archive 13.9% | bestElo 1000 | meanElo 1000 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 1
+gen 1: archive 13.9% | bestElo 1000 | meanElo 1000 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 2
+gen 3: archive 16.7% | bestElo 1000 | meanElo 992 | lib 0 | child 0W-6L-18D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 3
+gen 4: archive 16.7% | bestElo 1003 | meanElo 1001 | lib 0 | child 1W-1L-22D -> INSERTED cell[1,4] | apiCalls(cum) 4
+gen 5: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-0L-24D -> INSERTED cell[0,4] (weird) | apiCalls(cum) 5
+gen 7: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-1L-23D -> not inserted | apiCalls(cum) 6
+gen 6: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-4L-20D -> not inserted | apiCalls(cum) 7
+gen 8: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 2W-4L-18D -> not inserted | apiCalls(cum) 8
+gen 9: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-4L-20D -> not inserted | apiCalls(cum) 9
+  [gen 10] child crashed in smoke test ("tick 25: state is not defined") - retrying with error feedback
+  [gen 12] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 11: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-1L-23D -> not inserted | apiCalls(cum) 10
+gen 10: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 12
+gen 13: archive 19.4% | bestElo 1003 | meanElo 1000 | lib 0 | child 0W-0L-24D -> not inserted | apiCalls(cum) 13
+gen 14: archive 22.2% | bestElo 1003 | meanElo 999 | lib 0 | child 2W-4L-18D -> INSERTED cell[1,3] | apiCalls(cum) 14
+gen 15: archive 22.2% | bestElo 1003 | meanElo 999 | lib 0 | child 0W-1L-23D -> not inserted | apiCalls(cum) 15
+  [gen 16] child crashed in smoke test ("tick 224: state is not defined") - retrying with error feedback
+gen 17: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 0 | child 0W-2L-22D -> not inserted | apiCalls(cum) 16
+gen 12: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 3W-0L-21D -> INSERTED cell[1,3] | extracted tool "clearLine" | apiCalls(cum) 19
+gen 16: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 0W-4L-20D -> not inserted | apiCalls(cum) 21
+gen 18: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 1W-1L-22D -> INSERTED cell[1,4] | apiCalls(cum) 22
+  [gen 20] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+gen 19: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 0W-6L-18D -> not inserted | apiCalls(cum) 23
+gen 22: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 0W-4L-20D -> not inserted | apiCalls(cum) 24
+gen 21: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 0W-13L-11D -> not inserted | apiCalls(cum) 25
+gen 20: archive 22.2% | bestElo 1026 | meanElo 1004 | lib 1 | child 0W-4L-20D -> not inserted | apiCalls(cum) 27
+gen 25: archive 27.8% | bestElo 1026 | meanElo 983 | lib 1 | child 0W-19L-5D -> INSERTED cell[0,3] | apiCalls(cum) 28
+gen 26: archive 27.8% | bestElo 1026 | meanElo 983 | lib 1 | child 0W-1L-23D -> not inserted | apiCalls(cum) 29
+gen 23: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 1W-6L-17D -> INSERTED cell[0,1] | extracted tool "manhattanDistance" | apiCalls(cum) 31
+gen 24: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-3L-21D -> not inserted | apiCalls(cum) 32
+gen 27: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-5L-19D -> not inserted | apiCalls(cum) 33
+gen 28: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-0L-24D -> INSERTED cell[0,5] (weird) | apiCalls(cum) 34
+gen 29: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-0L-24D -> not inserted | apiCalls(cum) 35
+gen 30: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-15L-9D -> not inserted | apiCalls(cum) 36
+gen 31: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-6L-18D -> not inserted | apiCalls(cum) 37
+gen 34: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-3L-21D -> not inserted | apiCalls(cum) 38
+gen 32: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-5L-19D -> not inserted | apiCalls(cum) 39
+gen 33: archive 27.8% | bestElo 1026 | meanElo 983 | lib 2 | child 0W-8L-16D -> not inserted | apiCalls(cum) 40
+gen 35: archive 27.8% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-9L-15D -> INSERTED cell[0,3] | apiCalls(cum) 41
+  [gen 37] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'some')") - retrying with error feedback
+  [gen 36] child crashed in smoke test ("tick 0: state is not defined") - retrying with error feedback
+gen 38: archive 27.8% | bestElo 1026 | meanElo 991 | lib 2 | child 3W-7L-14D -> not inserted | apiCalls(cum) 42
+  [gen 39] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 37: archive 27.8% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-3L-21D -> not inserted | apiCalls(cum) 44
+gen 39: archive 27.8% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-6L-18D -> not inserted | apiCalls(cum) 46
+gen 36: archive 27.8% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-4L-20D -> not inserted | apiCalls(cum) 48
+gen 41: archive 30.6% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-2L-22D -> INSERTED cell[0,1] | apiCalls(cum) 49
+gen 42: archive 30.6% | bestElo 1026 | meanElo 991 | lib 2 | child 0W-2L-22D -> not inserted | apiCalls(cum) 50
+gen 40: archive 30.6% | bestElo 1026 | meanElo 991 | lib 3 | child 0W-3L-21D -> INSERTED cell[0,2] | extracted tool "bestMoveTowards" | apiCalls(cum) 52
+gen 43: archive 30.6% | bestElo 1026 | meanElo 991 | lib 3 | child 0W-6L-18D -> not inserted | apiCalls(cum) 53
+gen 46: archive 30.6% | bestElo 1026 | meanElo 991 | lib 3 | child 4W-9L-11D -> not inserted | apiCalls(cum) 54
+gen 44: archive 30.6% | bestElo 1026 | meanElo 996 | lib 3 | child 0W-2L-22D -> INSERTED cell[0,3] | apiCalls(cum) 55
+gen 45: archive 30.6% | bestElo 1026 | meanElo 996 | lib 3 | child 0W-3L-21D -> not inserted | apiCalls(cum) 56
+gen 47: archive 30.6% | bestElo 1026 | meanElo 996 | lib 3 | child 0W-2L-22D -> not inserted | apiCalls(cum) 57
+  [gen 50] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 49: archive 30.6% | bestElo 1026 | meanElo 999 | lib 3 | child 0W-7L-17D -> not inserted | apiCalls(cum) 58
+gen 48: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 3W-2L-19D -> INSERTED cell[0,3] (weird) | extracted tool "safeOrthogonalMoves" | apiCalls(cum) 60
+gen 50: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 62
+  [gen 51] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'dx')") - retrying with error feedback
+gen 52: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 63
+  [gen 51] LESSON CANDIDATE (pattern seen 5x): "Never access `state` outside `act`; instead declare `wallSet` inside `act` or use `lib.state` for global data—keep all state references within the function signature." - running A/B trial
+  [gen 54] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 53: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 64
+gen 55: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 65
+gen 56: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-0L-24D -> not inserted | apiCalls(cum) 66
+  [gen 54] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // ---------- constants ----------\n  const dirs = [")
+gen 54: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 68
+gen 57: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 69
+  [gen 59] child crashed in smoke test ("tick 0: Cannot mix BigInt and other types, use explicit conversions") - retrying with error feedback
+gen 58: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 70
+gen 59: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 72
+gen 61: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-8L-16D -> not inserted | apiCalls(cum) 73
+gen 60: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 74
+gen 62: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 75
+gen 63: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 76
+  [gen 65] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 66: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 2W-17L-5D -> not inserted | apiCalls(cum) 77
+gen 64: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 78
+gen 65: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 80
+gen 67: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-19L-5D -> not inserted | apiCalls(cum) 81
+  [gen 68] child crashed in smoke test ("tick 0: walls is not defined") - retrying with error feedback
+gen 70: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 82
+gen 69: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 83
+gen 68: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 85
+gen 71: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 86
+gen 73: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 87
+gen 72: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 88
+gen 74: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 89
+  [gen 75] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 75] LESSON CANDIDATE (pattern seen 5x): "Always guard against undefined before looping: `for (const x of (obj?.iterable ?? [])) {…}` or `if (Array.isArray(obj))`. Never directly destructure or iterate uninitialized variables." - running A/B trial
+  [gen 76] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'dx')") - retrying with error feedback
+  [gen 77] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 76: archive 30.6% | bestElo 1026 | meanElo 999 | lib 4 | child 0W-17L-7D -> not inserted | apiCalls(cum) 91
+gen 77: archive 33.3% | bestElo 1026 | meanElo 998 | lib 4 | child 0W-2L-22D -> INSERTED cell[1,0] | apiCalls(cum) 93
+gen 78: archive 33.3% | bestElo 1026 | meanElo 998 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 94
+gen 79: archive 33.3% | bestElo 1026 | meanElo 998 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 95
+gen 80: archive 33.3% | bestElo 1026 | meanElo 998 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 96
+gen 81: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 3W-2L-19D -> INSERTED cell[0,5] (weird) | apiCalls(cum) 97
+gen 82: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 3W-6L-15D -> not inserted | apiCalls(cum) 98
+gen 83: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 99
+gen 84: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 100
+gen 85: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 3W-9L-12D -> not inserted | apiCalls(cum) 101
+gen 86: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 102
+gen 87: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 103
+gen 88: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-11L-13D -> not inserted | apiCalls(cum) 104
+gen 89: archive 33.3% | bestElo 1026 | meanElo 1000 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 105
+gen 90: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 3W-2L-19D -> INSERTED cell[1,0] | apiCalls(cum) 106
+  [gen 91] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 92: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 107
+  [gen 91] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: \"LineGuard\" – always keep line of sight when possible, otherwise mov")
+gen 91: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 109
+gen 93: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 110
+gen 94: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 111
+gen 96: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 112
+gen 95: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 113
+gen 97: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 114
+gen 98: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 115
+gen 99: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 116
+  [gen 100] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 101: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-0L-24D -> INSERTED cell[0,0] | apiCalls(cum) 117
+gen 100: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-7L-17D -> not inserted | apiCalls(cum) 119
+gen 102: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 120
+  [gen 103] child crashed in smoke test ("tick 16: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 104: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 121
+gen 103: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 2W-6L-16D -> not inserted | apiCalls(cum) 123
+gen 105: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 124
+  [gen 106] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 106: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 126
+gen 107: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 127
+gen 108: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 128
+  [gen 109] child crashed in smoke test ("tick 0: lib is not defined") - retrying with error feedback
+gen 109: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-10L-14D -> not inserted | apiCalls(cum) 130
+gen 110: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 131
+gen 111: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 132
+gen 112: archive 33.3% | bestElo 1026 | meanElo 1002 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 133
+gen 114: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 5W-2L-17D -> INSERTED cell[0,0] | apiCalls(cum) 134
+gen 113: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 135
+  [gen 115] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [gen 115] LESSON CANDIDATE (pattern seen 5x): "Always guard against nulls: `const me = state.you ?? {}; const enemy = state.enemy ?? {};` and test each before accessing (`if (enemy && enemy.x != null) …`). Avoid direct property access without null checks." - running A/B trial
+gen 116: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-12L-12D -> not inserted | apiCalls(cum) 136
+gen 117: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 137
+gen 118: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 138
+  [gen 51] LESSON REJECTED by trial (7/20 with vs 10/20 without, p=0.2616) - helped but not significantly (p=0.2616 > 0.05): "Never access `state` outside `act`; instead declare `wallSet` inside `act` or use `lib.state` for global data—keep all state references within the function signature."
+  [gen 51] retry also crashed - proceeding with corpse (0 consecutive; source head: "// Helper to create a quick hash from integers (deterministic pseudo‑rand)\nfunct")
+gen 51: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 181
+gen 119: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 182
+gen 120: archive 33.3% | bestElo 1036 | meanElo 1005 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 183
+gen 121: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 4W-0L-20D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 184
+gen 123: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 185
+gen 122: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 186
+  [gen 75] LESSON REJECTED by trial (10/20 with vs 11/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always guard against undefined before looping: `for (const x of (obj?.iterable ?? [])) {…}` or `if (Array.isArray(obj))`. Never directly destructure or iterate uninitialized variables."
+gen 124: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 187
+gen 125: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 188
+  [gen 75] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Helper to safely access enemy coords\nfunction enemyCoords(state) {\n  if (!sta")
+gen 75: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 231
+gen 126: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 232
+gen 128: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-8L-16D -> not inserted | apiCalls(cum) 233
+gen 127: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 234
+gen 130: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 3W-2L-19D -> not inserted | apiCalls(cum) 235
+  [gen 129] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+gen 131: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 236
+gen 132: archive 33.3% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-0L-24D -> not inserted | apiCalls(cum) 237
+gen 133: archive 33.3% | bestElo 1036 | meanElo 1008 | lib 4 | child 3W-2L-19D -> INSERTED cell[2,0] (weird) | apiCalls(cum) 238
+gen 129: archive 33.3% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-3L-21D -> not inserted | apiCalls(cum) 240
+  [gen 134] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 136: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-1L-23D -> INSERTED cell[1,5] (weird) | apiCalls(cum) 241
+  [gen 135] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 134: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 243
+gen 137: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 3W-4L-17D -> not inserted | apiCalls(cum) 244
+gen 138: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 245
+  [gen 135] LESSON CANDIDATE (pattern seen 10x): "Never destructure an undefined or null value; always guard before iterating, e.g., use `if (arr && arr[Symbol.iterator]) { for (const x of arr) … }` instead of directly iterating." - running A/B trial
+  [gen 139] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 140: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-0L-24D -> not inserted | apiCalls(cum) 246
+gen 139: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 248
+gen 142: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 249
+gen 141: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 250
+gen 143: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 251
+gen 144: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 252
+  [gen 145] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 146: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 253
+  [gen 145] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic pseudo‑hash based on tick and posi")
+gen 145: archive 36.1% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-24L-0D -> not inserted | apiCalls(cum) 255
+gen 147: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 1W-0L-23D -> INSERTED cell[1,5] (weird) | apiCalls(cum) 256
+  [gen 148] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+gen 149: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 257
+gen 148: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 259
+gen 150: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-14L-10D -> not inserted | apiCalls(cum) 260
+gen 151: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 3W-2L-19D -> not inserted | apiCalls(cum) 261
+gen 152: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 262
+gen 153: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-12L-12D -> not inserted | apiCalls(cum) 263
+  [gen 154] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 155: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 264
+gen 154: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-13L-11D -> not inserted | apiCalls(cum) 266
+gen 156: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 267
+gen 157: archive 36.1% | bestElo 1036 | meanElo 1008 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 268
+gen 159: archive 38.9% | bestElo 1036 | meanElo 1007 | lib 4 | child 4W-6L-14D -> INSERTED cell[3,3] | apiCalls(cum) 269
+  [gen 158] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 158: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-2L-22D -> INSERTED cell[3,0] | apiCalls(cum) 271
+gen 160: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 272
+gen 161: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 273
+gen 162: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 274
+gen 163: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 275
+gen 164: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-9L-15D -> not inserted | apiCalls(cum) 276
+  [gen 115] LESSON REJECTED by trial (0/20 with vs 2/20 without, p=0.2436) - helped but not significantly (p=0.2436 > 0.05): "Always guard against nulls: `const me = state.you ?? {}; const enemy = state.enemy ?? {};` and test each before accessing (`if (enemy && enemy.x != null) …`). Avoid direct property access without null checks."
+gen 115: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 319
+gen 165: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 320
+gen 166: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 321
+gen 168: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-5L-19D -> not inserted | apiCalls(cum) 322
+  [gen 167] child crashed in smoke test ("tick 32: Cannot read properties of null (reading 'x')") - retrying with error feedback
+gen 169: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-1L-23D -> not inserted | apiCalls(cum) 323
+gen 170: archive 41.7% | bestElo 1036 | meanElo 1006 | lib 4 | child 0W-4L-20D -> not inserted | apiCalls(cum) 324
+gen 171: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-2L-22D -> not inserted | apiCalls(cum) 325
+gen 172: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 4 | child 0W-6L-18D -> not inserted | apiCalls(cum) 326
+gen 167: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 1W-0L-23D -> INSERTED cell[1,0] | extracted tool "getFireDirection" | apiCalls(cum) 329
+gen 173: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-4L-20D -> not inserted | apiCalls(cum) 330
+gen 174: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 331
+gen 176: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 332
+gen 175: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-0L-24D -> not inserted | apiCalls(cum) 333
+gen 177: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-20L-4D -> not inserted | apiCalls(cum) 334
+gen 178: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-1L-23D -> not inserted | apiCalls(cum) 335
+gen 180: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 336
+gen 179: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 1W-0L-23D -> not inserted | apiCalls(cum) 337
+  [gen 181] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'dx')") - retrying with error feedback
+gen 182: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-5L-19D -> not inserted | apiCalls(cum) 338
+gen 183: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-6L-18D -> not inserted | apiCalls(cum) 339
+gen 181: archive 41.7% | bestElo 1036 | meanElo 1007 | lib 5 | child 0W-5L-19D -> not inserted | apiCalls(cum) 341
+  [gen 184] child crashed in smoke test ("tick 0: Cannot read properties of undefined (reading 'x')") - retrying with error feedback
+gen 185: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 4W-1L-19D -> INSERTED cell[1,2] | apiCalls(cum) 342
+gen 186: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 0W-2L-22D -> not inserted | apiCalls(cum) 343
+gen 184: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 0W-2L-22D -> not inserted | apiCalls(cum) 345
+gen 187: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 3W-2L-19D -> not inserted | apiCalls(cum) 346
+  [gen 188] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+gen 189: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 0W-2L-22D -> not inserted | apiCalls(cum) 347
+gen 188: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 0W-7L-17D -> not inserted | apiCalls(cum) 349
+gen 190: archive 41.7% | bestElo 1036 | meanElo 1009 | lib 5 | child 0W-3L-21D -> not inserted | apiCalls(cum) 350
+gen 192: archive 44.4% | bestElo 1036 | meanElo 1001 | lib 5 | child 0W-1L-23D -> not inserted | apiCalls(cum) 351
+gen 191: archive 44.4% | bestElo 1036 | meanElo 1001 | lib 6 | child 0W-13L-11D -> INSERTED cell[2,3] (weird) | extracted tool "perpendicularMove" | apiCalls(cum) 353
+gen 194: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 6 | child 0W-1L-23D -> not inserted | apiCalls(cum) 354
+gen 195: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 6 | child 0W-4L-20D -> not inserted | apiCalls(cum) 355
+gen 193: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 3W-0L-21D -> INSERTED cell[0,5] | extracted tool "enemyVisibility" | apiCalls(cum) 357
+gen 197: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-1L-23D -> not inserted | apiCalls(cum) 358
+gen 196: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 359
+  [gen 198] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 199: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-2L-22D -> not inserted | apiCalls(cum) 360
+  [gen 198] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic hash from tick and position for ti")
+gen 198: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 362
+gen 200: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 363
+  [gen 201] child crashed in smoke test ("tick 76: lib is not defined") - retrying with error feedback
+  [gen 201] LESSON CANDIDATE (pattern seen 5x): "Declare every helper inside `act(state, lib)` or explicitly pass `lib`; never use `lib` in functions defined outside `act`, otherwise `lib is not defined`." - running A/B trial
+gen 203: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-7L-17D -> not inserted | apiCalls(cum) 364
+  [gen 202] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 202: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 366
+gen 204: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-2L-22D -> not inserted | apiCalls(cum) 367
+gen 205: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-1L-23D -> not inserted | apiCalls(cum) 368
+  [gen 135] LESSON REJECTED by trial (3/20 with vs 5/20 without, p=0.3474) - helped but not significantly (p=0.3474 > 0.05): "Never destructure an undefined or null value; always guard before iterating, e.g., use `if (arr && arr[Symbol.iterator]) { for (const x of arr) … }` instead of directly iterating."
+  [gen 135] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // deterministic hash based on tick and position\n  ")
+gen 135: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 411
+gen 206: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-3L-21D -> not inserted | apiCalls(cum) 412
+gen 207: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 413
+  [gen 209] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 209] LESSON CANDIDATE (pattern seen 15x): "Always guard against empty or missing data before iterating: `if (Array.isArray(walls)) walls.forEach(w=>…);` never call `.map()` on a possibly undefined variable." - running A/B trial
+gen 208: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-9L-15D -> not inserted | apiCalls(cum) 414
+  [gen 210] child crashed in smoke test ("tick 155: lib is not defined") - retrying with error feedback
+gen 210: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-1L-23D -> not inserted | apiCalls(cum) 416
+gen 211: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-12L-12D -> not inserted | apiCalls(cum) 417
+  [gen 212] child crashed in smoke test ("tick 16: lib is not defined") - retrying with error feedback
+  [gen 213] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+  [gen 212] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Deterministic hash based on tick and position (small and fast)\nfunction hash(")
+gen 212: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-24L-0D -> not inserted | apiCalls(cum) 419
+  [gen 213] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // ---------- utilities ----------\n  const W = stat")
+gen 213: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-8L-16D -> not inserted | apiCalls(cum) 421
+  [gen 214] child crashed in smoke test ("tick 0: walls is not iterable") - retrying with error feedback
+  [gen 215] child crashed in smoke test ("tick 0: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [gen 215] retry also crashed - proceeding with corpse (3 consecutive; source head: "function act(state, lib) {\n  const arenaW = state.arena.w;\n  const arenaH = stat")
+gen 215: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-14L-10D -> not inserted | apiCalls(cum) 423
+gen 214: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-8L-16D -> not inserted | apiCalls(cum) 425
+  [gen 216] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 217: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-9L-15D -> not inserted | apiCalls(cum) 426
+  [gen 216] retry also crashed - proceeding with corpse (1 consecutive; source head: "// New bot: combines perpendicular dodging, line‑of‑sight shooting,\n// and cente")
+gen 216: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 428
+gen 218: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 429
+gen 219: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-8L-16D -> not inserted | apiCalls(cum) 430
+gen 220: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-11L-13D -> not inserted | apiCalls(cum) 431
+gen 221: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 432
+  [gen 222] child crashed in smoke test ("tick 36: lib is not defined") - retrying with error feedback
+  [gen 223] child crashed in smoke test ("tick 8: Cannot read properties of null (reading 'x')") - retrying with error feedback
+  [gen 223] LESSON CANDIDATE (pattern seen 10x): "Always guard against null: `const target = state.enemy || state.you; if (!target) return; // otherwise use target.x/y`. Use optional chaining (`state.enemy?.x`) instead of direct access." - running A/B trial
+gen 222: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 434
+gen 224: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 435
+gen 225: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-9L-15D -> not inserted | apiCalls(cum) 436
+gen 226: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-14L-10D -> not inserted | apiCalls(cum) 437
+gen 227: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 438
+gen 228: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-0L-24D -> not inserted | apiCalls(cum) 439
+gen 229: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-17L-7D -> not inserted | apiCalls(cum) 440
+  [gen 230] child crashed in smoke test ("tick 68: lib is not defined") - retrying with error feedback
+gen 230: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-1L-23D -> not inserted | apiCalls(cum) 442
+  [gen 231] child crashed in smoke test ("tick 183: lib is not defined") - retrying with error feedback
+gen 231: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-9L-15D -> not inserted | apiCalls(cum) 444
+  [gen 232] child crashed in smoke test ("tick 0: Cannot destructure property 'dx' of 'dirMap[d]' as it is undefined.") - retrying with error feedback
+gen 232: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-9L-15D -> not inserted | apiCalls(cum) 446
+  [gen 233] child crashed in smoke test ("tick 32: lib is not defined") - retrying with error feedback
+gen 233: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-13L-11D -> not inserted | apiCalls(cum) 448
+  [gen 234] child crashed in smoke test ("tick 221: lib is not defined") - retrying with error feedback
+  [gen 234] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // Utility: safe move towards a point using lib.bes")
+gen 234: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 450
+  [gen 201] LESSON REJECTED by trial (10/20 with vs 8/20 without, p=0.8297) - did not beat its control: "Declare every helper inside `act(state, lib)` or explicitly pass `lib`; never use `lib` in functions defined outside `act`, otherwise `lib is not defined`."
+gen 201: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-0L-24D -> INSERTED cell[0,4] (weird) | apiCalls(cum) 493
+gen 235: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-10L-14D -> not inserted | apiCalls(cum) 494
+  [gen 236] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 236] LESSON CANDIDATE (pattern seen 20x): "Never reference `lib` outside `act`; define all helper functions inside `act` (or capture it in a closure), otherwise `lib` will be undefined at runtime." - running A/B trial
+gen 237: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-5L-19D -> not inserted | apiCalls(cum) 495
+gen 238: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-12L-12D -> not inserted | apiCalls(cum) 496
+gen 239: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-12L-12D -> not inserted | apiCalls(cum) 497
+  [gen 240] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 209] LESSON REJECTED by trial (10/20 with vs 6/20 without, p=0.9473) - did not beat its control: "Always guard against empty or missing data before iterating: `if (Array.isArray(walls)) walls.forEach(w=>…);` never call `.map()` on a possibly undefined variable."
+  [gen 240] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic 32‑bit hash\n  function hash32(n) {")
+gen 240: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-7L-17D -> not inserted | apiCalls(cum) 499
+  [gen 209] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // deterministic hash for parity decisions\n  functi")
+gen 209: archive 44.4% | bestElo 1036 | meanElo 1002 | lib 7 | child 0W-16L-8D -> not inserted | apiCalls(cum) 542
+gen 241: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 7W-0L-17D -> INSERTED cell[1,4] (weird) | apiCalls(cum) 543
+gen 242: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-1L-23D -> not inserted | apiCalls(cum) 544
+gen 243: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-17L-7D -> not inserted | apiCalls(cum) 545
+  [gen 244] child crashed in smoke test ("tick 206: lib is not defined") - retrying with error feedback
+  [gen 245] child crashed in smoke test ("tick 267: lib is not defined") - retrying with error feedback
+gen 244: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-2L-22D -> not inserted | apiCalls(cum) 547
+gen 245: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-15L-9D -> not inserted | apiCalls(cum) 549
+gen 246: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-10L-14D -> not inserted | apiCalls(cum) 550
+  [gen 247] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 248: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-6L-18D -> not inserted | apiCalls(cum) 551
+  [gen 247] retry also crashed - proceeding with corpse (1 consecutive; source head: "// Deterministic hash for pseudo‑random decisions\nfunction hash32(n) {\n  n = (n ")
+gen 247: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-21L-3D -> not inserted | apiCalls(cum) 553
+gen 249: archive 44.4% | bestElo 1042 | meanElo 1003 | lib 7 | child 0W-4L-20D -> not inserted | apiCalls(cum) 554
+  [gen 250] child crashed in smoke test ("tick 1: Cannot destructure property 'dx' of 'dirMap[d]' as it is undefined.") - retrying with error feedback
+gen 251: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 7 | child 0W-7L-17D -> not inserted | apiCalls(cum) 555
+gen 250: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 2W-0L-22D -> INSERTED cell[3,4] (weird) | extracted tool "furthestCornerMove" | apiCalls(cum) 558
+  [gen 252] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+gen 253: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-5L-19D -> not inserted | apiCalls(cum) 559
+  [gen 252] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic hash from integers\n  const hash = ")
+gen 252: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-8L-16D -> not inserted | apiCalls(cum) 561
+gen 254: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 562
+gen 255: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-8L-16D -> not inserted | apiCalls(cum) 563
+gen 256: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 564
+  [gen 257] child crashed in smoke test ("tick 224: lib is not defined") - retrying with error feedback
+  [gen 258] child crashed in smoke test ("tick 234: lib is not defined") - retrying with error feedback
+  [gen 223] LESSON REJECTED by trial (15/20 with vs 13/20 without, p=0.8496) - did not beat its control: "Always guard against null: `const target = state.enemy || state.you; if (!target) return; // otherwise use target.x/y`. Use optional chaining (`state.enemy?.x`) instead of direct access."
+gen 257: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 566
+gen 258: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 568
+  [gen 223] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // safe property access helpers\n  const enemy = sta")
+gen 223: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-15L-9D -> not inserted | apiCalls(cum) 611
+gen 259: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-9L-15D -> not inserted | apiCalls(cum) 612
+gen 260: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 613
+gen 261: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 614
+gen 262: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 615
+  [gen 263] child crashed in smoke test ("tick 55: lib is not defined") - retrying with error feedback
+  [gen 264] child crashed in smoke test ("tick 0: walls.some is not a function") - retrying with error feedback
+gen 265: archive 47.2% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 616
+gen 263: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 2W-3L-19D -> INSERTED cell[4,4] (weird) | apiCalls(cum) 618
+gen 264: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 620
+gen 267: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 621
+gen 266: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 622
+gen 268: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 623
+gen 270: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 624
+gen 269: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-3L-21D -> not inserted | apiCalls(cum) 625
+gen 271: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 626
+gen 273: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 627
+gen 272: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 628
+  [gen 274] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+  [gen 275] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+gen 274: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-13L-11D -> not inserted | apiCalls(cum) 630
+  [gen 276] child crashed in smoke test ("tick 0: Cannot destructure property 'dx' of '{(intermediate value)(intermediate value)(intermediate ") - retrying with error feedback
+gen 277: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 631
+gen 276: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-1L-23D -> not inserted | apiCalls(cum) 633
+  [gen 275] LESSON CANDIDATE (pattern seen 5x): "Always declare helper functions **inside** act() so they can’t reference or modify variables outside act’s scope, preventing “unknown runtime error” from global state clashes." - running A/B trial
+gen 278: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 634
+  [gen 279] child crashed in smoke test ("tick 226: lib is not defined") - retrying with error feedback
+gen 280: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 635
+gen 279: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 637
+gen 281: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 638
+gen 282: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 639
+gen 283: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 640
+gen 284: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-8L-16D -> not inserted | apiCalls(cum) 641
+  [gen 285] child crashed in smoke test ("tick 0: Cannot destructure property 'dx' of 'dirVec[m]' as it is undefined.") - retrying with error feedback
+gen 286: archive 50.0% | bestElo 1042 | meanElo 1002 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 642
+gen 285: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-0L-24D -> INSERTED cell[4,4] (weird) | apiCalls(cum) 644
+gen 287: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 645
+  [gen 288] child crashed in smoke test ("tick 237: lib is not defined") - retrying with error feedback
+  [gen 289] child crashed in smoke test ("tick 0: walls.some is not a function") - retrying with error feedback
+  [gen 236] LESSON REJECTED by trial (13/20 with vs 10/20 without, p=0.8999) - did not beat its control: "Never reference `lib` outside `act`; define all helper functions inside `act` (or capture it in a closure), otherwise `lib` will be undefined at runtime."
+gen 288: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 647
+  [gen 236] retry also crashed - proceeding with corpse (2 consecutive; source head: "function act(state, lib) {\n  // deterministic hash based on tick and position\n  ")
+gen 236: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 690
+  [gen 289] LESSON CANDIDATE (pattern seen 37x): "Define every helper inside the act function body and never reference `lib` outside it; if you need reusable code, attach helpers to `lib` inside act, not globally." - running A/B trial
+  [gen 290] child crashed in smoke test ("tick 39: lib is not defined") - retrying with error feedback
+  [gen 291] child crashed in smoke test ("tick 294: lib is not defined") - retrying with error feedback
+gen 291: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 692
+gen 290: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-9L-15D -> not inserted | apiCalls(cum) 694
+gen 293: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 695
+gen 292: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 696
+gen 294: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 697
+gen 295: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-2L-22D -> not inserted | apiCalls(cum) 698
+  [gen 296] child crashed in smoke test ("unknown runtime error") - retrying with error feedback
+gen 297: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-10L-14D -> not inserted | apiCalls(cum) 699
+  [gen 296] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // tiny deterministic hash for occasional variation")
+gen 296: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-8L-16D -> not inserted | apiCalls(cum) 701
+  [gen 298] child crashed in smoke test ("tick 0: undefined is not iterable (cannot read property Symbol(Symbol.iterator))") - retrying with error feedback
+  [gen 299] child crashed in smoke test ("tick 227: lib is not defined") - retrying with error feedback
+gen 298: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-4L-20D -> not inserted | apiCalls(cum) 703
+  [gen 299] retry also crashed - proceeding with corpse (1 consecutive; source head: "function act(state, lib) {\n  // deterministic pseudo‑hash for small deterministi")
+gen 299: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 705
+gen 300: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-5L-19D -> not inserted | apiCalls(cum) 706
+  [gen 275] LESSON REJECTED by trial (15/20 with vs 16/20 without, p=0.5000) - helped but not significantly (p=0.5000 > 0.05): "Always declare helper functions **inside** act() so they can’t reference or modify variables outside act’s scope, preventing “unknown runtime error” from global state clashes."
+  [gen 275] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // direction vectors\n  const dirs = {N:{dx:0,dy:-1}")
+gen 275: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-24L-0D -> not inserted | apiCalls(cum) 749
+  [gen 289] LESSON REJECTED by trial (7/20 with vs 5/20 without, p=0.8496) - did not beat its control: "Define every helper inside the act function body and never reference `lib` outside it; if you need reusable code, attach helpers to `lib` inside act, not globally."
+  [gen 289] retry also crashed - proceeding with corpse (0 consecutive; source head: "function act(state, lib) {\n  // ---------- helper utilities ----------\n  const W")
+gen 289: archive 50.0% | bestElo 1042 | meanElo 1004 | lib 8 | child 0W-6L-18D -> not inserted | apiCalls(cum) 792
+
+=== evolve summary ===
+{
+  "generationsRun": 300,
+  "coverage": 0.5,
+  "bestElo": 1042.389319743629,
+  "meanElo": 1003.5128105054072,
+  "libSize": 8,
+  "lessonsLedger": [],
+  "smokeCrashesThisSession": 96,
+  "apiCallsMade": 792,
+  "matchesRun": 7200,
+  "spend": {
+    "engine": "groq",
+    "model": "openai/gpt-oss-20b",
+    "calls": 792,
+    "promptTokens": 1819048,
+    "completionTokens": 686555,
+    "totalTokens": 2505603,
+    "byKind": {
+      "mutate": {
+        "calls": 774,
+        "promptTokens": 1805846,
+        "completionTokens": 681440
+      },
+      "extract": {
+        "calls": 8,
+        "promptTokens": 9804,
+        "completionTokens": 3944
+      },
+      "lesson": {
+        "calls": 10,
+        "promptTokens": 3398,
+        "completionTokens": 1171
+      }
+    },
+    "rates": {
+      "inPerMTok": 0.075,
+      "outPerMTok": 0.3,
+      "cachedInputDiscount": 0.5
+    },
+    "costUpperBoundUSD": 0.3424,
+    "costLowerBoundUSD": 0.2742,
+    "note": "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
+  }
+}

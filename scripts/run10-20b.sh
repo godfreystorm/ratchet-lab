@@ -56,9 +56,9 @@ done
 say "all colonies finished — running the REGISTERED REPLICATION analysis (20b only, never pooled with 120b)"
 {
   echo "=============================================================="
-  echo " RUN 9 — REGISTERED PRIMARY ANALYSIS"
-  echo " one-sided Fisher exact, alpha 0.05, run 8b EXCLUDED"
-  echo " pre-registered 2026-08-30 before any Run 9 data existed"
+  echo " RUN 10 — REGISTERED REPLICATION (openai/gpt-oss-20b)"
+  echo " one-sided Fisher exact, alpha 0.05, 20b data ONLY - never pooled with 120b"
+  echo " pre-registered 2026-08-30 before any Run 10 data existed"
   echo "=============================================================="
   node scripts/pool-trials.mjs data-run10-20b{1..14}
 } 2>&1 | tee "$LOGDIR/RUN10-RESULT.txt"

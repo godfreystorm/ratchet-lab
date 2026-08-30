@@ -1,0 +1,33 @@
+{
+  "engine": "groq",
+  "model": "openai/gpt-oss-20b",
+  "calls": 1182,
+  "promptTokens": 3149437,
+  "completionTokens": 983083,
+  "totalTokens": 4132520,
+  "byKind": {
+    "mutate": {
+      "calls": 1136,
+      "promptTokens": 3110965,
+      "completionTokens": 971294
+    },
+    "extract": {
+      "calls": 20,
+      "promptTokens": 30000,
+      "completionTokens": 7751
+    },
+    "lesson": {
+      "calls": 26,
+      "promptTokens": 8472,
+      "completionTokens": 4038
+    }
+  },
+  "rates": {
+    "inPerMTok": 0.075,
+    "outPerMTok": 0.3,
+    "cachedInputDiscount": 0.5
+  },
+  "costUpperBoundUSD": 0.5311,
+  "costLowerBoundUSD": 0.413,
+  "note": "Range, not a point. Groq bills cached input tokens at a 50% discount and does not report the cached fraction per call, so the upper bound assumes zero cache hits and the lower bound assumes every input token was a hit. Tokens themselves are measured exactly."
+}
