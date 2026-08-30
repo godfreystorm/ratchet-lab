@@ -1,0 +1,29 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; keep all helper functions pure and pass needed `lib` values as arguments, never rely on a global `lib` identifier.",
+      "born_gen": 53,
+      "status": "active",
+      "postCrashes": 3,
+      "trial": "3/4 with vs 4/4 without"
+    }
+  ],
+  "errorCounts": {
+    "Cannot read properties of null (reading 'x')": 3,
+    "lib.get is not a function": 1,
+    "lib is not defined": 11,
+    "unknown runtime error": 4,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 7,
+    "tick is not defined": 1,
+    "state is not defined": 1,
+    "walkable is not a function": 28,
+    "safeHere is not a function": 14,
+    "Cannot read properties of undefined (reading '0')": 1
+  },
+  "rejected": {
+    "walkable is not a function": 25,
+    "safeHere is not a function": 10,
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 5
+  }
+}

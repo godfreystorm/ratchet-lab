@@ -1,0 +1,27 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` outside `act`; declare helper functions separately and always pass `lib` as an argument when invoking them inside `act`.",
+      "born_gen": 24
+    },
+    {
+      "signature": "walls is not iterable",
+      "text": "Always verify `state.arena?.walls` is an array before looping; never assume `state.w` exists or is iterable.",
+      "born_gen": 25
+    },
+    {
+      "signature": "Cannot read properties of undefined (reading 'w')",
+      "text": "Never access `state` or `lib` outside `act`; define all helper functions inside `act` or pass needed data as parameters.",
+      "born_gen": 50
+    }
+  ],
+  "errorCounts": {
+    "state is not defined": 1,
+    "lib is not defined": 8,
+    "walls is not iterable": 12,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "Cannot read properties of undefined (reading 'w')": 27,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 1
+  }
+}

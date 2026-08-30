@@ -1,0 +1,21 @@
+{
+  "name": "ratchet-lab",
+  "version": "0.1.0",
+  "description": "Open-endedness evolutionary-loop experiment: LLM-mutated JS bots duel in a deterministic grid arena; winners contribute reusable helper tools to a shared library inherited by future bots.",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "main": "run.js",
+  "scripts": {
+    "evolve": "node run.js evolve",
+    "report": "node run.js report",
+    "dry": "node run.js evolve --dry --gens 30"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.68.0",
+    "better-sqlite3": "^11.3.0",
+    "canvas": "^3.2.3"
+  },
+  "license": "MIT"
+}

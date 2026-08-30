@@ -1,0 +1,24 @@
+{
+  "list": [
+    {
+      "signature": "lib is not defined",
+      "text": "Never reference `lib` (or `state`) outside the `act` function; keep all bot logic inside `function act(state, lib){ … }` and avoid using those names in top‑level or helper code.",
+      "born_gen": 39,
+      "status": "active",
+      "postCrashes": 1,
+      "trial": "2/4 with vs 3/4 without"
+    }
+  ],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 2,
+    "Cannot read properties of undefined (reading '0')": 2,
+    "lib is not defined": 13,
+    "Cannot read properties of null (reading 'x')": 1,
+    "dx is not defined": 1,
+    "wallSet.has is not a function": 11,
+    "walkable is not a function": 3
+  },
+  "rejected": {
+    "wallSet.has is not a function": 5
+  }
+}

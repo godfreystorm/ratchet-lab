@@ -1,0 +1,49 @@
+{
+  "list": [
+    {
+      "signature": "Cannot read properties of undefined (reading 'some')",
+      "text": "Always guard property accesses with checks or defaults (e.g., `const s = state||{}; s.some`) so you never read a property from an undefined value.",
+      "born_gen": 33,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "2/4 with vs 4/4 without",
+      "retired_gen": 64
+    },
+    {
+      "signature": "Cannot read properties of undefined (reading 'some')",
+      "text": "Always guard property reads with optional chaining or defaults; never assume `state` fields exist—e.g., `const me = (state?.you) ?? { x:0, y:0, cooldown:0, facing:'E' }`.",
+      "born_gen": 66,
+      "status": "retired",
+      "postCrashes": 5,
+      "trial": "3/4 with vs 4/4 without",
+      "retired_gen": 96
+    }
+  ],
+  "errorCounts": {
+    "Cannot read properties of undefined (reading '0')": 1,
+    "unknown runtime error": 6,
+    "Cannot read properties of undefined (reading 'some')": 59,
+    "Cannot read properties of undefined (reading 'w')": 2,
+    "Cannot read properties of undefined (reading 'dx')": 7,
+    "Cannot read properties of null (reading 'x')": 1,
+    "lib is not defined": 17,
+    "state is not defined": 2,
+    "walls is not defined": 1,
+    "lib.turnRight is not a function": 1,
+    "getPreferredDirection is not a function": 120,
+    "safeDirection is not a function": 7,
+    "Script execution timed out after 10ms": 1,
+    "period must be a positive integer": 13,
+    "Cannot read properties of undefined (reading 'x')": 1,
+    "number 30 is not iterable (cannot read property Symbol(Symbol.iterator))": 1
+  },
+  "rejected": {
+    "Cannot read properties of undefined (reading 'some')": 57,
+    "lib is not defined": 15,
+    "Cannot read properties of undefined (reading 'dx')": 5,
+    "getPreferredDirection is not a function": 118,
+    "safeDirection is not a function": 5,
+    "unknown runtime error": 5,
+    "period must be a positive integer": 10
+  }
+}
