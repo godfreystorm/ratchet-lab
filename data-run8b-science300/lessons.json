@@ -1,0 +1,19 @@
+{
+  "list": [],
+  "errorCounts": {
+    "undefined is not iterable (cannot read property Symbol(Symbol.iterator))": 4,
+    "unknown runtime error": 2,
+    "Cannot read properties of undefined (reading 'has')": 172,
+    "Cannot read properties of undefined (reading '0')": 1,
+    "lib is not defined": 27,
+    "state is not defined": 1,
+    "object is not iterable (cannot read property Symbol(Symbol.iterator))": 3,
+    "secondary.map is not a function": 1,
+    "walls.has is not a function": 2,
+    "Cannot convert object to primitive value": 1
+  },
+  "rejected": {
+    "Cannot read properties of undefined (reading 'has')": 172,
+    "lib is not defined": 24
+  }
+}

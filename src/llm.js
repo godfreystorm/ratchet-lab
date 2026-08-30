@@ -111,10 +111,42 @@ async function completeViaGroq({ prompt, maxTokens }) {
   }
 }
 
-async function complete({ engine = "api", prompt, maxTokens, client }) {
-  if (engine === "cli") return completeViaCli({ prompt });
-  if (engine === "groq") return completeViaGroq({ prompt, maxTokens });
-  return completeViaApi({ prompt, maxTokens, client });
+// Run 8: spend disclosure. Every completion in the lab funnels through
+// complete(), so this is the one chokepoint where token usage can be counted
+// without a call site being able to slip past it. Tokens are the ground truth
+// and are always recorded; cost is only computed when the caller supplies real
+// per-million rates (see GROQ_PRICE_IN / GROQ_PRICE_OUT), because a made-up
+// price is worse than no price.
+export const SPEND = { calls: 0, promptTokens: 0, completionTokens: 0, byKind: {} };
+
+export function resetSpend() {
+  SPEND.calls = 0;
+  SPEND.promptTokens = 0;
+  SPEND.completionTokens = 0;
+  SPEND.byKind = {};
+}
+
+function recordSpend(kind, usage) {
+  const inTok = usage?.prompt_tokens ?? usage?.input_tokens ?? 0;
+  const outTok = usage?.completion_tokens ?? usage?.output_tokens ?? 0;
+  SPEND.calls += 1;
+  SPEND.promptTokens += inTok;
+  SPEND.completionTokens += outTok;
+  const k = (SPEND.byKind[kind] ||= { calls: 0, promptTokens: 0, completionTokens: 0 });
+  k.calls += 1;
+  k.promptTokens += inTok;
+  k.completionTokens += outTok;
+}
+
+async function complete({ engine = "api", prompt, maxTokens, client, kind = "other" }) {
+  let res;
+  if (engine === "cli") res = await completeViaCli({ prompt });
+  else if (engine === "groq") res = await completeViaGroq({ prompt, maxTokens });
+  else res = await completeViaApi({ prompt, maxTokens, client });
+  // The CLI engine returns usage:null - calls are still counted, tokens are
+  // simply unknown there, and the report says so rather than guessing.
+  recordSpend(kind, res.usage);
+  return res;
 }
 
 const ARENA_RULES = `Arena rules:
@@ -212,7 +244,7 @@ tools exactly as documented, and return a valid {move, fire} object on every pat
 Respond with ONLY a single fenced javascript code block containing the complete new
 bot source (just the act() function and any helpers it needs - nothing else, no prose).`;
 
-  const { text, usage } = await complete({ engine, prompt, maxTokens: 1024, client });
+  const { text, usage } = await complete({ engine, prompt, maxTokens: 1024, client, kind: "mutate" });
 
   return { source: extractCodeBlock(text), raw: text, usage };
 }
@@ -249,7 +281,7 @@ function camelCaseName(args) {
 }
 \`\`\``;
 
-  const { text, usage } = await complete({ engine, prompt, maxTokens: 512, client });
+  const { text, usage } = await complete({ engine, prompt, maxTokens: 512, client, kind: "extract" });
 
   const nameMatch = text.match(/NAME:\s*([A-Za-z_$][A-Za-z0-9_$]*)/);
   const descMatch = text.match(/DESCRIPTION:\s*(.+)/);
@@ -287,7 +319,7 @@ ${sourceHead}
 
 Write ONE imperative lesson (max 30 words, one line, no preamble) that future bot-writers
 must follow to never hit this error again. Be concrete about the coding pattern to use or avoid.`;
-  const { text, usage } = await complete({ engine, prompt, maxTokens: 200, client });
+  const { text, usage } = await complete({ engine, prompt, maxTokens: 200, client, kind: "lesson" });
   const lesson = text.trim().split("\n")[0].replace(/^[-*]\s*/, "").slice(0, 220);
   return { lesson, usage };
 }
@@ -331,7 +363,7 @@ ${style}.
 Respond with ONLY a single fenced javascript code block containing the complete new
 bot source (just the act() function and any helpers it needs - nothing else, no prose).`;
 
-  const { text, usage } = await complete({ engine, prompt, maxTokens: 1024, client });
+  const { text, usage } = await complete({ engine, prompt, maxTokens: 1024, client, kind: "cold" });
   return { source: extractCodeBlock(text), raw: text, usage };
 }
 

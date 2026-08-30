@@ -22,7 +22,7 @@ import { playMatch } from "./matches.js";
 import { mulberry32, seedFromString } from "./rng.js";
 import { DEFAULT_RATING, updateElo, scoreFromWinner } from "./elo.js";
 import { BASELINES, TRIVIAL, DUMMY_RANDOM } from "./baselines.js";
-import { llmMutate, llmExtractTool, llmColdBot, llmDistillLesson, mockMutate } from "./llm.js";
+import { llmMutate, llmExtractTool, llmColdBot, llmDistillLesson, mockMutate, SPEND } from "./llm.js";
 
 // --- lessons library (Run 5): inherited warnings, learned mid-run ----------
 // Stored as <dataDir>/lessons.json so it resumes with the run. A lesson is
@@ -50,8 +50,44 @@ function normalizeError(msg) {
 // reality before canonization -> canonized lessons carry evidence counters and
 // are RETIRED if their crash family keeps growing under their watch.
 const LESSON_THRESHOLD = parseInt(process.env.LESSON_THRESHOLD || "5", 10);
-const TRIAL_ARM_SIZE = 4; // children per arm in the canonization A/B trial
+// Run 8: the trial itself went on trial. At TRIAL_ARM_SIZE=4 the accept rule
+// (withCrashes < withoutCrashes) canonizes a ZERO-effect lesson ~36% of the
+// time, rejects ~64% of candidates regardless of merit (ties reject), and the
+// strongest result n=4 can physically produce is only p=0.029 - so every
+// canonization and rejection in Runs 5-7 sits at Fisher p = 1.0. A belief that
+// cannot be distinguished from a coin flip is not evidence, so the arms were
+// widened and a real significance gate was added.
+const TRIAL_ARM_SIZE = parseInt(process.env.TRIAL_ARM_SIZE || "20", 10);
+const TRIAL_ALPHA = parseFloat(process.env.TRIAL_ALPHA || "0.05");
 const RETIREMENT_STRIKES = 5; // family crashes under an active lesson -> trial by fire (retire)
+
+// One-sided Fisher exact test on the 2x2 trial table, testing the only
+// direction we would ever act on: does the lesson REDUCE crashes?
+//
+//              crashed      survived
+//   with          a           n - a
+//   without       b           n - b
+//
+// Under the null the crash count in the "with" arm is hypergeometric, so
+// p = P(A <= a) summed over the tail. Pure integer math, no dependency, and
+// deterministic - the same trial always yields the same p.
+function fisherOneSidedP(a, b, n) {
+  const N = 2 * n;
+  const k = a + b; // total crashes across both arms
+  const logFact = (m) => {
+    let t = 0;
+    for (let i = 2; i <= m; i++) t += Math.log(i);
+    return t;
+  };
+  const logC = (m, r) => (r < 0 || r > m ? -Infinity : logFact(m) - logFact(r) - logFact(m - r));
+  const denom = logC(N, n);
+  let p = 0;
+  for (let i = 0; i <= a; i++) {
+    const term = logC(k, i) + logC(N - k, n - i) - denom;
+    if (Number.isFinite(term)) p += Math.exp(term);
+  }
+  return Math.min(1, p);
+}
 
 function activeLessonTexts(lessonsState) {
   return lessonsState.list.filter((l) => l.status === "active").map((l) => l.text);
@@ -121,13 +157,17 @@ async function maybeLearnLesson({ lessonsState, crash, sourceHead, engine, anthr
       if (smoke.forfeitA) withCandidate ? withCrashes++ : withoutCrashes++;
     }
 
-    // 3. Canonize only if the lesson measurably helped; reject otherwise.
-    if (withCrashes < withoutCrashes) {
-      lessonsState.list.push({ signature: sig, text: lesson, born_gen: gen, status: "active", postCrashes: 0, trial: `${withCrashes}/${TRIAL_ARM_SIZE} with vs ${withoutCrashes}/${TRIAL_ARM_SIZE} without` });
-      log(`  [gen ${gen}] LESSON CANONIZED (trial: ${withCrashes}/${TRIAL_ARM_SIZE} crashed with vs ${withoutCrashes}/${TRIAL_ARM_SIZE} without): "${lesson}"`);
+    // 3. Canonize only if the lesson beat its control BY MORE THAN CHANCE.
+    //    Direction alone is not evidence - it has to clear TRIAL_ALPHA too.
+    const pValue = fisherOneSidedP(withCrashes, withoutCrashes, TRIAL_ARM_SIZE);
+    const trialRecord = `${withCrashes}/${TRIAL_ARM_SIZE} with vs ${withoutCrashes}/${TRIAL_ARM_SIZE} without, p=${pValue.toFixed(4)}`;
+    if (withCrashes < withoutCrashes && pValue <= TRIAL_ALPHA) {
+      lessonsState.list.push({ signature: sig, text: lesson, born_gen: gen, status: "active", postCrashes: 0, trial: trialRecord, p: pValue });
+      log(`  [gen ${gen}] LESSON CANONIZED (trial: ${trialRecord}): "${lesson}"`);
     } else {
       rejected[sig] = count;
-      log(`  [gen ${gen}] LESSON REJECTED by trial (${withCrashes}/${TRIAL_ARM_SIZE} with vs ${withoutCrashes}/${TRIAL_ARM_SIZE} without): "${lesson}"`);
+      const why = withCrashes < withoutCrashes ? `helped but not significantly (p=${pValue.toFixed(4)} > ${TRIAL_ALPHA})` : "did not beat its control";
+      log(`  [gen ${gen}] LESSON REJECTED by trial (${trialRecord}) - ${why}: "${lesson}"`);
     }
     saveLessons({ list: lessonsState.list, errorCounts: lessonsState.errorCounts, rejected }, dataDir);
     return calls;
@@ -222,6 +262,37 @@ function saveRunState(state, dataDir) {
 
 function appendMetrics(record, dataDir) {
   fs.appendFileSync(path.join(dataDir, "metrics.jsonl"), JSON.stringify(record) + "\n");
+}
+
+
+
+// Run 8: spend disclosure. Written next to metrics.jsonl on every generation
+// so an interrupted run still leaves an honest bill behind. Token counts come
+// straight from the provider's usage field; cost is only filled in when real
+// per-million rates are supplied via GROQ_PRICE_IN / GROQ_PRICE_OUT, so the
+// file never reports a number that was invented here.
+function saveSpend(dataDir, engine, model) {
+  const priceIn = parseFloat(process.env.GROQ_PRICE_IN || "");
+  const priceOut = parseFloat(process.env.GROQ_PRICE_OUT || "");
+  const haveRates = Number.isFinite(priceIn) && Number.isFinite(priceOut);
+  const out = {
+    engine,
+    model,
+    calls: SPEND.calls,
+    promptTokens: SPEND.promptTokens,
+    completionTokens: SPEND.completionTokens,
+    totalTokens: SPEND.promptTokens + SPEND.completionTokens,
+    byKind: SPEND.byKind,
+    rates: haveRates ? { inPerMTok: priceIn, outPerMTok: priceOut } : null,
+    estimatedCostUSD: haveRates
+      ? Number(((SPEND.promptTokens / 1e6) * priceIn + (SPEND.completionTokens / 1e6) * priceOut).toFixed(4))
+      : null,
+    note: haveRates
+      ? "Cost computed from the rates supplied in GROQ_PRICE_IN / GROQ_PRICE_OUT."
+      : "Tokens are measured; cost is null because no rates were supplied. Set GROQ_PRICE_IN and GROQ_PRICE_OUT (USD per million tokens, from your provider's current pricing page) to fill this in.",
+  };
+  fs.writeFileSync(path.join(dataDir, "spend.json"), JSON.stringify(out, null, 2));
+  return out;
 }
 
 function appendReplayIndex(entry, dataDir) {
@@ -663,6 +734,7 @@ export async function evolve({
         smokeCrashes: result.smokeCrashes || 0,
       };
       appendMetrics(record, dataDir);
+      saveSpend(dataDir, engine, engine === "groq" ? process.env.GROQ_MODEL || "openai/gpt-oss-120b" : engine);
 
       log(
         `gen ${result.gen}: archive ${(record.coverage * 100).toFixed(1)}% | bestElo ${record.bestElo?.toFixed(0)} | ` +
@@ -689,6 +761,7 @@ export async function evolve({
     smokeCrashesThisSession: smokeCrashesTotal,
     apiCallsMade,
     matchesRun,
+    spend: saveSpend(dataDir, engine, engine === "groq" ? process.env.GROQ_MODEL || "openai/gpt-oss-120b" : engine),
   };
 
   archive.close();

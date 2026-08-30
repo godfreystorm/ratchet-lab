@@ -1,0 +1,31 @@
+{
+  "engine": "groq",
+  "model": "openai/gpt-oss-120b",
+  "calls": 814,
+  "promptTokens": 2906775,
+  "completionTokens": 1072664,
+  "totalTokens": 3979439,
+  "byKind": {
+    "mutate": {
+      "calls": 790,
+      "promptTokens": 2876865,
+      "completionTokens": 1064800
+    },
+    "extract": {
+      "calls": 15,
+      "promptTokens": 27010,
+      "completionTokens": 6750
+    },
+    "lesson": {
+      "calls": 9,
+      "promptTokens": 2900,
+      "completionTokens": 1114
+    }
+  },
+  "rates": {
+    "inPerMTok": 0.15,
+    "outPerMTok": 0.6
+  },
+  "estimatedCostUSD": 1.0796,
+  "note": "Cost computed from the rates supplied in GROQ_PRICE_IN / GROQ_PRICE_OUT."
+}
